@@ -1,0 +1,3591 @@
+[
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/langchain-ai-langchain",
+    "repository": "langchain-ai/langchain",
+    "description": "🦜🔗 The platform for reliable agents.",
+    "oneLiner": "Framework for building and orchestrating production-ready LLM agents",
+    "summary": "Provides a Python framework to build, orchestrate, and run LLM-based agents and chains. Offers pluggable agent classes, tools, memory, and connector integrations so you can compose conversational and goal-directed workflows. Distinctive features include flexible agent templates, retriever-augmented generation (RAG) support, and a large ecosystem of integrations and orchestration primitives.",
+    "whyItMatters": "As agents become more autonomous and start delegating work, teams need a consistent way to build, observe, and evaluate agent behaviors. LangChain standardizes agent patterns and connectors, making it easier to instrument workflows for evaluation and to gather signals like tool usage and decision traces. That visibility is a necessary foundation for multi-agent trust, A2A evaluation, and building agent track records across deployments.",
+    "bestFor": "Teams building production or experimental agent systems that need flexible agents, RAG, and broad model/tool integrations.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 126111,
+    "forks": 20740,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "llm",
+      "multiagent",
+      "open-source",
+      "openai",
+      "pydantic",
+      "python",
+      "rag"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "anthropic",
+      "huggingface",
+      "llamaindex",
+      "pydantic",
+      "gemini"
+    ],
+    "useCases": [
+      "Compose conversational agents that call external tools and knowledge retrievers",
+      "Build pipelines that capture tool calls and decision traces for later evaluation",
+      "Prototype multi-agent workflows with different agent types and memory strategies"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langgraph"
+    ],
+    "githubUrl": "https://github.com/langchain-ai/langchain",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent-evaluation",
+      "rag",
+      "llm-agents"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/infiniflow-ragflow",
+    "repository": "infiniflow/ragflow",
+    "description": "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+    "oneLiner": "RAG engine that fuses retrieval with agentic workflows",
+    "summary": "Builds a retrieval-augmented generation (RAG) engine that couples document retrieval with agentic workflows. It combines retrievers, prompt templates, and agent orchestration to provide a context layer that agents can query and act on. Key features include document parsing, multi-step agent pipelines, and adapters for OpenAI and Ollama backends.",
+    "whyItMatters": "As agents rely more on external knowledge, the quality and provenance of retrieved context becomes a central trust signal. RAGFlow gives teams a reproducible way to surface and manage context used by agents, enabling clearer attribution of where answers come from. For multi-agent systems this matters because reliable retrieval reduces failure cascades and makes agent behavior easier to evaluate and audit.",
+    "bestFor": "Teams building agent-driven applications that need robust retrieval, document understanding, and agent orchestration for production LLM contexts.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 72906,
+    "forks": 8071,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agentic",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai",
+      "ai-search",
+      "deep-learning",
+      "deep-research",
+      "deepseek",
+      "deepseek-r1",
+      "document-parser",
+      "document-understanding",
+      "graphrag",
+      "llm",
+      "mcp",
+      "multi-agent",
+      "ollama",
+      "openai",
+      "rag",
+      "retrieval-augmented-generation"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "ollama",
+      "langchain",
+      "huggingface"
+    ],
+    "useCases": [
+      "Create document-aware agents that consult and update a knowledge layer before responding",
+      "Build multi-step agent pipelines that combine retrieval, reasoning, and action",
+      "Standardize provenance and context for LLM responses to improve auditability and debugging"
+    ],
+    "comparableTo": [
+      "langchain",
+      "autogen"
+    ],
+    "githubUrl": "https://github.com/infiniflow/ragflow",
+    "keywords": [
+      "retrieval-augmented-generation",
+      "multi-agent orchestration",
+      "agentic-workflow"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/foundationagents-metagpt",
+    "repository": "FoundationAgents/MetaGPT",
+    "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+    "oneLiner": "Role-driven multi-agent orchestration and workflow templates",
+    "summary": "Orchestrates multi-agent workflows where specialized agents collaborate on complex tasks. Uses a role-based, natural-language programming model to spawn, coordinate, and chain agents with clear task boundaries and message passing. Notable for its pragmatic templates and orchestration primitives that let teams prototype multi-step agent pipelines quickly.",
+    "whyItMatters": "As agents delegate subtasks, understanding who did what and why becomes crucial for trust and reliability. MetaGPT makes agent interactions explicit and structured, which helps surface failure modes and attribution when evaluating agent behavior. By providing repeatable orchestration patterns, it supports pre-production testing and continual assessment of agent track record.",
+    "bestFor": "Teams prototyping or deploying multi-agent pipelines that need clear task delegation, reproducible workflows, and rapid iteration.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 63956,
+    "forks": 8044,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "gpt",
+      "llm",
+      "metagpt",
+      "multi-agent"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "Prototype multi-step agent pipelines with role-based delegation and handoffs",
+      "Reproduce and inspect agent interactions to diagnose failure modes",
+      "Run pre-production scenarios to compare agent strategies and track agent performance over time"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/FoundationAgents/MetaGPT",
+    "keywords": [
+      "multi-agent orchestration",
+      "multi-agent trust",
+      "agent delegation",
+      "agent-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/microsoft-autogen",
+    "repository": "microsoft/autogen",
+    "description": "A programming framework for agentic AI",
+    "oneLiner": "Python framework for building and orchestrating agentic AI workflows",
+    "summary": "Enables building and orchestrating agentic AI applications with composable agents and message-passing workflows. Provides a Python framework for defining agents, roles, tool connectors, and multi-agent conversation patterns so teams can prototype complex delegations and pipelines. Includes support for synchronous and asynchronous flows, planner/actor setups, and integrations with major LLM providers.",
+    "whyItMatters": "As agents delegate tasks and collaborate, instrumenting interaction patterns and failure modes becomes essential for trust. Autogen gives practitioners a reusable platform to construct realistic multi-agent workflows that surface delegation behavior, error propagation, and decision boundaries. That makes it easier to run pre-production evaluations and capture the signals needed for agent-to-agent evaluation and reputation systems.",
+    "bestFor": "Teams prototyping or producing multi-agent systems that need structured agent roles, delegation patterns, and integrations with major LLMs.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 54348,
+    "forks": 8190,
+    "language": "Python",
+    "topics": [
+      "agentic",
+      "agentic-agi",
+      "agents",
+      "ai",
+      "autogen",
+      "autogen-ecosystem",
+      "chatgpt",
+      "framework",
+      "llm-agent",
+      "llm-framework"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "anthropic",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "Composing specialist agents that delegate subtasks and aggregate results",
+      "Prototyping agent pipelines to reproduce and debug multi-agent failure modes",
+      "Injecting evaluation hooks to measure agent track record and behavior during runs"
+    ],
+    "comparableTo": [
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/microsoft/autogen",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "agent reliability",
+      "agent-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/langchain-ai-langgraph",
+    "repository": "langchain-ai/langgraph",
+    "description": "Build resilient language agents as graphs.",
+    "oneLiner": "Compose resilient language agents as explicit graphs for safer delegation",
+    "summary": "Models agent behavior as composable directed graphs to build resilient language agents. Uses graph nodes for prompts, tools, and control flow so developers can reason about delegation, retries, and fallbacks. Supports Python SDK with integrations to common LLM providers and LangChain components for prompt/tool wiring.",
+    "whyItMatters": "As agent systems grow more autonomous, reasoning about how responsibilities flow between components becomes essential for trust. LangGraph makes delegation and failure-handling explicit in the control graph, which helps teams audit decision paths and inject checks where needed. That structural clarity is a practical step toward reproducible agent behavior and easier pre-production testing of agent interaction patterns.",
+    "bestFor": "Developers building multi-step or multi-agent language workflows who need explicit control flow, retries, and observability in production.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 24356,
+    "forks": 4237,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "llm",
+      "multiagent",
+      "open-source",
+      "openai",
+      "pydantic",
+      "python",
+      "rag"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "pydantic",
+      "huggingface"
+    ],
+    "useCases": [
+      "Modeling agent delegation chains with explicit nodes and fallbacks",
+      "Adding retries, timeouts, and conditional logic to complex prompt pipelines",
+      "Testing and debugging multi-step agent workflows before production",
+      "Integrating LLMs and tools in reproducible, auditable control graphs"
+    ],
+    "comparableTo": [
+      "langchain",
+      "autogen"
+    ],
+    "githubUrl": "https://github.com/langchain-ai/langgraph",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "agent reliability",
+      "langchain"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/a2aproject-a2a",
+    "repository": "a2aproject/A2A",
+    "description": "An open protocol enabling communication and interoperability between opaque agentic applications.",
+    "oneLiner": "Open protocol for interoperable, provenance-aware agent-to-agent communication",
+    "summary": "Defines an open protocol for secure communication and interoperability between opaque agentic applications. Specifies message schemas, transport patterns, and discovery primitives so independent agents can exchange tasks, credentials, and results without exposing internals. Focuses on standardizing agent-to-agent handshakes and extensible metadata for provenance and routing.",
+    "whyItMatters": "As agents interact and delegate, a common communication layer is essential to assess who did what and why — the foundation of reproducible trust. A2A provides the plumbing that makes agent track records and cross-agent evaluation possible by standardizing message formats, provenance fields, and discovery. Until protocols like A2A exist, benchmarking and reputation systems must rely on ad-hoc integrations that lose critical context for trust and failure analysis.",
+    "bestFor": "Teams building networks of heterogeneous agents that need a standard way to exchange tasks, provenance, and credentials across boundaries.",
+    "layer": "protocols",
+    "maturity": "reference",
+    "stars": 21787,
+    "forks": 2227,
+    "language": "Shell",
+    "topics": [
+      "a2a",
+      "a2a-mcp",
+      "a2a-protocol",
+      "a2a-server",
+      "agents",
+      "generative-ai",
+      "linux-foundation"
+    ],
+    "protocols": [
+      "a2a"
+    ],
+    "integratesWith": [],
+    "useCases": [
+      "Standardizing task handoffs and provenance between third-party agents",
+      "Capturing interoperable metadata for downstream agent-to-agent evaluation and reputation systems",
+      "Enabling discovery and secure messaging between opaque agents across environments"
+    ],
+    "comparableTo": [
+      "mcp",
+      "agent-protocol"
+    ],
+    "githubUrl": "https://github.com/a2aproject/A2A",
+    "keywords": [
+      "multi-agent trust",
+      "a2a protocol",
+      "agent interoperability",
+      "agent reputation api"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/langfuse-langfuse",
+    "repository": "langfuse/langfuse",
+    "description": "🪢 Open source LLM engineering platform: LLM Observability, metrics, evals, prompt management, playground, datasets. Integrates with OpenTelemetry, Langchain, OpenAI SDK, LiteLLM, and more. 🍊YC W23 ",
+    "oneLiner": "LLM observability, evals, and prompt management for production systems",
+    "summary": "Collects and visualizes LLM telemetry, prompts, metrics, and evals to give engineering teams observability into model behavior. Pipes events from SDKs and OpenTelemetry, stores traces and prompts, and provides dashboards, a playground, and evaluation tooling. Distinctive features include integrated evals, prompt management, and exportable traces for debugging agent interactions.",
+    "whyItMatters": "As agent systems scale, you need granular logs and evaluations to understand failures and build trust: surface which models, prompts, or agents caused issues. Langfuse lets teams correlate prompts, model outputs, metrics, and evaluations so you can move from anecdote to measurable agent reliability. That visibility is essential for building agent track records, continuous evaluation, and production-grade governance.",
+    "bestFor": "Teams running production LLMs or multi-agent workflows who need centralized logging, prompt-level traces, and continuous evaluation for reliability and governance.",
+    "layer": "operations",
+    "maturity": "production",
+    "stars": 21596,
+    "forks": 2122,
+    "language": "TypeScript",
+    "topics": [
+      "analytics",
+      "autogen",
+      "evaluation",
+      "langchain",
+      "large-language-models",
+      "llama-index",
+      "llm",
+      "llm-evaluation",
+      "llm-observability",
+      "llmops",
+      "monitoring",
+      "observability",
+      "open-source",
+      "openai",
+      "playground",
+      "prompt-engineering",
+      "prompt-management",
+      "self-hosted",
+      "ycombinator"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "opentelemetry",
+      "liteLLM",
+      "llama-index",
+      "autogen"
+    ],
+    "useCases": [
+      "When you need centralized tracing of prompts, model responses, and metrics to diagnose agent failures",
+      "When you want to run continuous evals and track model or agent performance over time",
+      "When you require prompt versioning, playground testing, and exporting traces for audits"
+    ],
+    "comparableTo": [
+      "promptlayer",
+      "wandb"
+    ],
+    "githubUrl": "https://github.com/langfuse/langfuse",
+    "keywords": [
+      "llm-observability",
+      "agent-evaluation",
+      "prompt-management",
+      "production agent monitoring"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/bytedance-deer-flow",
+    "repository": "bytedance/deer-flow",
+    "description": "DeerFlow is a community-driven Deep Research framework, combining language models with tools like web search, crawling, and Python execution, while contributing back to the open-source community.",
+    "oneLiner": "Research-first agentic framework for building reproducible, tool-enabled agent pipelines",
+    "summary": "Orchestrates research-focused agentic workflows that combine language models with web search, crawling, and Python execution. Provides a modular framework and primitives for building reproducible pipelines, tool-augmented agents, and long-running experiments. Distinctive features include built-in connectors for data collection, task orchestration, and a community-driven collection of research recipes.",
+    "whyItMatters": "As agentic systems grow more complex, reproducible research workflows and clear experiment traces become essential for trust and evaluation. DeerFlow makes it easier to assemble multi-step agent pipelines and capture the inputs, tool calls, and outputs needed to audit agent behavior. That traceability helps teams compare agent performance over time and diagnose failure modes before deployment.",
+    "bestFor": "Researchers and engineers prototyping complex agent pipelines that need reproducible experiments, web/tool integration, and clear execution traces.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 19663,
+    "forks": 2469,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agentic",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "ai-agents",
+      "bytedance",
+      "deep-research",
+      "langchain",
+      "langgraph",
+      "langmanus",
+      "llm",
+      "multi-agent",
+      "nodejs",
+      "podcast",
+      "python",
+      "typescript"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "langgraph",
+      "python",
+      "nodejs",
+      "llm"
+    ],
+    "useCases": [
+      "Orchestrate multi-step research experiments that mix LLMs, web crawling, and code execution",
+      "Capture detailed traces of tool calls and inputs for reproducible evaluation and debugging",
+      "Prototype agent pipelines that require external data collection or long-running workflows"
+    ],
+    "comparableTo": [
+      "langgraph",
+      "autogen"
+    ],
+    "githubUrl": "https://github.com/bytedance/deer-flow",
+    "keywords": [
+      "agentic-framework",
+      "multi-agent orchestration",
+      "deep-research",
+      "reproducible-workflows"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/camel-ai-owl",
+    "repository": "camel-ai/owl",
+    "description": "🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation",
+    "oneLiner": "Workforce-learning multi-agent framework for real-world task automation",
+    "summary": "Implements an agent framework for orchestrating specialist agents to automate real-world web and task workflows. Uses a workforce-learning approach where agents learn from execution traces and adapt policies for delegation and retry. Notable features include web interaction primitives, task-specific agent roles, and learning from historical runs to improve reliability.",
+    "whyItMatters": "As agents become more autonomous and delegate subtasks, knowing which agent decisions lead to failures or successes is critical for trust. OWL surfaces execution traces and learning signals so teams can iterate on agent roles and delegation strategies. This matters for multi-agent trust because it treats repeated runs as a source of reputation and operational improvement rather than a one-off execution.",
+    "bestFor": "Teams building production multi-agent automations that require role-based delegation, learning from traces, and improved task reliability.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 19027,
+    "forks": 2218,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "artificial-intelligence",
+      "multi-agent-systems",
+      "task-automation",
+      "web-interaction"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "Automating web tasks where specialist agents handle scraping, form submission, and verification",
+      "Iterating agent delegation policies by learning from past execution traces and failures",
+      "Building production pipelines that route subtasks to role-based agents and improve success rates over time"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/camel-ai/owl",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "workforce learning",
+      "task automation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/google-adk-python",
+    "repository": "google/adk-python",
+    "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "oneLiner": "Code-first Python SDK for building and evaluating agentic AI systems",
+    "summary": "Provides a code-first Python toolkit for building, evaluating, and deploying agentic AI systems. Exposes modular primitives for agent behaviors, tools, and evaluation hooks so teams can assemble custom multi-agent workflows and test agents programmatically. Includes SDK patterns for running agents locally, instrumenting evaluations, and connecting to multiple model providers.",
+    "whyItMatters": "As agents become more autonomous and interact with each other, practitioners need reproducible ways to build and validate agent behavior and reliability. ADK gives teams the primitives to run controlled experiments, capture agent interaction traces, and integrate evaluation steps into development. That visibility and repeatable testing helps form the basis for reputation signals, agent-to-agent evaluation, and pre-production trust checks.",
+    "bestFor": "Engineers and researchers constructing customizable multi-agent workflows who need programmatic evaluation and deployment patterns.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 17503,
+    "forks": 2859,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agentic",
+      "agentic-ai",
+      "agents",
+      "agents-sdk",
+      "ai",
+      "ai-agents",
+      "aiagentframework",
+      "genai",
+      "genai-chatbot",
+      "llm",
+      "llms",
+      "multi-agent",
+      "multi-agent-systems",
+      "multi-agents",
+      "multi-agents-collaboration"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "anthropic",
+      "langchain"
+    ],
+    "useCases": [
+      "Prototype multi-agent workflows and agent delegation patterns with reusable primitives",
+      "Instrument agent interactions for repeatable A/B evaluations and failure-mode analysis",
+      "Integrate multiple LLM providers into a single agent development and deployment pipeline"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/google/adk-python",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent evaluation",
+      "agentic-sdk",
+      "multi-agent"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/nirdiamant-agents-towards-production",
+    "repository": "NirDiamant/agents-towards-production",
+    "description": " This repository delivers end-to-end, code-first tutorials covering every layer of production-grade GenAI agents, guiding you from spark to scale with proven patterns and reusable blueprints for real-world launches.",
+    "oneLiner": "Code-first tutorials and blueprints for building production-grade GenAI agents",
+    "summary": "Teaches end-to-end, code-first patterns for taking GenAI agents from prototype to production through guided notebooks and reusable blueprints. Walks through each layer—design, orchestration, testing, deployment and observability—with runnable examples and proven practices. Includes practical patterns for agent delegation, tool integration, and failure-mode handling that you can adapt to real systems.",
+    "whyItMatters": "As teams build multi-agent systems, having concrete, production-proven patterns reduces risky guesswork and brittle architectures. These tutorials surface evaluation and operational patterns (testing, logging, delegation strategies) that are essential for assessing agent reliability and building agent track records. Until teams adopt consistent production practices, agent-to-agent evaluation and trust remain ad-hoc—these blueprints make those practices accessible.",
+    "bestFor": "Engineers and ML/Ops teams who need practical, runnable guidance to move multi-agent prototypes into production safely.",
+    "layer": "tools",
+    "maturity": "reference",
+    "stars": 17160,
+    "forks": 2242,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "agent",
+      "agent-framework",
+      "agents",
+      "ai-agents",
+      "genai",
+      "generative-ai",
+      "llm",
+      "llms",
+      "mlops",
+      "multi-agent",
+      "production",
+      "tool-integration",
+      "tutorials"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Implementing delegation and orchestration patterns for multi-agent workflows",
+      "Adopting repeatable pre-production testing and evaluation practices for agents",
+      "Building observability and failure-mode handling into agent runtimes"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/NirDiamant/agents-towards-production",
+    "keywords": [
+      "multi-agent orchestration",
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "production agents"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/agentscope-ai-agentscope",
+    "repository": "agentscope-ai/agentscope",
+    "description": "AgentScope: Agent-Oriented Programming for Building LLM Applications",
+    "oneLiner": "Agent-oriented framework for composing and orchestrating LLM agents",
+    "summary": "Provides an agent-oriented programming framework to build, compose, and run LLM-based agents. Uses reusable agent abstractions, message buses, and modular skill components to construct multi-agent workflows and chatbots. Includes tools for routing, state management, and multimodal agents to simplify building complex agent orchestration patterns.",
+    "whyItMatters": "As agents become more autonomous and collaborate, teams need a structured way to compose and reason about agent behavior and delegation. AgentScope makes agent design explicit—so you can instrument, test, and compare agents rather than embedding ad-hoc logic in prompts. That clarity is a prerequisite for meaningful multi-agent trust and agent-to-agent evaluation because it exposes interaction points and decision logic where reputation and metrics can attach.",
+    "bestFor": "Teams building multi-agent LLM applications who want clear abstractions for orchestration, delegation, and extensibility.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 16222,
+    "forks": 1444,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "chatbot",
+      "large-language-models",
+      "llm",
+      "llm-agent",
+      "mcp",
+      "multi-agent",
+      "multi-modal",
+      "react-agent"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "Compose specialist agents that delegate subtasks and aggregate results",
+      "Instrument agent interactions for pre-production testing and behavior analysis",
+      "Build multimodal chatbots and workflows with reusable skill components"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/agentscope-ai/agentscope",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent-oriented programming",
+      "agent-evaluation",
+      "multi-agent trust"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/camel-ai-camel",
+    "repository": "camel-ai/camel",
+    "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
+    "oneLiner": "Framework for building and studying multi-agent AI societies",
+    "summary": "Implements a multi-agent framework for building, running, and evaluating AI societies. Uses configurable agent roles, message passing, and scripted interaction patterns to study emergent behaviors and scale agent coordination. Includes tool- and LLM-agnostic adapters so you can plug different model backends or custom policies.",
+    "whyItMatters": "As agents become more autonomous, understanding how they interact and fail is crucial for trust and governance. CAMEL provides a playground to reproduce multi-agent scenarios, observe interaction patterns, and collect structured traces that feed into reputation and evaluation systems. Until now many multi-agent studies were ad-hoc; CAMEL standardizes interaction patterns useful for agent-to-agent evaluation and pre-production testing.",
+    "bestFor": "Researchers and engineers prototyping multi-agent workflows who need repeatable interaction patterns and traceable agent behaviors.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 15963,
+    "forks": 1761,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "ai-societies",
+      "artificial-intelligence",
+      "communicative-ai",
+      "cooperative-ai",
+      "deep-learning",
+      "large-language-models",
+      "multi-agent-systems",
+      "natural-language-processing"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "anthropic"
+    ],
+    "useCases": [
+      "Reproducing multi-agent interaction experiments to analyze failure modes and delegation patterns",
+      "Collecting structured conversation traces for agent track record and reputation analysis",
+      "Prototyping role-based agent systems that swap model backends (OpenAI, Hugging Face, Anthropic)",
+      "Stress-testing coordination strategies before deploying agents into production workflows"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/camel-ai/camel",
+    "keywords": [
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "multi-agent orchestration",
+      "agent-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/ruvnet-claude-flow",
+    "repository": "ruvnet/claude-flow",
+    "description": "🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features    enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code support via MCP protocol. Ranked #1 in agent-based frameworks.",
+    "oneLiner": "Production-grade multi-agent orchestration for Claude with MCP support",
+    "summary": "Orchestrates multi-agent swarms and autonomous workflows built around Claude models. Uses a distributed director/worker architecture with RAG integration and native Claude Code skill support, routing tasks across agents via the MCP protocol. Designed for large-scale, production deployments with features for distributed execution and developer extensibility.",
+    "whyItMatters": "As agents delegate subtasks, understanding which agents succeed or fail becomes essential for trust and reliability. Claude-flow makes agent coordination explicit and observable, which exposes the interaction patterns and failure modes you need to evaluate agent trustworthiness. That visibility is a practical foundation for adding reputational signals, continuous evaluation, and policies around delegation and governance.",
+    "bestFor": "Teams building production multi-agent systems on Anthropic Claude who need scalable orchestration and observability for agent interactions.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 13725,
+    "forks": 1639,
+    "language": "TypeScript",
+    "topics": [
+      "agentic-ai",
+      "agentic-engineering",
+      "agentic-framework",
+      "agentic-rag",
+      "agentic-workflow",
+      "agents",
+      "ai-assistant",
+      "ai-tools",
+      "anthropic-claude",
+      "autonomous-agents",
+      "claude-code",
+      "claude-code-skills",
+      "codex",
+      "huggingface",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent",
+      "multi-agent-systems",
+      "swarm",
+      "swarm-intelligence"
+    ],
+    "protocols": [
+      "mcp"
+    ],
+    "integratesWith": [
+      "anthropic",
+      "huggingface"
+    ],
+    "useCases": [
+      "Coordinate specialist Claude agents to decompose and solve complex workflows",
+      "Run RAG-enabled conversational pipelines with distributed workers and Claude Code skills",
+      "Observe and debug agent delegation patterns and failure modes before production rollouts"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/ruvnet/claude-flow",
+    "keywords": [
+      "multi-agent orchestration",
+      "multi-agent trust",
+      "mcp",
+      "agent reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/nanobrowser-nanobrowser",
+    "repository": "nanobrowser/nanobrowser",
+    "description": "Open-Source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator.",
+    "oneLiner": "Run multi-agent web automation workflows directly in Chrome",
+    "summary": "Automates web tasks by running multi-agent workflows inside a Chrome extension using your own LLM API key. Chains and coordinates agents in the browser to perform scripted navigation, data extraction, and interactions. Notable for running automation locally in-browser (no backend required) and easy integration with Playwright and n8n flows.",
+    "whyItMatters": "As agents take on more real-world web tasks, observing their behavior where actions happen—the browser—becomes essential for trust and debugging. Nanobrowser surfaces agent decisions, steps, and web actions in their native environment, making it easier to reproduce failures and audit delegation. Until now many multi-agent web automations hid browser-level traces; this extension exposes them for pre-production testing and runbook creation.",
+    "bestFor": "Developers and builders who need to prototype, test, and run multi-agent browser automations without a backend.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 12167,
+    "forks": 1260,
+    "language": "TypeScript",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agents",
+      "ai-tools",
+      "automation",
+      "browser",
+      "browser-automation",
+      "browser-use",
+      "chrome-extension",
+      "comet",
+      "dia",
+      "extension",
+      "manus",
+      "mariner",
+      "multi-agent",
+      "n8n",
+      "nano",
+      "opensource",
+      "playwright",
+      "web-automation"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "playwright",
+      "n8n",
+      "chrome-extension"
+    ],
+    "useCases": [
+      "Automate complex web workflows by delegating subtasks to specialized agents in the browser",
+      "Reproduce and debug agent failure modes with browser-level action logs and step traces",
+      "Prototype agent-to-agent delegation patterns and integrate results into n8n or Playwright pipelines"
+    ],
+    "comparableTo": [
+      "openai-operator",
+      "n8n"
+    ],
+    "githubUrl": "https://github.com/nanobrowser/nanobrowser",
+    "keywords": [
+      "multi-agent orchestration",
+      "web-automation",
+      "agent delegation",
+      "browser-extension"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/iflytek-astron-agent",
+    "repository": "iflytek/astron-agent",
+    "description": "Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.",
+    "oneLiner": "Enterprise orchestration and workflow platform for building SuperAgents",
+    "summary": "Provides an enterprise-grade Java platform for building and orchestrating agentic workflows and SuperAgents. Combines a low-code orchestration layer with pluginable agent runtime components and message-passing (MCP) support so teams can compose, delegate, and supervise specialist agents. Includes enterprise features like workflow templates, policy hooks, and observability integrations for production deployments.",
+    "whyItMatters": "As agents become more autonomous and delegated, teams need platforms that make orchestrating, governing, and auditing those interactions practical. Astron-agent brings structured workflows and runtime controls that surface agent behavior, decision points, and delegation paths—essential inputs for building agent track records and trust signals. Until now, many orchestration stacks focused on routing; this platform treats governance and enterprise readiness as first-class concerns.",
+    "bestFor": "Engineering teams building production multi-agent systems that require low-code workflow composition, governance hooks, and enterprise observability.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 9300,
+    "forks": 1119,
+    "language": "Java",
+    "topics": [
+      "agent",
+      "agentic-workflow",
+      "ai",
+      "enterprise",
+      "llm",
+      "low-code",
+      "mcp",
+      "multi-agent",
+      "next-gen",
+      "orchestration",
+      "python",
+      "superagent",
+      "workflow"
+    ],
+    "protocols": [
+      "mcp"
+    ],
+    "integratesWith": [
+      "python"
+    ],
+    "useCases": [
+      "Compose specialist agents into end-to-end SuperAgent workflows with low-code templates",
+      "Enforce governance and policy hooks at delegation boundaries to capture trust signals",
+      "Deploy and monitor production agent pipelines with audit logs and workflow observability"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/iflytek/astron-agent",
+    "keywords": [
+      "multi-agent orchestration",
+      "multi-agent trust",
+      "enterprise agent workflows",
+      "mcp"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/langchain-ai-deepagents",
+    "repository": "langchain-ai/deepagents",
+    "description": "Deep Agents is an agent harness built on langchain and langgraph. Deep Agents are equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - making them well-equipped to handle complex agentic tasks.",
+    "oneLiner": "LangChain harness for planner-driven agents with subagent spawning and filesystem state",
+    "summary": "Implements a LangChain-based agent harness that equips agents with planning, filesystem-backed state, and subagent spawning. Agents can decompose tasks, persist artifacts to a local filesystem backend, and spawn specialized subagents for subtasks. Notable features include planner-driven workflows and explicit delegation primitives for multi-step problem solving.",
+    "whyItMatters": "As agents delegate and compose work, tracking who did what and whether a result is reliable becomes essential for trust. Deep Agents creates clearer execution traces and structured delegation, which makes it easier to attribute outcomes and build agent track records. This matters for multi-agent trust and A2A evaluation because you can inspect planning steps, subagent behavior, and persisted artifacts when assessing reliability.",
+    "bestFor": "Teams building complex, planner-driven agent workflows that need structured delegation and persisted execution state for debugging and evaluation.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 9007,
+    "forks": 1426,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "deepagents",
+      "langchain",
+      "langgraph"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "langgraph"
+    ],
+    "useCases": [
+      "Decomposing complex tasks into planner-directed subtasks with spawned specialists",
+      "Persisting agent artifacts and execution traces to a filesystem for later audit or debugging",
+      "Evaluating subagent performance and behavior by replaying planner steps and stored outputs"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/langchain-ai/deepagents",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "agent track record",
+      "langchain"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/arize-ai-phoenix",
+    "repository": "Arize-ai/phoenix",
+    "description": "AI Observability & Evaluation",
+    "oneLiner": "Model and LLM observability + evaluation for production monitoring",
+    "summary": "Provides AI observability and evaluation tooling to monitor model behavior, data drift, and performance over time. Combines evaluation notebooks, metrics dashboards, and dataset-aware monitoring to surface regressions and failure modes. Includes integrations for common LLM stacks and automated alerting for production deployments.",
+    "whyItMatters": "As agents operate autonomously, continuous visibility into their outputs and failure modes becomes essential for trust and safety. Centralized observability lets teams correlate model regressions with upstream changes and track an agent's track record across tasks. This matters for ReputAgent because operational telemetry is a key signal for agent-to-agent evaluation and long-term reputation.",
+    "bestFor": "SREs and ML engineers running production LLMs or multi-agent systems who need continuous monitoring, automated evaluation, and drift detection.",
+    "layer": "operations",
+    "maturity": "production",
+    "stars": 8480,
+    "forks": 711,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "agents",
+      "ai-monitoring",
+      "ai-observability",
+      "aiengineering",
+      "anthropic",
+      "datasets",
+      "evals",
+      "langchain",
+      "llamaindex",
+      "llm-eval",
+      "llm-evaluation",
+      "llmops",
+      "llms",
+      "openai",
+      "prompt-engineering",
+      "smolagents"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "llamaindex",
+      "openai",
+      "anthropic",
+      "huggingface",
+      "datasets"
+    ],
+    "useCases": [
+      "Detect model regressions and data drift before deploying updates to agents",
+      "Correlate agent failure modes with dataset or prompt changes for root cause analysis",
+      "Continuously evaluate model outputs against benchmarks and custom metrics in production"
+    ],
+    "comparableTo": [
+      "whylabs",
+      "evidently"
+    ],
+    "githubUrl": "https://github.com/Arize-ai/phoenix",
+    "keywords": [
+      "production agent monitoring",
+      "continuous agent evaluation",
+      "agent reliability",
+      "model observability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/alibaba-spring-ai-alibaba",
+    "repository": "alibaba/spring-ai-alibaba",
+    "description": "Agentic AI Framework for Java Developers",
+    "oneLiner": "Java-first framework for building and orchestrating multi-agent workflows",
+    "summary": "Enables Java developers to build agentic, multi-agent applications using Spring idioms. Provides abstractions for agent workflows, context engineering, and graph-backed state to coordinate specialist agents. Distinctive for its Spring integration and Java-first SDK for embedding agent orchestration into enterprise apps.",
+    "whyItMatters": "As agents become components inside enterprise systems, teams need familiar frameworks to compose, observe, and manage them. Spring AI brings agent orchestration into the Java/Spring stack so teams can reason about delegation, context propagation, and state in production services. That alignment with standard backend tooling makes it easier to instrument agent interactions for trust and evaluation workflows.",
+    "bestFor": "Java and Spring teams who want to embed multi-agent orchestration and context-driven workflows into production services.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 8300,
+    "forks": 1821,
+    "language": "Java",
+    "topics": [
+      "agentic",
+      "artificial-intelligence",
+      "context-engineering",
+      "graph",
+      "java",
+      "multi-agent",
+      "reactagent",
+      "spring-ai",
+      "workflow"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "spring",
+      "java",
+      "react",
+      "graph"
+    ],
+    "useCases": [
+      "Compose specialist agents within Spring applications to split and coordinate complex tasks",
+      "Persist and share context via graph-backed state for repeatable agent decisions",
+      "Embed agent logic into backend services for production monitoring and governance",
+      "Prototype agent delegation patterns and instrument interactions for later evaluation"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/alibaba/spring-ai-alibaba",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent-evaluation",
+      "spring-ai",
+      "agent delegation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/microsoft-agent-framework",
+    "repository": "microsoft/agent-framework",
+    "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+    "oneLiner": "Framework for building, orchestrating, and deploying multi-agent workflows",
+    "summary": "Provides a framework to build, orchestrate, and deploy AI agents and multi-agent workflows across Python and .NET. Uses modular agent components, runtime orchestration, and deployment helpers so teams can compose specialist agents, routing logic, and lifecycle management. Includes SDKs and templates for common orchestration patterns and production deployment pipelines.",
+    "whyItMatters": "As agents coordinate and delegate, understanding their interactions and reliability becomes essential for trust and safe deployment. A general-purpose agent framework makes it easier to standardize how agents are composed, instrumented, and governed, which in turn enables recording agent track records and running pre-deployment evaluations. Until teams adopt consistent runtime patterns, efforts to measure agent-to-agent reliability and continuous evaluation remain fragmented.",
+    "bestFor": "Teams building production multi-agent applications in Python or .NET that need structured orchestration, deployment, and lifecycle tooling.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 7016,
+    "forks": 1114,
+    "language": "Python",
+    "topics": [
+      "agent-framework",
+      "agentic-ai",
+      "agents",
+      "ai",
+      "dotnet",
+      "multi-agent",
+      "orchestration",
+      "python",
+      "sdk",
+      "workflows"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "python",
+      "dotnet",
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Compose specialist agents and orchestrate task delegation with routing and retries",
+      "Instrument agent interactions for pre-production evaluation and agent track records",
+      "Package and deploy agent workflows to production with standard runtime and lifecycle tools"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain agents"
+    ],
+    "githubUrl": "https://github.com/microsoft/agent-framework",
+    "keywords": [
+      "multi-agent orchestration",
+      "multi-agent trust",
+      "agent-framework",
+      "production agent monitoring"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/google-adk-go",
+    "repository": "google/adk-go",
+    "description": "An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "oneLiner": "Go SDK for building, evaluating, and deploying multi-agent systems",
+    "summary": "Provides a code-first Go toolkit to build, evaluate, and deploy AI agents with production-grade controls. Exposes SDK primitives for agent composition, message passing, and connector integrations (Vertex AI / Gemini) so teams can implement multi-agent workflows in Go. Includes evaluation hooks and telemetry points for monitoring agent behavior and lifecycle events.",
+    "whyItMatters": "As agents become autonomous and communicate with one another, operators need toolkits that make composition, testing, and deployment observable and repeatable. adk-go brings agent patterns and evaluation hooks into a systems language, making it easier to instrument agent interactions and capture trust-relevant signals. That visibility is essential for building agent track records and feeding continuous A2A evaluation and governance workflows.",
+    "bestFor": "Go teams building production multi-agent systems who need strong integrations with Google Vertex AI and observability for agent interactions.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 6857,
+    "forks": 520,
+    "language": "Go",
+    "topics": [
+      "a2a",
+      "agents",
+      "agents-sdk",
+      "ai",
+      "aiagentframework",
+      "gemini",
+      "genai",
+      "go",
+      "llm",
+      "mcp",
+      "multi-agent-collaboration",
+      "multi-agent-systems",
+      "sdk",
+      "vertex-ai"
+    ],
+    "protocols": [
+      "a2a",
+      "mcp"
+    ],
+    "integratesWith": [
+      "vertex-ai",
+      "google-cloud",
+      "gemini",
+      "llm"
+    ],
+    "useCases": [
+      "Compose specialist agents in Go with Vertex AI backends and instrument their interactions",
+      "Add evaluation hooks and logging for continuous A2A evaluation and agent track records",
+      "Deploy production agent services with built-in lifecycle and telemetry integration"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/google/adk-go",
+    "keywords": [
+      "multi-agent orchestration",
+      "a2a",
+      "agent-sdk",
+      "agent-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/internlm-mindsearch",
+    "repository": "InternLM/MindSearch",
+    "description": "🔍 An LLM-based Multi-agent Framework of Web Search Engine (like Perplexity.ai Pro and SearchGPT)",
+    "oneLiner": "LLM-driven multi-agent web search framework with role-based agent workflows",
+    "summary": "Implements a multi-agent web search framework that composes LLM-powered agents to perform search, summarization, and citation tasks. Agents coordinate via message passing and specialized roles (retriever, summarizer, verifier) to mimic modern LLM search assistants. Notable for its web-focused agent workflows and emphasis on combining retrieval with agent-level reasoning and citation generation.",
+    "whyItMatters": "As search assistants delegate subtasks (retrieval, synthesis, verification), tracking which agent produced which claim becomes critical for trust and provenance. MindSearch surfaces how role-based agents interact and where errors originate, helping teams reason about agent delegation and reliability. For reputational tooling, it provides concrete agent interactions and failure modes you can instrument and evaluate.",
+    "bestFor": "Researchers and engineers building experimental multi-agent search assistants who need a role-oriented, web-centric agent workflow to prototype retrieval, summarization, and verification pipelines.",
+    "layer": "tools",
+    "maturity": "experimental",
+    "stars": 6760,
+    "forks": 678,
+    "language": "JavaScript",
+    "topics": [
+      "ai-search-engine",
+      "gpt",
+      "llm",
+      "llms",
+      "multi-agent-systems",
+      "perplexity-ai",
+      "search",
+      "searchgpt",
+      "transformer",
+      "web-search"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Prototype search assistants that split retrieval, summarization, and verification across specialized agents",
+      "Analyze agent failure modes by tracing which agent introduced hallucinations or citation errors",
+      "Build pre-production demos that show provenance and agent role assignments for QA and evaluation"
+    ],
+    "comparableTo": [
+      "perplexity",
+      "searchgpt"
+    ],
+    "githubUrl": "https://github.com/InternLM/MindSearch",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "web-search",
+      "citation-tracing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/kyegomez-swarms",
+    "repository": "kyegomez/swarms",
+    "description": "The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai",
+    "oneLiner": "Enterprise-ready multi-agent orchestration with delegation and observability",
+    "summary": "Orchestrates large-scale multi-agent workflows for production systems. Uses a swarm director and configurable agent roles to route tasks, manage delegation, and aggregate results across specialists. Includes primitives for trees-of-thought, retry/failover strategies, and scalable async execution.",
+    "whyItMatters": "As agents get more autonomous, coordinating who does what and tracking outcomes becomes essential for trust and reliability. Swarms makes delegation explicit and observable, so teams can instrument agent interactions and detect failure modes. That visibility is a practical foundation for building agent track records, continuous evaluation, and governance around multi-agent systems.",
+    "bestFor": "Teams building production multi-agent systems that need structured delegation, failover, and visibility into agent interactions.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 5713,
+    "forks": 728,
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "ai",
+      "artificial-intelligence",
+      "chatgpt",
+      "gpt4",
+      "gpt4all",
+      "huggingface",
+      "langchain",
+      "langchain-python",
+      "machine-learning",
+      "multi-agent-systems",
+      "prompt-engineering",
+      "prompt-toolkit",
+      "prompting",
+      "swarms",
+      "tree-of-thoughts"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "huggingface",
+      "gpt-4",
+      "gpt4all",
+      "chatgpt",
+      "prompt-toolkit"
+    ],
+    "useCases": [
+      "Coordinate specialist agents to break down and solve complex tasks",
+      "Implement delegation, retry, and failover policies for reliable agent pipelines",
+      "Log and observe agent interactions to build agent track records and detect failure modes",
+      "Run scalable async multi-agent workflows integrated with LangChain or Hugging Face models"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/kyegomez/swarms",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "multi-agent trust",
+      "agent reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/mervinpraison-praisonai",
+    "repository": "MervinPraison/PraisonAI",
+    "description": "PraisonAI is a production-ready Multi AI Agents framework, designed to create AI Agents to automate and solve problems ranging from simple tasks to complex challenges. It provides a low-code solution to streamline the building and management of multi-agent LLM systems, emphasising simplicity, customisation, and effective human-agent collaboration.",
+    "oneLiner": "Low-code, production-ready framework for building and orchestrating multi-agent LLM systems",
+    "summary": "Enable construction and management of multi-agent LLM systems with a low-code Python framework. Provides agent templates, orchestration patterns, and human-in-the-loop hooks to compose agents that delegate, coordinate, and solve complex tasks. Distinctive for its production-ready focus and emphasis on customization and collaboration workflows.",
+    "whyItMatters": "As agents become more autonomous and delegate subtasks, teams need clear patterns for coordination, failure handling, and human oversight. PraisonAI gives practitioners a practical framework to build, run, and iterate multi-agent flows so you can expose agent behavior and diagnose interaction faults. That visibility is a prerequisite for measuring agent reliability and building trust across agent-to-agent workflows.",
+    "bestFor": "Teams building production multi-agent workflows who want a low-code SDK with human-in-the-loop controls and customization.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 5592,
+    "forks": 764,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agent-framework",
+      "ai-agent-sdk",
+      "ai-agents",
+      "ai-agents-framework",
+      "ai-agents-sdk",
+      "ai-framwork",
+      "aiagent",
+      "aiagentframework",
+      "aiagents",
+      "aiagentsframework",
+      "framework",
+      "multi-agent",
+      "multi-agent-collaboration",
+      "multi-agent-system",
+      "multi-agent-systems",
+      "multi-agents",
+      "multi-ai-agent",
+      "multi-ai-agents"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "Compose specialist agents to solve complex tasks and route subtasks automatically",
+      "Add human-in-the-loop checkpoints and governance to agent workflows",
+      "Iterate and deploy multi-agent pipelines with reusable agent templates and orchestration patterns"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain agents"
+    ],
+    "githubUrl": "https://github.com/MervinPraison/PraisonAI",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "production agent monitoring"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/coze-dev-coze-loop",
+    "repository": "coze-dev/coze-loop",
+    "description": "Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in AI agent development by providing full-lifecycle management capabilities from development, debugging, and evaluation to monitoring.  ",
+    "oneLiner": "Full-lifecycle agent ops: development, evaluation, and observability",
+    "summary": "Provides full-lifecycle management for AI agents, covering development, debugging, evaluation, and monitoring. Combines runtime observability with built-in evaluation hooks so you can run experiments, collect interaction logs, and surface failure modes. Ships as a Go platform focused on agent telemetry, prompt/playground tooling, and continuous evaluation pipelines.",
+    "whyItMatters": "As agent fleets become more autonomous, operators need end-to-end visibility into interactions, failures, and long-running performance trends. Coze-loop centralizes logs, metrics, and evaluation traces so teams can measure agent track record and iterate before deploying to production. That focus on continuous evaluation and observability makes it easier to detect agent reliability issues and improve multi-agent trust over time.",
+    "bestFor": "Teams running production or pre-production agent fleets who need integrated monitoring, debugging, and continuous evaluation.",
+    "layer": "operations",
+    "maturity": "production",
+    "stars": 5309,
+    "forks": 735,
+    "language": "Go",
+    "topics": [
+      "agent",
+      "agent-evaluation",
+      "agent-observability",
+      "agentops",
+      "ai",
+      "coze",
+      "eino",
+      "evaluation",
+      "langchain",
+      "llm-observability",
+      "llmops",
+      "monitoring",
+      "observability",
+      "open-source",
+      "openai",
+      "playground",
+      "prompt-management"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "eino"
+    ],
+    "useCases": [
+      "Run continuous agent evaluations and collect interaction traces for regression analysis",
+      "Instrument multi-agent systems to surface failure modes and prompt/response logs",
+      "Debug and iterate on agent prompts and policies in a reproducible playground before deployment"
+    ],
+    "comparableTo": [
+      "agentplayground",
+      "repkit"
+    ],
+    "githubUrl": "https://github.com/coze-dev/coze-loop",
+    "keywords": [
+      "multi-agent trust",
+      "agent-evaluation",
+      "agent-observability",
+      "agentops"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/agentops-ai-agentops",
+    "repository": "AgentOps-AI/agentops",
+    "description": "Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI",
+    "oneLiner": "Python SDK for agent monitoring, cost tracking, and per-agent benchmarking",
+    "summary": "Provides a Python SDK for monitoring AI agents, tracking LLM costs, and running benchmarks across agent frameworks. Collects interaction logs, metrics, and cost data from multiple providers and agent runtimes to give unified visibility. Includes built-in evaluation metrics and adapters for popular agent frameworks to standardize agent observability and benchmarking.",
+    "whyItMatters": "As multi-agent systems scale, operators need consistent signals about reliability, cost, and failure modes across heterogeneous stacks. AgentOps centralizes agent interaction logging, cost accounting, and benchmark hooks so teams can compare agent track records and spot regressions. That visibility is essential for building reputation-aware agent networks and automating pre-production checks.",
+    "bestFor": "Teams running multiple agent frameworks who need centralized observability, cost attribution, and repeatable evaluation before production.",
+    "layer": "operations",
+    "maturity": "production",
+    "stars": 5259,
+    "forks": 516,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agentops",
+      "agents-sdk",
+      "ai",
+      "anthropic",
+      "autogen",
+      "cost-estimation",
+      "crewai",
+      "evals",
+      "evaluation-metrics",
+      "groq",
+      "langchain",
+      "llm",
+      "mistral",
+      "ollama",
+      "openai",
+      "openai-agents"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "crewai",
+      "agno",
+      "openai",
+      "openai-agents",
+      "langchain",
+      "autogen",
+      "ag2",
+      "camelai",
+      "anthropic",
+      "mistral",
+      "ollama",
+      "groq"
+    ],
+    "useCases": [
+      "Centralize interaction logs and metrics from different agent frameworks for unified analysis",
+      "Attribute LLM costs to individual agents and workflows for budget and optimization",
+      "Run repeatable benchmarks and evaluation metrics to compare agent reliability and regressions",
+      "Integrate agent observability into pre-production checks and CI pipelines"
+    ],
+    "comparableTo": [
+      "langsmith",
+      "agent-playground"
+    ],
+    "githubUrl": "https://github.com/AgentOps-AI/agentops",
+    "keywords": [
+      "multi-agent trust",
+      "agent track record",
+      "production agent monitoring",
+      "a2a evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/giskard-ai-giskard-oss",
+    "repository": "Giskard-AI/giskard-oss",
+    "description": "🐢 Open-Source Evaluation & Testing library for LLM Agents",
+    "oneLiner": "Open-source LLM and agent evaluation, red-teaming, and continuous testing",
+    "summary": "Provides an open-source framework for evaluating and testing LLMs and agent behaviors. Runs red-team tests, metrics-driven evaluations, and fairness checks using configurable test suites and data sinks. Offers interactive dashboards, automated test pipelines, and connectors to common model providers for reproducible LLM/agent validation.",
+    "whyItMatters": "As agents are composed and delegated across services, systematic evaluation is required to surface failure modes and measure reliability. Giskard makes continuous evaluation and red-team testing practical, so teams can track agent track record and regression over time. For multi-agent trust, it supplies the metrics and test harnesses needed to compare agents and feed reputation systems like RepKit.",
+    "bestFor": "Teams validating LLMs or agent components before deployment who need automated tests, fairness checks, and dashboards for continuous agent evaluation.",
+    "layer": "evaluation",
+    "maturity": "production",
+    "stars": 5104,
+    "forks": 391,
+    "language": "Python",
+    "topics": [
+      "agent-evaluation",
+      "ai-red-team",
+      "ai-security",
+      "ai-testing",
+      "fairness-ai",
+      "llm",
+      "llm-eval",
+      "llm-evaluation",
+      "llm-security",
+      "llmops",
+      "ml-testing",
+      "ml-validation",
+      "mlops",
+      "rag-evaluation",
+      "red-team-tools",
+      "responsible-ai",
+      "trustworthy-ai"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "transformers",
+      "langchain"
+    ],
+    "useCases": [
+      "Run red-team and adversarial tests against LLM-driven agents to find unsafe behaviors",
+      "Automate regression and continuous evaluation pipelines for model updates",
+      "Measure fairness, robustness, and performance across model providers for pre-production gating"
+    ],
+    "comparableTo": [
+      "lm-eval-harness",
+      "evidently"
+    ],
+    "githubUrl": "https://github.com/Giskard-AI/giskard-oss",
+    "keywords": [
+      "agent-to-agent evaluation",
+      "multi-agent trust",
+      "ai-testing",
+      "llm-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/strands-agents-sdk-python",
+    "repository": "strands-agents/sdk-python",
+    "description": "A model-driven approach to building AI agents in just a few lines of code.",
+    "oneLiner": "Model-driven Python SDK for building observable multi-agent systems",
+    "summary": "Provides a model-driven Python SDK to build and run AI agents with minimal code. Uses declarative agent definitions and pluggable model backends to wire up multi-agent flows, tool use, and observability. Includes integrations for common LLM providers and telemetry hooks for tracing agent interactions.",
+    "whyItMatters": "As agents coordinate and delegate, understanding their behavior and provenance becomes essential for trust. Strands' SDK makes it easy to standardize agent construction and capture interaction traces, enabling consistent evaluation and debugging across deployments. That visibility helps teams move from ad-hoc scripts to reproducible agent pipelines suitable for tracking agent track record and failure modes.",
+    "bestFor": "Teams prototyping or deploying multi-agent applications who need rapid agent composition with telemetry and multi-backend LLM support.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 5054,
+    "forks": 636,
+    "language": "Python",
+    "topics": [
+      "agentic",
+      "agentic-ai",
+      "agents",
+      "ai",
+      "anthropic",
+      "autonomous-agents",
+      "bedrock",
+      "genai",
+      "litellm",
+      "llama",
+      "llm",
+      "machine-learning",
+      "mcp",
+      "multi-agent-systems",
+      "ollama",
+      "openai",
+      "opentelemetry",
+      "python",
+      "strands-agents"
+    ],
+    "protocols": [
+      "mcp"
+    ],
+    "integratesWith": [
+      "openai",
+      "anthropic",
+      "bedrock",
+      "llama",
+      "ollama",
+      "litellm",
+      "opentelemetry"
+    ],
+    "useCases": [
+      "Compose specialized agents and delegate subtasks with declarative agent definitions",
+      "Instrument agent interactions for tracing and telemetry to debug failure modes",
+      "Swap model backends (openai, anthropic, llama, bedrock, ollama) while keeping the same agent logic"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/strands-agents/sdk-python",
+    "keywords": [
+      "multi-agent orchestration",
+      "multi-agent trust",
+      "agent-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/yeachan-heo-oh-my-claudecode",
+    "repository": "Yeachan-Heo/oh-my-claudecode",
+    "description": "Multi-agent orchestration for Claude Code with 5 execution modes: Autopilot (autonomous), Ultrapilot (3-5x parallel), Swarm (coordinated agents), Pipeline (sequential chains), Ecomode (token-efficient). 31+ skills, 32 specialized agents, zero learning curve.",
+    "oneLiner": "Claude Code multi-agent orchestration with five execution modes",
+    "summary": "Orchestrates multi-agent workflows for Claude Code with five execution modes (autopilot, ultrapilot, swarm, pipeline, ecomode) to match latency, cost, and parallelism needs. Provides 32 specialized agents and 31+ skills so teams can compose pipelines, run coordinated swarms, or launch massively parallel workers without custom agent engineering. Distinctive token-saving ecomode and built-in parallelism (3–5x ultrapilot) make it practical for large-scale code generation and experimentation.",
+    "whyItMatters": "As agentic coding scales, teams need ways to exercise, compare, and harden agent interactions before production. This project makes it easy to run different orchestration patterns and stress agent collaboration modes, which surfaces failure modes, performance variance, and delegation breakdowns. That visibility is essential for building agent track records and enabling continuous agent-to-agent evaluation across modes.",
+    "bestFor": "Engineers and teams building and stress-testing agentic coding workflows who want rapid experimentation with orchestration patterns and parallel execution.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 5001,
+    "forks": 355,
+    "language": "TypeScript",
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "automation",
+      "claude",
+      "claude-code",
+      "multi-agent-systems",
+      "oh-my-opencode",
+      "opencode",
+      "parallel-execution",
+      "vibe-coding"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "anthropic",
+      "claude",
+      "typescript"
+    ],
+    "useCases": [
+      "Run parallel code-generation workers to benchmark agent throughput and failure modes",
+      "Chain specialized agents in pipelines for complex code tasks and compare outcomes",
+      "Execute swarm and ultrapilot modes to stress-test agent coordination and measure reliability"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "agent reliability",
+      "multi-agent trust"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/casibase-casibase",
+    "repository": "casibase/casibase",
+    "description": "⚡️AI Cloud OS: Open-source enterprise-level AI knowledge base and MCP (model-context-protocol)/A2A (agent-to-agent) management platform with admin UI, user management and Single-Sign-On⚡️, supports ChatGPT, Claude, Llama, Ollama, HuggingFace, etc., chat bot demo: https://ai.casibase.com, admin UI demo: https://ai-admin.casibase.com",
+    "oneLiner": "Enterprise AI Cloud OS with MCP/A2A routing and admin UI",
+    "summary": "Provides an open-source AI Cloud OS for managing knowledge bases and agent-to-agent workflows with built-in MCP/A2A support. Implements model-context-protocol (MCP) and agent-to-agent routing alongside an admin UI, user management and SSO for enterprise deployments. Connects to ChatGPT, Claude, Llama, Hugging Face and other LLM providers for RAG, chatbots and multi-agent coordination.",
+    "whyItMatters": "As agents interact and delegate, a standard way to route context and manage identities is essential for trust and reproducibility. Casibase gives teams an operational surface for agent interactions and audit trails, making agent behavior and delegation easier to inspect. That visibility is a necessary foundation for tracking agent track records, reputation signals and pre-production evaluation pipelines.",
+    "bestFor": "Teams building production multi-agent systems who need MCP/A2A routing, admin controls, and integrations with major LLM providers.",
+    "layer": "protocols",
+    "maturity": "production",
+    "stars": 4427,
+    "forks": 524,
+    "language": "Go",
+    "topics": [
+      "a2a",
+      "agent",
+      "agi",
+      "casibase",
+      "chatbot",
+      "chatgpt",
+      "claude",
+      "gemini",
+      "gpt",
+      "huggingface",
+      "knowledge-base",
+      "langchain",
+      "llama",
+      "llm",
+      "manus",
+      "mcp",
+      "model-context-protocol",
+      "multi-agent",
+      "openai",
+      "rag"
+    ],
+    "protocols": [
+      "a2a",
+      "mcp",
+      "ag-ui"
+    ],
+    "integratesWith": [
+      "openai",
+      "anthropic",
+      "huggingface",
+      "llama",
+      "ollama",
+      "langchain"
+    ],
+    "useCases": [
+      "Manage agent-to-agent conversations and delegate subtasks with audit logs",
+      "Deploy RAG-powered chatbots with centralized knowledge base and SSO",
+      "Integrate multiple LLM providers and standardize context delivery via MCP",
+      "Provide admin controls and user management for enterprise agent deployments"
+    ],
+    "comparableTo": [
+      "crewai",
+      "autogen"
+    ],
+    "githubUrl": "https://github.com/casibase/casibase",
+    "keywords": [
+      "multi-agent trust",
+      "a2a",
+      "mcp",
+      "agent-to-agent evaluation",
+      "agent governance"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/ag2ai-ag2",
+    "repository": "ag2ai/ag2",
+    "description": "AG2 (formerly AutoGen): The Open-Source AgentOS. Join us at: https://discord.gg/sNGSwQME3x",
+    "oneLiner": "Open-source agent framework for composing and orchestrating multi-agent systems",
+    "summary": "Implements an open-source agent framework for building, orchestrating, and testing multi-agent systems. Provides agent primitives, conversation routing, and task delegation patterns so developers can compose specialist agents and director-style orchestration. Includes SDKs and exchangable LLM backends for building reproducible multi-agent workflows and simulations.",
+    "whyItMatters": "As agents become more autonomous, understanding interaction patterns and failure modes across agents is essential for trust. AG2 gives teams a repeatable platform to exercise delegation, observe dialogues, and reproduce behaviours — a practical foundation for agent-to-agent evaluation and reputation experiments. Until now, teams lacked a widely adopted, open framework that balances orchestration primitives with tooling for iterative testing and development.",
+    "bestFor": "Teams building and testing multi-agent workflows who need a flexible, production-ready framework for orchestration and simulation.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 4105,
+    "forks": 525,
+    "language": "Python",
+    "topics": [
+      "a2a",
+      "ag2",
+      "agent-framework",
+      "agentic",
+      "agentic-ai",
+      "ai",
+      "ai-agents-framework",
+      "aiagents",
+      "genai",
+      "llm",
+      "llms",
+      "mcp",
+      "multi-agent",
+      "multi-agent-system",
+      "open-source",
+      "python"
+    ],
+    "protocols": [
+      "a2a",
+      "mcp",
+      "ag-ui"
+    ],
+    "integratesWith": [
+      "openai",
+      "langchain",
+      "huggingface"
+    ],
+    "useCases": [
+      "Simulating agent delegations to reproduce multi-agent system failures",
+      "Building pipelines of specialist agents with director-style orchestration",
+      "Running pre-production tests and behavior-driven scenarios for agent reliability"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/ag2ai/ag2",
+    "keywords": [
+      "multi-agent trust",
+      "agent-framework",
+      "agent-to-agent evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/langroid-langroid",
+    "repository": "langroid/langroid",
+    "description": "Harness LLMs with Multi-Agent Programming",
+    "oneLiner": "Python framework for building and orchestrating multi-agent LLM workflows",
+    "summary": "Provides a Python framework to build multi-agent LLM applications and agent workflows. Uses agent abstractions, task delegation patterns, and pluggable connectors (LLMs, retrievers) to compose collaboratives of specialists. Distinctive features include conversational agent choreography, function-calling support, and retrieval-augmented generation integrations for grounded responses.",
+    "whyItMatters": "As agent systems grow, coordinating specialists and tracking their behavior becomes essential for trust and reliability. Langroid makes it easier to prototype multi-agent orchestration and delegation patterns so teams can observe how agents interact and where failures arise. That visibility is a practical first step toward agent-to-agent evaluation and building reputational signals across runs.",
+    "bestFor": "Teams prototyping or shipping multi-agent applications that need structured agent delegation, RAG integration, and conversational orchestration.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 3874,
+    "forks": 355,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "chatgpt",
+      "function-calling",
+      "gpt",
+      "gpt-4",
+      "gpt4",
+      "information-retrieval",
+      "language-model",
+      "llama",
+      "llm",
+      "llm-agent",
+      "llm-framework",
+      "local-llm",
+      "multi-agent-systems",
+      "openai-api",
+      "rag",
+      "retrieval-augmented-generation"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "llama",
+      "huggingface",
+      "local-llm",
+      "retrieval-augmented-generation"
+    ],
+    "useCases": [
+      "Compose specialist agents (researcher, writer, verifier) to collaborate on complex tasks",
+      "Prototype agent delegation strategies and workflow routing with RAG-backed evidence",
+      "Run pre-production experiments to observe agent failure modes and interaction patterns"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/langroid/langroid",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "retrieval-augmented-generation",
+      "multi-agent trust"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/jetbrains-koog",
+    "repository": "JetBrains/koog",
+    "description": "Koog is the official Kotlin framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems",
+    "oneLiner": "Kotlin framework for predictable, fault-tolerant multi-platform AI agents",
+    "summary": "Provides a Kotlin-first framework for building predictable, fault-tolerant AI agents across JVM, Android, iOS, and browser runtimes. Uses opinionated primitives for agent lifecycle, retrying, state management, and connector adapters to multiple LLM providers so agents behave consistently across environments. Includes integrations for common LLM backends and platform SDKs to simplify production deployment of agentic systems.",
+    "whyItMatters": "As agents become distributed across services and devices, predictable behaviour and consistent failure handling are crucial for trust. Koog makes agent reliability a first-class concern by baking fault tolerance, retries, and uniform connector behaviour into the framework. That consistency helps surface reliable agent track records and reduces brittle, deployment-specific failure modes that break agent-to-agent evaluations.",
+    "bestFor": "Kotlin/JVM teams building production agents that must run across backend, mobile, and browser environments with consistent behaviour.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 3706,
+    "forks": 312,
+    "language": "Kotlin",
+    "topics": [
+      "agentframework",
+      "agentic-ai",
+      "agents",
+      "ai",
+      "ai-agents-framework",
+      "aiagentframework",
+      "android-ai",
+      "anthropic",
+      "genai",
+      "generative-ai",
+      "java",
+      "jvm",
+      "kotlin",
+      "ktor",
+      "llm",
+      "mcp",
+      "multi-agent-systems",
+      "ollama",
+      "openai",
+      "spring"
+    ],
+    "protocols": [
+      "mcp"
+    ],
+    "integratesWith": [
+      "openai",
+      "anthropic",
+      "ollama",
+      "kotlin",
+      "spring",
+      "ktor",
+      "jvm",
+      "android"
+    ],
+    "useCases": [
+      "Implementing production-ready agents with built-in retry and fault-handling across backend and mobile",
+      "Standardizing connectors to OpenAI, Anthropic, and Ollama to ensure consistent agent responses in evaluation",
+      "Running cross-platform agent prototypes that mirror production orchestration and failure modes for pre-production testing"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/JetBrains/koog",
+    "keywords": [
+      "multi-agent trust",
+      "kotlin",
+      "agent reliability",
+      "mcp"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/langchain-ai-langchain-mcp-adapters",
+    "repository": "langchain-ai/langchain-mcp-adapters",
+    "description": "LangChain 🔌 MCP",
+    "oneLiner": "LangChain adapters for the MCP protocol to connect agents across multi-agent chat networks",
+    "summary": "Provides LangChain adapters for the MCP (Multi-Chat Protocol) to enable agent-to-agent messaging and conversation routing. Adapts LangChain agent constructs to MCP message formats and transport patterns so agents built with LangChain can join MCP networks. Includes connectors and helpers that simplify wiring LangChain flows into multi-agent chat environments.",
+    "whyItMatters": "As agents communicate across heterogeneous systems, a shared protocol layer is essential for interoperability and reliable evaluation. These adapters let LangChain agents participate in MCP-based networks, making it practical to collect interaction logs, track agent behavior, and compare agents under consistent messaging semantics. That visibility is a prerequisite for trustworthy agent-to-agent evaluation and building agent track records.",
+    "bestFor": "Developers who need to plug LangChain agents into MCP-based multi-agent environments for interoperability, logging, and evaluation.",
+    "layer": "protocols",
+    "maturity": "production",
+    "stars": 3334,
+    "forks": 360,
+    "language": "Python",
+    "topics": [
+      "langchain",
+      "langgraph",
+      "mcp",
+      "python",
+      "tools"
+    ],
+    "protocols": [
+      "mcp"
+    ],
+    "integratesWith": [
+      "langchain",
+      "langgraph"
+    ],
+    "useCases": [
+      "Integrate LangChain agents into MCP networks to record cross-agent interactions for later evaluation",
+      "Enable multi-agent orchestration by translating LangChain messages to MCP format and back",
+      "Collect standardized conversation logs to build agent track records and analyze failure modes"
+    ],
+    "comparableTo": [
+      "langgraph",
+      "autogen"
+    ],
+    "githubUrl": "https://github.com/langchain-ai/langchain-mcp-adapters",
+    "keywords": [
+      "mcp",
+      "multi-agent orchestration",
+      "agent-to-agent evaluation",
+      "langchain"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/truera-trulens",
+    "repository": "truera/trulens",
+    "description": "Evaluation and Tracking for LLM Experiments and AI Agents",
+    "oneLiner": "Evaluate and track LLMs and AI agents with observability and custom metrics",
+    "summary": "Provides evaluation, tracking, and observability for LLM experiments and AI agents. Captures model inputs/outputs, custom metrics, and traces to let you measure agent behavior over time. Offers configurable dashboards, explainability hooks, and integrations so evaluations plug into existing LLM toolchains.",
+    "whyItMatters": "As agents interact and delegate, reproducible evaluation and historical tracking are essential to judge reliability and failure modes. Trulens gives teams a consistent place to record agent runs, compute custom quality metrics, and inspect behavior — turning ad-hoc testing into continuous agent evaluation. That historical signal is critical for building agent track records and trustable RepKit-style workflows.",
+    "bestFor": "Teams running LLM experiments or multi-agent workflows who need reproducible evaluation, observability, and explainability for agent behavior.",
+    "layer": "evaluation",
+    "maturity": "production",
+    "stars": 3080,
+    "forks": 248,
+    "language": "Python",
+    "topics": [
+      "agent-evaluation",
+      "agentops",
+      "ai-agents",
+      "ai-monitoring",
+      "ai-observability",
+      "evals",
+      "explainable-ml",
+      "llm-eval",
+      "llm-evaluation",
+      "llmops",
+      "llms",
+      "machine-learning",
+      "neural-networks"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Instrument agent conversations to log interactions and compute reproducible metrics",
+      "Run continuous evaluation pipelines that compare agent versions and track regressions",
+      "Inspect agent failure modes with traces and explainability hooks for postmortem analysis"
+    ],
+    "comparableTo": [
+      "openai-evals",
+      "wandb"
+    ],
+    "githubUrl": "https://github.com/truera/trulens",
+    "keywords": [
+      "agent-evaluation",
+      "agent track record",
+      "continuous agent evaluation",
+      "agent reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/paper2poster-paper2poster",
+    "repository": "Paper2Poster/Paper2Poster",
+    "description": "[NeurIPS 2025 D&B] Open-source Multi-agent Poster Generation from Papers",
+    "oneLiner": "Multi-agent pipeline that turns papers into posters and slide decks",
+    "summary": "Generates scientific posters and slides from research papers using a multi-agent pipeline. Agents split the task into extraction, layout, visual generation, and copy refinement, then collaborate to produce PPTX/poster output. Distinctive features include specialist agents for figure handling and iterative critique rounds to improve visual and textual fidelity.",
+    "whyItMatters": "As agents tackle creative synthesis tasks, orchestrating specialists and checking outputs becomes essential for reliability. Paper2Poster exposes coordination and failure modes in multi-agent pipelines—showing where delegation succeeds or breaks down and enabling reproducible evaluation of those interactions. That visibility helps teams design better trust signals and evaluation hooks for agent-to-agent workflows.",
+    "bestFor": "Researchers and teams prototyping multi-agent document-to-visual workflows and studying agent delegation and output quality.",
+    "layer": "tools",
+    "maturity": "experimental",
+    "stars": 3077,
+    "forks": 209,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "multi-agent-systems",
+      "paper",
+      "poster",
+      "pptx",
+      "task-automation"
+    ],
+    "protocols": [],
+    "integratesWith": [],
+    "useCases": [
+      "Convert academic papers into conference posters and slide decks automatically",
+      "Prototype and test multi-agent delegation patterns for content extraction and layout",
+      "Analyze failure modes and quality trade-offs in agent-generated visuals and copy"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/Paper2Poster/Paper2Poster",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "paper-to-poster",
+      "multi-agent"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/scisharp-botsharp",
+    "repository": "SciSharp/BotSharp",
+    "description": "AI Multi-Agent Framework in .NET",
+    "oneLiner": "C# framework for building and orchestrating multi-agent chatbots",
+    "summary": "Implements a C# framework for building multi-agent AI chatbots and agent-based applications. Uses modular agents, intent handling, and runtime orchestration to let developers compose conversational agents and specialist sub-agents. Includes connectors for LLM providers and extensible pipelines for message routing and handling.",
+    "whyItMatters": "As teams build multi-agent systems, they need language-native frameworks that integrate with existing stacks and make agent composition straightforward. BotSharp gives .NET developers a practical path to prototype and deploy agent networks, which helps surface interaction patterns and failure modes early. For agent-to-agent evaluation and trust, having a production-ready C# agent framework means you can capture interaction logs, track agent behavior, and run continuous assessment inside a familiar environment.",
+    "bestFor": ".NET teams building production chatbots or multi-agent systems that need a language-native SDK and runtime.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 3001,
+    "forks": 613,
+    "language": "C#",
+    "topics": [
+      "ai-agent",
+      "chatbot",
+      "multi-agent"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Compose specialist conversational agents and route user requests among them",
+      "Prototype multi-agent workflows in a .NET stack before production deployment",
+      "Integrate multiple LLM providers into a single agent pipeline for A/B or failover testing",
+      "Capture agent interaction logs to feed downstream evaluation or reputation systems"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/SciSharp/BotSharp",
+    "keywords": [
+      "multi-agent",
+      "multi-agent orchestration",
+      "agent-reliability",
+      "chatbot"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/pipeshub-ai-pipeshub-ai",
+    "repository": "pipeshub-ai/pipeshub-ai",
+    "description": "PipesHub is a fully extensible and explainable workplace AI platform for enterprise search and workflow automation",
+    "oneLiner": "Workplace AI platform for explainable multi-agent workflows",
+    "summary": "Orchestrates workplace AI workflows for enterprise search and automation. Provides an extensible, explainable platform that connects connectors (notion, gmail, drive, slack) with agent chains and RAG pipelines to build repeatable automations. Includes tooling for inspection and explainability so teams can trace how results were produced and which agents contributed to an outcome.",
+    "whyItMatters": "As organizations adopt agent-based automations, understanding who did what and why becomes essential for trust and governance. PipesHub surfaces provenance and explanation for agent actions, making it easier to evaluate agent reliability and uncover failure modes before they reach users. That explainability combined with built-in connectors helps teams treat agent behavior and track records as first-class operational data.",
+    "bestFor": "Engineering teams building enterprise RAG and automation flows that need connectors, explainability, and operational visibility.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 2603,
+    "forks": 404,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agents",
+      "ai",
+      "drive",
+      "glean",
+      "gmail",
+      "knowledge-graph",
+      "langchain",
+      "langgraph",
+      "llamaparse",
+      "notion",
+      "ollama",
+      "perplexity",
+      "python",
+      "rag",
+      "slack"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "langgraph",
+      "notion",
+      "gmail",
+      "slack",
+      "ollama",
+      "perplexity",
+      "llamaparse",
+      "drive",
+      "glean"
+    ],
+    "useCases": [
+      "Connect enterprise sources (notion, gmail, drive) into RAG pipelines for searchable knowledge workflows",
+      "Compose and debug agent chains with explainability to diagnose multi-agent failures",
+      "Automate workplace tasks (emails, Slack actions, doc updates) while tracing agent provenance"
+    ],
+    "comparableTo": [
+      "langchain",
+      "langgraph",
+      "autogen"
+    ],
+    "githubUrl": "https://github.com/pipeshub-ai/pipeshub-ai",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "explainability",
+      "rag"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/evoagentx-evoagentx",
+    "repository": "EvoAgentX/EvoAgentX",
+    "description": "🚀 EvoAgentX: Building a Self-Evolving Ecosystem of AI Agents",
+    "oneLiner": "Self-evolving multi-agent framework with continuous evaluation and memory",
+    "summary": "Implements a framework for building self-evolving multi-agent systems that adapt through iterative evaluation and feedback. Agents execute tasks, log interactions, and mutate behaviors based on performance signals and memory to improve over time. Includes tooling for RAG, memory stores, and agent orchestration to support continuous improvement cycles.",
+    "whyItMatters": "As agents become more autonomous, a static deployment quickly degrades without feedback loops; EvoAgentX embeds evolution into the runtime so agents learn from failures and successes. The challenge of measuring agent reliability over time is addressed by continuous evaluation and behavior mutation, which surfaces reproducible failure modes and emergent capabilities. For agent-to-agent trust and reputation work, EvoAgentX provides the practical scaffolding to collect interaction histories and derive track records instead of relying only on one-off benchmarks.",
+    "bestFor": "Teams building production multi-agent systems that need continuous improvement, interaction logging, and reproducible agent track records.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 2524,
+    "forks": 202,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agents",
+      "llms",
+      "memory",
+      "multi-agent-systems",
+      "natural-language-processing",
+      "rag",
+      "self-evolving",
+      "tool",
+      "tools"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "When you need to record agent interactions and build an agent track record for reputation-aware routing",
+      "When you want continuous agent evaluation and mutation to reduce repeated failure modes",
+      "When you need RAG and memory integration for agents that adapt behavior across runs"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/EvoAgentX/EvoAgentX",
+    "keywords": [
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "self-evolving",
+      "continuous agent evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/fareedkhan-dev-all-agentic-architectures",
+    "repository": "FareedKhan-dev/all-agentic-architectures",
+    "description": "Implementation of 17+ agentic architectures designed for practical use across different stages of AI system development.",
+    "oneLiner": "Collection of 17+ runnable agentic architectures for practical comparison",
+    "summary": "Showcases and implements 17+ agentic architectures as runnable notebooks for practical experimentation. Presents patterns from single-agent loops to multi-agent delegation, with code and design notes so practitioners can reproduce and adapt each architecture. Highlights concrete wiring and decision points (prompting, state, orchestration) so you can compare architectures side-by-side.",
+    "whyItMatters": "As agent systems proliferate, choosing an architecture dictates how failures, delegation, and trust surface in practice. This collection makes architecture trade-offs explicit, enabling teams to evaluate how different designs produce agent behaviour, observability needs, and failure modes. That clarity helps teams build reproducible agent track records and informs A2A evaluation strategies.",
+    "bestFor": "Researchers and engineering teams prototyping agent designs who need runnable examples to compare delegation, orchestration, and failure modes.",
+    "layer": "tools",
+    "maturity": "reference",
+    "stars": 2428,
+    "forks": 418,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "langchain",
+      "langgraph",
+      "langsmith",
+      "llm"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "langgraph",
+      "langsmith",
+      "llm"
+    ],
+    "useCases": [
+      "Compare delegation patterns to see how agent responsibility and failure modes propagate",
+      "Prototype multi-agent orchestration flows to inform pre-production testing and observability design",
+      "Teach or document agent design decisions with runnable examples and trade-offs"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/FareedKhan-dev/all-agentic-architectures",
+    "keywords": [
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "agentic-ai"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/camel-ai-oasis",
+    "repository": "camel-ai/oasis",
+    "description": "🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents. ",
+    "oneLiner": "Large-scale LLM agent social simulations for emergent behavior and trust analysis",
+    "summary": "Simulates open-ended social environments populated by up to one million LLM-driven agents to study emergent behaviors. Runs agent-based simulations where each agent has messaging, goals, and simple decision rules, and scales through batching and efficient environment steps. Notable for its focus on language-grounded social interaction and large population experiments for research-scale insights.",
+    "whyItMatters": "As agents interact at scale, isolated benchmarks miss system-level failure modes and reputation dynamics that emerge from many-to-many communication. OASIS gives researchers and practitioners a playground to observe agent-to-agent evaluation, track emergent trust signals, and stress-test policies before deployment. This kind of large-scale simulation helps reveal agent failure modes, delegation breakdowns, and the formation of agent track records that small tests cannot surface.",
+    "bestFor": "Researchers and teams wanting to study emergent multi-agent behaviors, agent-to-agent evaluation, and reputation dynamics at research scale.",
+    "layer": "tools",
+    "maturity": "experimental",
+    "stars": 2423,
+    "forks": 267,
+    "language": "Python",
+    "topics": [
+      "agent-based-framework",
+      "agent-based-simulation",
+      "ai-societies",
+      "deep-learning",
+      "large-language-models",
+      "large-scale",
+      "llm-agents",
+      "multi-agent-systems",
+      "natural-language-processing"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Modeling how agent reputations and social norms emerge in large populations",
+      "Stress-testing delegation and agent failure modes before production rollout",
+      "Generating datasets for A2A evaluation and continuous agent evaluation research"
+    ],
+    "comparableTo": [
+      "agent playground",
+      "repkit"
+    ],
+    "githubUrl": "https://github.com/camel-ai/oasis",
+    "keywords": [
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "multi-agent simulation",
+      "agent reputation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/moazbuilds-codemachine-cli",
+    "repository": "moazbuilds/CodeMachine-CLI",
+    "description": "CLI-native orchestration engine for autonomous workflows and production-ready code. ⚡️",
+    "oneLiner": "CLI-first orchestration for reproducible multi-agent developer workflows",
+    "summary": "Orchestrates autonomous developer workflows from the command line. Uses a CLI-native engine to wire multi-step agents, scaffolding code and running production-ready automation pipelines with explicit task delegation. Distinctive for its developer-first UX and focus on reproducible, scriptable agent workflows rather than GUI-driven orchestration.",
+    "whyItMatters": "As agents take on more end-to-end development tasks, understanding who did what and reproducing runs becomes essential for trust and audits. CodeMachine-CLI makes agent behavior observable and repeatable by codifying flows as CLI-driven pipelines, which helps capture agent track records and simplifies pre-production testing. Until now many orchestration tools favored GUI builders; this repo emphasizes reproducibility and integration into developer workflows, which matters for operational trust and evaluation.",
+    "bestFor": "Developer teams who want to script, version, and run autonomous code-generation pipelines from the command line.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 2244,
+    "forks": 224,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "automation",
+      "cli",
+      "cli-tool",
+      "code-generation",
+      "developer-tools",
+      "generative-ai",
+      "multi-agent-systems",
+      "orchestration",
+      "scaffolding",
+      "workflow-automation"
+    ],
+    "protocols": [],
+    "integratesWith": [],
+    "useCases": [
+      "Automate end-to-end code generation and scaffolding as versioned CLI pipelines",
+      "Run reproducible agent workflows in CI to catch failures before deployment",
+      "Script and compose specialist agents for iterative development tasks",
+      "Capture runnable traces of agent actions for post-run review and debugging"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/moazbuilds/CodeMachine-CLI",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "production agent monitoring",
+      "cli automation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/agentuniverse-ai-agentuniverse",
+    "repository": "agentuniverse-ai/agentUniverse",
+    "description": "agentUniverse is a LLM multi-agent framework that allows developers to easily build multi-agent applications. ",
+    "oneLiner": "Python framework for composing and orchestrating multi-agent LLM applications",
+    "summary": "Builds and orchestrates multi-agent applications with a Python SDK and runtime. Uses role-based agents and message-passing to let developers compose specialist agents, delegate subtasks, and coordinate complex workflows. Includes utilities for conversation management, task routing, and extensible agent behaviors that speed prototyping and deployment.",
+    "whyItMatters": "As agents delegate work to other agents, understanding how components interact and fail becomes essential for trust and evaluation. agentUniverse makes it easier to construct realistic multi-agent scenarios where you can observe delegation patterns and surface failure modes. That visibility is a necessary first step toward agent-to-agent evaluation, reputation tracking, and pre-production testing.",
+    "bestFor": "Teams prototyping or deploying multi-agent workflows that need structured orchestration and clear agent responsibilities.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 2084,
+    "forks": 365,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agents",
+      "autonomous",
+      "awesome",
+      "awesome-list",
+      "llm",
+      "multi-agent",
+      "python"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "Compose specialist agents to jointly solve complex tasks with controlled delegation",
+      "Simulate multi-agent workflows to surface agent failure modes before production",
+      "Prototype agent pipelines and routing policies for later integration with evaluation/monitoring",
+      "Create reproducible scenarios for manual or automated agent-to-agent evaluation"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/agentuniverse-ai/agentUniverse",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "multi-agent trust",
+      "agent-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/marlbenchmark-on-policy",
+    "repository": "marlbenchmark/on-policy",
+    "description": "This is the official implementation of Multi-Agent PPO (MAPPO).",
+    "oneLiner": "Official MAPPO implementation for benchmarking cooperative multi-agent policies",
+    "summary": "Implements Multi-Agent PPO (MAPPO) for training and benchmarking cooperative multi-agent policies. Provides the official algorithm implementation with training loops, environment wrappers, and evaluation scripts for common MARL testbeds like SMAC and Hanabi. Includes reproducible configs and checkpoints to compare MAPPO performance across environments and research baselines.",
+    "whyItMatters": "As multi-agent systems proliferate, consistent evaluation is essential to judge coordination, robustness, and failure modes. MAPPO offers a standardized policy-gradient baseline for comparing cooperative behaviors and emergent failures across environments. For agent-to-agent evaluation and agent track record building, reliable MARL benchmarks like this let teams quantify how policy changes affect interaction quality and reliability.",
+    "bestFor": "Researchers and engineers benchmarking cooperative multi-agent algorithms or validating agent policies on SMAC, Hanabi, and StarCraft II scenarios.",
+    "layer": "evaluation",
+    "maturity": "production",
+    "stars": 1881,
+    "forks": 364,
+    "language": "Python",
+    "topics": [
+      "algorithms",
+      "hanabi",
+      "mappo",
+      "mpes",
+      "multi-agent",
+      "ppo",
+      "smac",
+      "starcraftii"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "smac",
+      "hanabi",
+      "starcraftii",
+      "pytorch",
+      "python"
+    ],
+    "useCases": [
+      "Benchmark MAPPO on SMAC or Hanabi to compare cooperative policies",
+      "Validate multi-agent coordination and failure modes before deployment",
+      "Generate reproducible training runs and checkpoints for agent-to-agent evaluation pipelines"
+    ],
+    "comparableTo": [
+      "pymarl",
+      "smac"
+    ],
+    "githubUrl": "https://github.com/marlbenchmark/on-policy",
+    "keywords": [
+      "multi-agent",
+      "mappo",
+      "multi-agent evaluation",
+      "marL"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/yomorun-yomo",
+    "repository": "yomorun/yomo",
+    "description": "🦖 Serverless AI Agent Framework with Geo-distributed Edge AI Infra.",
+    "oneLiner": "QUIC-based A2A/MCP runtime for geo-distributed, low-latency agent communication",
+    "summary": "Implements a serverless, geo-distributed runtime for AI agents that communicates over low-latency protocols. Uses QUIC-based transport and an A2A/MCP-inspired messaging layer to route real-time agent interactions and function-calls across edge nodes. Includes SDK and runtime primitives in Go for stream processing, function-calling, and distributed orchestration at the edge.",
+    "whyItMatters": "As agents move to distributed, latency-sensitive deployments, a lightweight, protocol-level runtime matters for trust and evaluation: you need reproducible, observable agent interactions across regions. Yomo exposes the communication primitives and routing patterns that let you capture agent interaction logs, latency profiles, and function-call traces—signals that feed reputation and A2A evaluation. Until now most agent frameworks focused on orchestration at a single cloud region; Yomo makes geo-distributed agent communications and their failure modes first-class.",
+    "bestFor": "Teams building latency-sensitive, geo-distributed agent systems that need a production-grade A2A transport and function-calling runtime.",
+    "layer": "protocols",
+    "maturity": "production",
+    "stars": 1880,
+    "forks": 140,
+    "language": "Go",
+    "topics": [
+      "a2a-protocol",
+      "chatgpt",
+      "claude-code",
+      "cursor",
+      "distributed-cloud",
+      "function-calling",
+      "geodistributedsystems",
+      "low-latency",
+      "mcp",
+      "openai",
+      "quic",
+      "realtime",
+      "serverless",
+      "stream-processing",
+      "yomo"
+    ],
+    "protocols": [
+      "a2a",
+      "mcp",
+      "openai-functions"
+    ],
+    "integratesWith": [
+      "openai",
+      "anthropic",
+      "quic"
+    ],
+    "useCases": [
+      "Run low-latency agent-to-agent interactions across regions for real-time coordination",
+      "Capture function-call and stream traces at the transport layer for agent evaluation",
+      "Deploy serverless agent components to edge nodes to reduce latency and observe failure modes"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/yomorun/yomo",
+    "keywords": [
+      "a2a-protocol",
+      "multi-agent orchestration",
+      "edge-ai"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/utiasdsl-gym-pybullet-drones",
+    "repository": "utiasDSL/gym-pybullet-drones",
+    "description": "PyBullet Gymnasium environments for single and multi-agent reinforcement learning of quadcopter control",
+    "oneLiner": "PyBullet Gymnasium drone environments for single- and multi-agent RL",
+    "summary": "Provides PyBullet + Gymnasium environments for single- and multi-agent quadcopter control. Exposes configurable physics, sensors, and reward setups so you can train and evaluate RL agents in realistic simulated flight scenarios. Includes multi-agent scenarios and baselines that make it straightforward to reproduce control experiments and failure cases.",
+    "whyItMatters": "As agents move from toy tasks to physical-world action, high-fidelity simulation is essential for assessing safety, failure modes, and coordination between agents. These drone environments let teams test agent behaviors and interaction patterns before real-world deployment, supporting reproducible A2A evaluation and pre-production agent testing. Having a common simulated ground truth helps quantify agent track record and compare control strategies under identical conditions.",
+    "bestFor": "Researchers and engineers who need reproducible drone simulation for training, testing, and evaluating single- or multi-agent control policies.",
+    "layer": "evaluation",
+    "maturity": "production",
+    "stars": 1831,
+    "forks": 512,
+    "language": "Python",
+    "topics": [
+      "betaflight",
+      "control",
+      "crazyflie",
+      "gym",
+      "gymnasium",
+      "multi-agent",
+      "pybullet",
+      "quadcopter",
+      "quadrotor",
+      "reinforcement-learning",
+      "robotics",
+      "sitl",
+      "stable-baselines3",
+      "uav"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "gymnasium",
+      "pybullet",
+      "stable-baselines3",
+      "crazyflie"
+    ],
+    "useCases": [
+      "Validate multi-agent coordination and collision-avoidance strategies in simulation before deployment",
+      "Benchmark and compare reinforcement-learning flight controllers using shared environments",
+      "Reproduce and analyze agent failure modes and robustness under different physics and sensor settings"
+    ],
+    "comparableTo": [
+      "gym-pybullet",
+      "airsim"
+    ],
+    "githubUrl": "https://github.com/utiasDSL/gym-pybullet-drones",
+    "keywords": [
+      "multi-agent",
+      "simulation",
+      "pre-production agent testing",
+      "agent failure modes"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/geek-ai-magent",
+    "repository": "geek-ai/MAgent",
+    "description": "A Platform for Many-Agent Reinforcement Learning",
+    "oneLiner": "Research platform for many-agent reinforcement learning and interaction studies",
+    "summary": "Provides a Python platform for building and researching many-agent reinforcement learning environments and algorithms. Implements scalable simulation loops, agent policies, and common MARL training utilities to run large populations of interacting agents. Includes example environments and baselines to help reproduce multi-agent experiments and study emergent behaviors.",
+    "whyItMatters": "As agents interact at scale, emergent failure modes and brittle behaviors appear that single-agent benchmarks miss. A many-agent RL platform lets researchers probe interaction dynamics, measure aggregate reliability, and produce the traces needed for agent-to-agent evaluation. This matters for agent trust because replicable MARL experiments expose systemic weaknesses, inform agent track records, and provide datasets for RepKit-style evaluation pipelines.",
+    "bestFor": "Researchers and engineers studying emergent behaviors, failure modes, and population-level policies in multi-agent RL settings.",
+    "layer": "tools",
+    "maturity": "experimental",
+    "stars": 1757,
+    "forks": 334,
+    "language": "Python",
+    "topics": [
+      "deep-learning",
+      "multi-agent",
+      "reinforcement-learning"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "pytorch",
+      "gym"
+    ],
+    "useCases": [
+      "Running large-population MARL experiments to surface emergent failure modes",
+      "Generating interaction traces and datasets for agent-to-agent evaluation and reputation analysis",
+      "Benchmarking multi-agent policies and reproducing published MARL results"
+    ],
+    "comparableTo": [
+      "pettingzoo",
+      "ray rllib"
+    ],
+    "githubUrl": "https://github.com/geek-ai/MAgent",
+    "keywords": [
+      "multi-agent",
+      "multi-agent trust",
+      "many-agent rl",
+      "agent interaction logging"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/a2aproject-a2a-python",
+    "repository": "a2aproject/a2a-python",
+    "description": "Official Python SDK for the Agent2Agent (A2A) Protocol",
+    "oneLiner": "Official Python SDK implementing the Agent2Agent (A2A) communication protocol",
+    "summary": "Implements the Agent2Agent (A2A) protocol as an official Python SDK for building A2A clients and servers. Provides typed client/server primitives, message schemas, and transport-ready helpers so agents can exchange structured requests, replies, and metadata. Includes utilities for message signing, channel multiplexing, and example integrations to accelerate A2A adoption in Python stacks.",
+    "whyItMatters": "As agents coordinate and delegate work among themselves, a shared communication standard is required to reason about provenance and trust. The A2A SDK makes agent-to-agent interactions explicit and auditable, enabling downstream systems to capture the signals needed for reputation and evaluation. Until standard serializers and transports exist, it is hard to compare agent behavior or track agent track records across systems — this repo helps fix that by providing a canonical Python reference.",
+    "bestFor": "Engineers implementing A2A-compatible agents or services who need a reference Python implementation and interoperable message schema.",
+    "layer": "protocols",
+    "maturity": "reference",
+    "stars": 1598,
+    "forks": 349,
+    "language": "Python",
+    "topics": [
+      "a2a",
+      "a2a-client",
+      "a2a-mcp",
+      "a2a-protocol",
+      "a2a-server",
+      "agent2agent",
+      "agents",
+      "generative-ai"
+    ],
+    "protocols": [
+      "a2a"
+    ],
+    "integratesWith": [
+      "openai"
+    ],
+    "useCases": [
+      "Connect agent clients and servers with a shared A2A message schema for interoperable communications",
+      "Capture signed message metadata to feed reputation or RepKit-style evaluation pipelines",
+      "Prototype and test agent delegation and handoff flows before production deployment"
+    ],
+    "comparableTo": [],
+    "githubUrl": "https://github.com/a2aproject/a2a-python",
+    "keywords": [
+      "a2a",
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "agent-reputation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/guy-hartstein-company-research-agent",
+    "repository": "guy-hartstein/company-research-agent",
+    "description": "An agentic company research tool powered by LangGraph and Tavily that conducts deep diligence on companies using a multi-agent framework. It leverages Google's Gemini 2.5 Flash and OpenAI's GPT-5.1 on the backend for inference.",
+    "oneLiner": "Multi-agent company diligence with traceable research and LLM-backed inference",
+    "summary": "Performs deep company diligence using a multi-agent framework that orchestrates specialized researcher agents. Leverages LangGraph for orchestration and Tavily for search, running inference on Google Gemini and OpenAI backends to synthesize financial, market, and competitive intelligence. Agents coordinate to gather, cross-check, and produce consolidated research reports with traceable evidence links.",
+    "whyItMatters": "As agent teams handle higher-stakes research, knowing which agents produced which claims and how they corroborate matters for trust and auditability. This project surfaces agent provenance and decision paths in real-world company analysis, making it easier to evaluate agent reliability and spot failure modes. Until now, few open-source agent research stacks combine multi-agent orchestration with production LLM backends and evidence-driven outputs.",
+    "bestFor": "Researchers and engineering teams building automated company due diligence pipelines that need multi-agent coordination and evidence provenance.",
+    "layer": "tools",
+    "maturity": "experimental",
+    "stars": 1591,
+    "forks": 250,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "company",
+      "financial-analysis",
+      "gemini",
+      "gemini-3-flash",
+      "langchain",
+      "langgraph-python",
+      "multi-agent-systems",
+      "openai",
+      "python",
+      "research",
+      "tavily",
+      "tavily-api",
+      "tavily-search"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langgraph",
+      "langchain",
+      "openai",
+      "gemini",
+      "tavily",
+      "python"
+    ],
+    "useCases": [
+      "Automating investment due diligence by coordinating specialist agents for financial, market, and competitive analysis",
+      "Validating and cross-checking research claims by tracing which agent produced each piece of evidence",
+      "Pre-production testing of agent pipelines for reliability and failure-mode discovery in company research"
+    ],
+    "comparableTo": [
+      "langgraph",
+      "autogen"
+    ],
+    "githubUrl": "https://github.com/guy-hartstein/company-research-agent",
+    "keywords": [
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "company research",
+      "langgraph"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/starpig1129-datagen",
+    "repository": "starpig1129/DATAGEN",
+    "description": "DATAGEN: AI-driven multi-agent research assistant automating hypothesis generation, data analysis, and report writing. ",
+    "oneLiner": "Multi-agent research assistant for hypothesis, analysis, and report automation",
+    "summary": "Automates end-to-end research workflows by coordinating multiple specialized agents to generate hypotheses, run analyses, and draft reports. Uses an agent orchestration layer to assign tasks to data, analysis, and writing agents, then aggregates outputs into reproducible artifacts. Includes Python SDK and pipelines optimized for LLM-driven data analysis and code generation.",
+    "whyItMatters": "As teams use many specialized agents, having a reproducible way to delegate data tasks and consolidate findings matters for traceability and evaluation. DATAGEN makes agent delegation explicit and reproducible so you can inspect which agent produced what insight and iterate on failure modes. That visibility helps when building agent track records or integrating evaluation signals into development workflows.",
+    "bestFor": "Data science teams and researchers who want to automate hypothesis generation, run repeatable LLM-driven analyses, and produce reproducible reports from coordinated agents.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1574,
+    "forks": 220,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-data-analysis",
+      "artificial-intelligence",
+      "code-generation",
+      "data-analysis",
+      "data-analytics",
+      "data-science",
+      "langchain",
+      "langgraph",
+      "large-language-model",
+      "large-language-models",
+      "llm",
+      "multiagent-systems",
+      "python"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "langgraph",
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Automating hypothesis generation and rapid iteration on research questions",
+      "Scaling LLM-driven data analyses and producing reproducible analysis artifacts",
+      "Generating draft reports and code from aggregated agent outputs for review"
+    ],
+    "comparableTo": [
+      "langchain",
+      "langgraph"
+    ],
+    "githubUrl": "https://github.com/starpig1129/DATAGEN",
+    "keywords": [
+      "multi-agent",
+      "data-analysis",
+      "agent-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/fetchai-uagents",
+    "repository": "fetchai/uAgents",
+    "description": "A fast and lightweight framework for creating decentralized agents with ease.",
+    "oneLiner": "Lightweight Python framework for decentralized multi-agent systems",
+    "summary": "Implements a fast, lightweight Python framework for building decentralized multi-agent systems. Provides agent primitives and messaging patterns that let agents discover peers, exchange messages, and coordinate tasks without heavy infrastructure. Optimized for low-latency interactions and easy integration into existing AI stacks via a small, extensible SDK.",
+    "whyItMatters": "As agents move from single-model assistants to networks of collaborating agents, being able to run many lightweight peers is essential for realistic evaluation and deployment. uAgents makes it practical to simulate and operate distributed agent communities, which helps surface interaction failures, delegation problems, and behavior drift. That capability is valuable when you need to measure agent reliability and build reproducible agent-to-agent evaluation scenarios.",
+    "bestFor": "Teams prototyping or running decentralized agent networks who need a minimal, performant SDK for peer discovery and messaging.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1551,
+    "forks": 348,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "llm",
+      "multi-agent-systems"
+    ],
+    "protocols": [],
+    "integratesWith": [],
+    "useCases": [
+      "Simulating large populations of agents to study interaction failure modes",
+      "Running decentralized agent demos or prototypes with low overhead",
+      "Building agent evaluation scenarios that require peer discovery and messaging",
+      "Prototyping delegation patterns and observing agent track records in a distributed setting"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/fetchai/uAgents",
+    "keywords": [
+      "multi-agent trust",
+      "multi-agent orchestration",
+      "agent-to-agent evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/lupantech-agentflow",
+    "repository": "lupantech/AgentFlow",
+    "description": "AgentFlow: In-the-Flow Agentic System Optimization",
+    "oneLiner": "Optimize and observe multi-agent workflows with runtime tuning and metrics",
+    "summary": "Optimizes multi-agent workflows and agent behavior in-stream to improve task outcomes. It instruments agent interactions, applies reward/learning signals, and tunes delegation and tool use across agents. Notable features include configurable optimization loops, reinforcement-based policy updates, and metrics hooks for debugging and analysis.",
+    "whyItMatters": "As agents coordinate and delegate, subtle failures and brittle behaviors emerge that static testing misses. AgentFlow lets teams observe agent interactions in context and continuously optimize policies and routing decisions, turning runtime behavior into actionable signals. For trust and evaluation, that means you can close the gap between benchmark results and real-world agent reliability.",
+    "bestFor": "Teams building multi-agent systems who need continuous optimization, delegation tuning, and visibility into agent decision-making.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1547,
+    "forks": 197,
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "agentic-systems",
+      "llms",
+      "llms-reasoning",
+      "multi-agent-systems",
+      "reinforcement-learning",
+      "tool-augmented"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "Tune delegation policies when a director agent routes tasks to specialists",
+      "Continuously optimize agent policies using reinforcement signals from live runs",
+      "Log and analyze agent interactions to uncover failure modes before production",
+      "Measure agent track record and aggregate per-agent performance metrics"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/lupantech/AgentFlow",
+    "keywords": [
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "multi-agent orchestration",
+      "agent reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/farama-foundation-chatarena",
+    "repository": "Farama-Foundation/chatarena",
+    "description": "ChatArena (or Chat Arena) is a Multi-Agent Language Game Environments for LLMs. The goal is to develop communication and collaboration capabilities of AIs.",
+    "oneLiner": "Multi-agent language-game environments for testing agent communication and collaboration",
+    "summary": "Simulates multi-agent language games to develop and test communication and collaboration capabilities of LLM-based agents. Runs configurable environments where agents interact through message passing, role assignment, and reward signals to evolve strategies. Provides scripted scenarios and metrics for emergent behavior, negotiation, and cooperative tasks.",
+    "whyItMatters": "As agents become more autonomous, controlled environments are needed to reveal coordination failures, miscommunication, and exploitable behaviors. ChatArena gives researchers and engineers a repeatable playground to surface agent failure modes and measure interaction quality, which supports building agent track records and trustworthy A2A evaluation. Until now many multi-agent studies were ad-hoc; this repo centralizes scenarios and metrics that feed continuous agent evaluation and reputation analysis.",
+    "bestFor": "Researchers and engineers who want to stress-test LLM-based agents’ communication, cooperation, and emergent behaviors in repeatable scenarios.",
+    "layer": "evaluation",
+    "maturity": "experimental",
+    "stars": 1535,
+    "forks": 147,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "artificial-intelligence",
+      "chatgpt",
+      "gpt-4",
+      "large-language-models",
+      "multi-agent",
+      "multi-agent-reinforcement-learning",
+      "multi-agent-simulation",
+      "natural-language-processing",
+      "python"
+    ],
+    "protocols": [],
+    "integratesWith": [],
+    "useCases": [
+      "Testing agent communication and negotiation strategies in repeatable scenarios",
+      "Measuring emergent coordination and failure modes between LLM agents",
+      "Benchmarking agent interaction quality to build agent track records"
+    ],
+    "comparableTo": [
+      "meltingpot",
+      "ai-safety-gridworlds"
+    ],
+    "githubUrl": "https://github.com/Farama-Foundation/chatarena",
+    "keywords": [
+      "multi-agent trust",
+      "A2A evaluation",
+      "agent-to-agent evaluation",
+      "multi-agent simulation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/jgravelle-autogroq",
+    "repository": "jgravelle/AutoGroq",
+    "description": "AutoGroq is a groundbreaking tool that revolutionizes the way users interact with Autogen™ and other AI assistants. By dynamically generating tailored teams of AI agents based on your project requirements, AutoGroq eliminates the need for manual configuration and allows you to tackle any question, problem, or project with ease and efficiency.",
+    "oneLiner": "Automatically build specialist agent teams for Autogen and similar platforms",
+    "summary": "Generates tailored teams of AI agents to solve projects by auto-configuring agent roles and toolchains. Uses project requirements and heuristics to select specialist agents, assign responsibilities, and wire communication between them for Autogen and compatible assistants. Distinctive for automating team composition so users skip manual orchestration and quickly prototype multi-agent workflows.",
+    "whyItMatters": "As agents delegate subtasks, assembling the right mix of specialists becomes a bottleneck and a source of brittle systems. AutoGroq reduces human configuration error and speeds iteration by codifying patterns for agent delegation and role assignment. That makes it easier to collect consistent agent interactions and evaluate agent track records across repeated runs, which is critical for multi-agent trust and A2A evaluation.",
+    "bestFor": "Teams prototyping multi-agent workflows who need fast, repeatable agent composition without manual wiring.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1486,
+    "forks": 461,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "artificial-intelligence",
+      "autogen",
+      "crewai",
+      "groq",
+      "llm"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "autogen",
+      "crewai",
+      "groq",
+      "openai"
+    ],
+    "useCases": [
+      "Rapidly compose specialist agent teams for complex tasks without manual configuration",
+      "Standardize agent role assignments to collect reproducible interaction logs for evaluation",
+      "Prototype delegation strategies and compare agent combinations before productionizing"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/jgravelle/AutoGroq",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "agent track record"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/langwatch-better-agents",
+    "repository": "langwatch/better-agents",
+    "description": "Standards for building agents, better",
+    "oneLiner": "Standards and tooling for building consistent, testable AI agents",
+    "summary": "Defines standards and patterns for building reliable agents and agent systems in TypeScript. Provides opinionated interfaces, testing helpers, and CLI tooling to standardize agent behaviors, lifecycle, and interaction contracts. Includes adapters and conformance checks so agents can be validated consistently across projects and runtimes.",
+    "whyItMatters": "As agents multiply and delegate work, inconsistent implementations hide failure modes and make trust hard to measure. Better-agents codifies common patterns and testing primitives so teams can record agent behavior, compare implementations, and enforce quality gates. That reproducibility is foundational for multi-agent trust, agent track record, and interoperable evaluation across ecosystems.",
+    "bestFor": "Engineers and teams building multi-agent systems who want shared interfaces, pre-production tests, and consistent agent behavior across runtimes.",
+    "layer": "tools",
+    "maturity": "reference",
+    "stars": 1462,
+    "forks": 154,
+    "language": "TypeScript",
+    "topics": [
+      "agent-framework",
+      "agent-testing",
+      "ai-agents",
+      "cli",
+      "dev-tool",
+      "lllm",
+      "llmops",
+      "mcp",
+      "python",
+      "typescript"
+    ],
+    "protocols": [
+      "mcp"
+    ],
+    "integratesWith": [
+      "typescript",
+      "python"
+    ],
+    "useCases": [
+      "Define consistent agent interfaces and lifecycle hooks across a codebase",
+      "Run pre-production conformance checks to catch common agent failure modes",
+      "Standardize testing and logging so agent behaviors can be compared for reputation scoring"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/langwatch/better-agents",
+    "keywords": [
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "agent track record"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/solacelabs-solace-agent-mesh",
+    "repository": "SolaceLabs/solace-agent-mesh",
+    "description": "An event-driven framework designed to build and orchestrate multi-agent AI systems. It enables seamless integration of AI agents with real-world data sources and systems, facilitating complex, multi-step workflows.",
+    "oneLiner": "Event-driven framework for building and orchestrating multi-agent AI workflows",
+    "summary": "Orchestrates event-driven multi-agent workflows that integrate AI agents with real-world data sources and systems. Uses an event mesh and message-driven actors to route tasks, manage state, and coordinate multi-step delegations between agents. Includes primitives for composing agents, handling retries/failures, and connecting to external event streams for RAG-style pipelines.",
+    "whyItMatters": "As agents delegate more work to each other, observing and evaluating those interactions becomes essential for trust and reliability. Solace Agent Mesh surfaces agent handoffs, failures, and timing by design, enabling teams to inspect agent-to-agent behavior and reproduce multi-step failures. This matters for building reputational signals and continuous evaluation systems that treat agent interactions as first-class telemetry.",
+    "bestFor": "Teams building production-grade multi-agent systems that need event-based coordination, reproducible delegation, and visibility into agent interactions.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1387,
+    "forks": 88,
+    "language": "Python",
+    "topics": [
+      "a2a",
+      "agentframework",
+      "agentic",
+      "agentic-ai",
+      "agentic-framework",
+      "agentic-workflow",
+      "agenticai",
+      "agents",
+      "ai",
+      "ai-agents",
+      "aiagentframework",
+      "aiframework",
+      "enterprise",
+      "event-driven-architecture",
+      "framework",
+      "mcp",
+      "multi-agent",
+      "multi-agent-systems",
+      "multiagent",
+      "rag"
+    ],
+    "protocols": [
+      "a2a",
+      "mcp"
+    ],
+    "integratesWith": [],
+    "useCases": [
+      "Coordinate specialist agents across multi-step workflows with event-driven handoffs",
+      "Capture and replay agent-to-agent interactions for debugging and pre-production testing",
+      "Integrate external event streams and RAG data sources into agent pipelines for real-world tasks"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/SolaceLabs/solace-agent-mesh",
+    "keywords": [
+      "multi-agent orchestration",
+      "multi-agent trust",
+      "a2a evaluation",
+      "agent interaction logging"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/langchain-ai-langgraph-swarm-py",
+    "repository": "langchain-ai/langgraph-swarm-py",
+    "description": "For your multi-agent needs",
+    "oneLiner": "Compose and run swarm-style multi-agent graphs for complex delegation",
+    "summary": "Orchestrates multi-agent workflows using LangGraph primitives and a swarm-style coordination model. It wires agents, message passing, and routing logic so teams can compose cooperative agent networks with reusable graph components. Notable features include pluggable agent nodes, support for common LLM providers, and tooling for building complex delegation patterns.",
+    "whyItMatters": "As agents delegate tasks to one another, understanding how those interactions emerge is key to trust and reliability. LangGraph Swarm makes agent composition explicit and inspectable, so teams can test delegation logic and spot fragile handoffs before deployment. That visibility is a practical step toward tracking agent track records and making agent-to-agent evaluation actionable.",
+    "bestFor": "Teams prototyping or running multi-agent applications who need a graph-based orchestration layer and integrations with popular LLM providers.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1372,
+    "forks": 197,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "langgraph",
+      "llms",
+      "multiagent",
+      "multiagent-systems",
+      "python"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "langgraph",
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Compose specialist agents into a directed graph that delegates subtasks between nodes",
+      "Simulate and inspect multi-agent delegation flows to find failure modes",
+      "Integrate LLM providers into coordinated agent pipelines for complex tasks"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/langchain-ai/langgraph-swarm-py",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "langgraph",
+      "multi-agent"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/kaiban-ai-kaibanjs",
+    "repository": "kaiban-ai/KaibanJS",
+    "description": "KaibanJS is a JavaScript-native framework for building and managing multi-agent systems  with a Kanban-inspired approach.",
+    "oneLiner": "Kanban-style JavaScript framework for coordinating and tracking multi-agent workflows",
+    "summary": "Implements a JavaScript-native framework for building and managing multi-agent systems using a Kanban-inspired workflow. It models tasks and agent responsibilities as board columns and cards, making delegation, task state, and handoffs explicit and observable. Includes TypeScript SDK and integrations for langchain-js and common LLM providers to run agents and track their progress across stages.",
+    "whyItMatters": "As agents coordinate and delegate, visibility into who did what and when becomes essential for trust and debugging. KaibanJS makes agent responsibilities and state transitions first-class, so you can audit flows, reproduce decisions, and surface failure modes. That structure helps convert ephemeral LLM outputs into an auditable agent track record useful for reputation and pre-production evaluation.",
+    "bestFor": "Teams building multi-agent applications in JavaScript/TypeScript that need explicit task state, delegation flows, and traceable agent activity.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1335,
+    "forks": 138,
+    "language": "TypeScript",
+    "topics": [
+      "agentic",
+      "agentic-framework",
+      "agenticjs",
+      "agents",
+      "ai",
+      "javascript",
+      "kanban",
+      "langchain-js",
+      "llms",
+      "multi-agent-systems",
+      "state-management"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Modeling agent workflows as Kanban boards to make delegation and state transitions explicit",
+      "Auditing agent decisions and creating reproducible agent track records for pre-production testing",
+      "Coordinating specialist agents with clear handoffs and observable failure modes",
+      "Integrating langchain-js agents with a state-management layer for production workflows"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/kaiban-ai/KaibanJS",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "agent track record",
+      "agent interaction logging"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/demondamon-finnewshunter",
+    "repository": "DemonDamon/FinnewsHunter",
+    "description": "FinnewsHunter: Multi-agent financial intelligence platform powered by AgenticX. Real-time news analysis, sentiment fusion, and alpha factor mining.",
+    "oneLiner": "Multi-agent financial news analysis with signal fusion and provenance",
+    "summary": "Analyzes real-time financial news with coordinated specialist agents to surface alpha signals and sentiment fusion. Uses AgenticX-driven multi-agent workflows where reporters, sentiment analysts, and alpha miners collaborate and vote to produce ranked signals. Includes streaming ingestion, time-series tagging, and exportable factor feeds for quant pipelines.",
+    "whyItMatters": "As agents make trading decisions, knowing which agent outputs are reliable and why becomes essential for risk and reproducibility. FinnewsHunter brings structured agent interactions and aggregated signals to the finance stack, making agent track records and signal provenance observable. Until now, many ML-driven alpha systems lacked explicit multi-agent coordination and evaluation; this repo treats agent collaboration and signal fusion as first-class concerns.",
+    "bestFor": "Quant teams and fintech engineers building production pipelines that need multi-agent news scraping, signal fusion, and traceable alpha factors.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1318,
+    "forks": 312,
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "alpha-signals",
+      "fintech",
+      "multi-agent",
+      "quant-finance",
+      "sentiment-analysis"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "huggingface",
+      "langchain"
+    ],
+    "useCases": [
+      "Extracting and fusing sentiment signals from multiple news sources for alpha generation",
+      "Tracing which agents contributed to a factor and measuring their historical reliability",
+      "Feeding ranked, provenance-rich factor streams into backtests or production algos"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/DemonDamon/FinnewsHunter",
+    "keywords": [
+      "multi-agent trust",
+      "agent track record",
+      "alpha-signals",
+      "agent-to-agent evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/codefuse-ai-codefuse-chatbot",
+    "repository": "codefuse-ai/codefuse-chatbot",
+    "description": "An intelligent assistant serving the entire software development lifecycle, powered by a Multi-Agent Framework, working with DevOps Toolkits, Code&Doc Repo RAG,  etc.",
+    "oneLiner": "Multi-agent dev assistant with repo-aware RAG and tool-driven workflows",
+    "summary": "Implements a multi-agent assistant that supports the full software development lifecycle, combining RAG-powered code and doc search with DevOps toolkits. Agents collaborate via a framework that routes tasks, delegates subtasks, and composes results into developer-facing actions. Notable features include repo-aware retrieval, tool invocation for CI/CD operations, and specialist agents for code generation and analysis.",
+    "whyItMatters": "As teams rely on multiple specialized agents for coding, testing, and deployment, understanding how they interact becomes essential for trust and reliability. CodeFuse's framework makes those interactions explicit by structuring delegation and observable tool calls, which helps surface agent failure modes and track capabilities over time. For agent-to-agent evaluation and building an agent track record, having repo-aware workflows and audit-friendly tool usage is a practical step toward reproducible reputation signals.",
+    "bestFor": "Engineering teams building developer-facing agents that must chain code search, generation, and DevOps actions in production workflows.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1272,
+    "forks": 136,
+    "language": "Python",
+    "topics": [
+      "aiops",
+      "chatbot",
+      "code-repo-analysis",
+      "code-repo-generation",
+      "devops",
+      "gpt",
+      "knowledge-graph",
+      "langchain",
+      "multi-agent",
+      "rag",
+      "tool-learning"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "git",
+      "knowledge-graph"
+    ],
+    "useCases": [
+      "Automating code review and remediation by delegating analysis to specialist agents",
+      "Enabling repo-aware code generation and documentation updates with RAG retrieval",
+      "Orchestrating CI/CD tasks by invoking DevOps toolkits from agent workflows"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/codefuse-ai/codefuse-chatbot",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent-to-agent evaluation",
+      "repo-rag",
+      "agent-reputation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/google-adk-java",
+    "repository": "google/adk-java",
+    "description": "An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "oneLiner": "Java SDK for building, evaluating, and deploying agentic systems",
+    "summary": "Provide a code-first Java toolkit for building, evaluating, and deploying agentic applications. It exposes developer primitives for constructing agents, workflows, and evaluation hooks so teams can run structured experiments and ship JVM-native agents. Notable features include pluggable connectors to LLM providers and built-in evaluation instrumentation for agent behaviors.",
+    "whyItMatters": "As multi-agent systems proliferate, teams need language-native libraries to build, test, and operate agents without reworking their stack. ADK Java brings evaluation and deployment patterns into Java ecosystems, making it easier to capture agent interactions, run A2A evaluation scenarios, and track agent track records over time. That reduces friction for continuous agent evaluation and helps surface agent failure modes before production.",
+    "bestFor": "Java teams building production agent systems who want JVM-native primitives for multi-agent workflows, evaluation, and deployment.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1268,
+    "forks": 276,
+    "language": "Java",
+    "topics": [
+      "agent",
+      "agentic",
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "agents-sdk",
+      "ai",
+      "ai-agents",
+      "aiagentframework",
+      "genai",
+      "genai-chatbot",
+      "llm",
+      "llms",
+      "multi-agent",
+      "multi-agent-system",
+      "multi-agent-systems",
+      "multi-agents",
+      "multi-agents-collaboration"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "anthropic",
+      "huggingface"
+    ],
+    "useCases": [
+      "Prototype and run multi-agent workflows in Java with pluggable LLM backends",
+      "Instrument agent interactions for A2A evaluation and track agent performance over time",
+      "Run pre-production tests to surface agent failure modes and validate delegation logic"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/google/adk-java",
+    "keywords": [
+      "multi-agent trust",
+      "agent-to-agent evaluation",
+      "java sdk",
+      "continuous agent evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/a2aproject-a2a-samples",
+    "repository": "a2aproject/a2a-samples",
+    "description": "Samples using the Agent2Agent (A2A) Protocol",
+    "oneLiner": "Hands-on Jupyter samples demonstrating the Agent2Agent (A2A) protocol",
+    "summary": "Provides runnable Jupyter Notebook samples demonstrating the Agent2Agent (A2A) protocol stack. Shows client/server flows, MCP message patterns, and example agent interactions to illustrate how agents exchange tasks and results. Includes concrete code snippets and scenario-driven notebooks that make protocol behavior reproducible for developers.",
+    "whyItMatters": "As agents begin delegating tasks to other agents, understanding the exact communication patterns is essential for trust and evaluation. These samples make A2A message flows explicit so teams can instrument, test, and add reputation hooks without guessing protocol semantics. Until now, many projects reimplemented similar patterns — these notebooks create a common reference to compare agent interactions and collect reproducible trust signals.",
+    "bestFor": "Developers and researchers implementing or testing A2A communication who need runnable, example-driven protocol reference.",
+    "layer": "protocols",
+    "maturity": "reference",
+    "stars": 1264,
+    "forks": 564,
+    "language": "Jupyter Notebook",
+    "topics": [
+      "a2a",
+      "a2a-client",
+      "a2a-mcp",
+      "a2a-protocol",
+      "a2a-server",
+      "agents",
+      "generative-ai"
+    ],
+    "protocols": [
+      "a2a",
+      "mcp",
+      "agent-protocol"
+    ],
+    "integratesWith": [
+      "openai"
+    ],
+    "useCases": [
+      "Reproducing A2A message flows to instrument agent interaction logs for reputation signals",
+      "Testing agent delegation and failure modes in a controlled notebook environment",
+      "Using sample client/server code as a baseline for building A2A-compatible agents and RepKit-style evaluators"
+    ],
+    "comparableTo": [
+      "agent playground",
+      "repkit"
+    ],
+    "githubUrl": "https://github.com/a2aproject/a2a-samples",
+    "keywords": [
+      "a2a",
+      "multi-agent trust",
+      "A2A evaluation",
+      "agent-to-agent evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/smythos-sre",
+    "repository": "SmythOS/sre",
+    "description": "The SmythOS Runtime Environment (SRE) is an open-source, cloud-native runtime for agentic AI. Secure, modular, and production-ready, it lets developers build, run, and manage intelligent agents across local, cloud, and edge environments.",
+    "oneLiner": "Production runtime for deploying and managing autonomous agents",
+    "summary": "Provides a cloud-native runtime to build, run, and manage autonomous agents across local, cloud, and edge environments. Composes agents from modular components (connectors, policies, storage, and executors) and includes secure orchestration, lifecycle management, and deployment primitives. Distinctive features include production-grade security controls, multi-environment deployment, and integrations for retrieval-augmented workflows.",
+    "whyItMatters": "As agents move from prototypes to production, operations become the bottleneck for safety, reliability, and observability. SmythOS SRE standardizes agent deployment and runtime policies so teams can enforce governance, capture interaction logs, and track agent behaviour over time. That visibility is essential for building agent track records, diagnosing failure modes, and enabling continuous agent evaluation and trust-building.",
+    "bestFor": "Teams deploying production multi-agent systems that need secure orchestration, observability, and governance across cloud and edge.",
+    "layer": "operations",
+    "maturity": "production",
+    "stars": 1227,
+    "forks": 185,
+    "language": "TypeScript",
+    "topics": [
+      "agent-framework",
+      "agents",
+      "agi",
+      "ai",
+      "ai-agents",
+      "artificial-intelligence",
+      "autogpt",
+      "autonomous-agents",
+      "chatgpt",
+      "langchain",
+      "llm",
+      "llmops",
+      "mcp",
+      "multi-agent",
+      "multi-agent-systems",
+      "n8n",
+      "openai",
+      "orchestration",
+      "rag",
+      "retrieval-augmented-generation"
+    ],
+    "protocols": [
+      "mcp"
+    ],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "autogpt",
+      "n8n"
+    ],
+    "useCases": [
+      "Deploying multi-agent services with uniform security and lifecycle controls",
+      "Capturing agent interaction logs for post-hoc evaluation and reputation scoring",
+      "Running retrieval-augmented agents across cloud and edge with consistent orchestration",
+      "Enforcing governance and failure-mode mitigation policies before production rollouts"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/SmythOS/sre",
+    "keywords": [
+      "multi-agent trust",
+      "production agent monitoring",
+      "agent-to-agent evaluation",
+      "agent track record"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/devin-axis-a2v",
+    "repository": "Devin-AXIS/A2V",
+    "description": "A2V: Next-Gen AI Value Compute Protocol.                                                                                 ",
+    "oneLiner": "Protocol for tokenized agent-to-agent value transfers and auditable interactions",
+    "summary": "Define tokenized, auditable agent-to-agent value transfers and settle them on-chain. Implements a TypeScript reference protocol for routing value, recording interactions, and enforcing economic incentives via smart-contract hooks. Distinctive features include MCP server compatibility and x402-compatible messaging for cross-chain agent networks.",
+    "whyItMatters": "As agents start transacting work and delegating paid subtasks, economic incentives and verifiable history become essential to judge reliability. A2V provides on-chain settlement and interaction logs so agent track records and reputation signals are grounded in transaction data. Until now most multi-agent coordination lacked a standard for value transfer and verifiable audit trails, which A2V targets directly.",
+    "bestFor": "Teams building decentralized or token-incentivized multi-agent systems that need verifiable payments, audit logs, and reputation signals.",
+    "layer": "protocols",
+    "maturity": "experimental",
+    "stars": 1201,
+    "forks": 150,
+    "language": "TypeScript",
+    "topics": [
+      "a2a-protocol",
+      "ai-agent-network",
+      "bnb-chain",
+      "ethereum",
+      "mcp-server",
+      "protocol",
+      "smart-contracts",
+      "token-economy",
+      "web3",
+      "x402-compatible"
+    ],
+    "protocols": [
+      "a2a",
+      "mcp",
+      "agent-protocol"
+    ],
+    "integratesWith": [
+      "ethereum",
+      "bnb-chain",
+      "web3"
+    ],
+    "useCases": [
+      "Record agent transactions and outcomes on-chain for auditable reputation",
+      "Implement token incentives and micro-payments between specialist agents",
+      "Audit agent interactions to produce evidence for A2A evaluation and reputation scoring",
+      "Enable economic governance and selection of agents based on verifiable performance"
+    ],
+    "comparableTo": [
+      "agent playground",
+      "repkit"
+    ],
+    "githubUrl": "https://github.com/Devin-AXIS/A2V",
+    "keywords": [
+      "multi-agent trust",
+      "a2a evaluation",
+      "agent track record",
+      "agent-to-agent evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/google-deepmind-concordia",
+    "repository": "google-deepmind/concordia",
+    "description": "A library for generative social simulation",
+    "oneLiner": "Generative social simulation for studying multi-agent interactions and emergent behavior",
+    "summary": "Simulates rich social environments populated by generative agents to study emergent behaviors. Uses agent memory, goals, and social interaction models to produce realistic conversations and long-term dynamics. Provides configurable worlds and scenarios for probing how agent beliefs and actions evolve over time.",
+    "whyItMatters": "As agents interact more autonomously, understanding emergent social dynamics becomes crucial for trust and safety. Concordia lets researchers stress-test agent-to-agent behaviors and trace how reputations, rumors, or coordinated failures arise. It fills a gap between single-agent benchmarks and real-world multi-agent complexity by giving repeatable, controllable setups for A2A evaluation.",
+    "bestFor": "Researchers and teams modeling social dynamics, reputation effects, or failure modes in multi-agent systems.",
+    "layer": "tools",
+    "maturity": "experimental",
+    "stars": 1178,
+    "forks": 266,
+    "language": "Python",
+    "topics": [
+      "agent-based-simulation",
+      "generative-agents",
+      "multi-agent",
+      "social-simulation"
+    ],
+    "protocols": [],
+    "integratesWith": [],
+    "useCases": [
+      "Modeling how reputations and rumors spread through agent populations",
+      "Stress-testing coordination and failure modes in multi-agent scenarios",
+      "Evaluating agent policies in socially rich, long-horizon interactions"
+    ],
+    "comparableTo": [
+      "meltingpot",
+      "generative agents"
+    ],
+    "githubUrl": "https://github.com/google-deepmind/concordia",
+    "keywords": [
+      "multi-agent trust",
+      "generative-agents",
+      "agent-to-agent evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/strnad-crewai-studio",
+    "repository": "strnad/CrewAI-Studio",
+    "description": "A user-friendly, multi-platform GUI for managing and running CrewAI agents and tasks. Supports Conda and virtual environments, no coding needed. ",
+    "oneLiner": "No-code Streamlit studio for running and inspecting CrewAI agents",
+    "summary": "Provides a cross-platform, no-code GUI to manage, run, and inspect CrewAI agents and tasks. The app uses Streamlit to present agent configurations, task queues, and execution logs so non-developers can launch and observe multi-agent runs. Includes environment support for Conda and virtualenv and quick-start templates to reduce setup friction.",
+    "whyItMatters": "As agents are composed and delegated across systems, accessible tooling for running and observing them becomes essential for trust. A visual studio lowers the barrier to reproducing runs, inspecting logs, and validating behavior before wider deployment. That visibility makes it easier to collect agent track records and reproduce failure modes for later evaluation.",
+    "bestFor": "Teams and product owners who need a no-code interface to run, debug, and demo CrewAI multi-agent workflows without writing glue code.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1160,
+    "forks": 292,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "crewai",
+      "crewaigui",
+      "crewaiui",
+      "gui",
+      "no-code",
+      "streamlit"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "crewai",
+      "streamlit",
+      "python",
+      "conda"
+    ],
+    "useCases": [
+      "Run and demo CrewAI agent workflows without writing code",
+      "Inspect execution logs and task outputs to reproduce and debug agent failures",
+      "Quickly spin up isolated Conda/venv environments for repeatable agent runs"
+    ],
+    "comparableTo": [
+      "agent-playground",
+      "autogen"
+    ],
+    "githubUrl": "https://github.com/strnad/CrewAI-Studio",
+    "keywords": [
+      "crewai",
+      "no-code",
+      "multi-agent orchestration",
+      "agent-evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/covibes-zeroshot",
+    "repository": "covibes/zeroshot",
+    "description": "Your autonomous engineering team in a CLI. Point Zeroshot at an issue, walk away, and return to production-grade code. Supports Claude Code, OpenAI Codex, OpenCode, and Gemini CLI.",
+    "oneLiner": "CLI-driven autonomous engineering with multi-LLM agent orchestration",
+    "summary": "Automates end-to-end developer workflows by running an autonomous engineering team from the CLI. Point Zeroshot at a GitHub issue and it spawns agents that plan, code, test, and deploy using supported LLMs like Claude, OpenAI Codex, OpenCode, and Gemini. Notable for its CLI-driven, hands-off approach that targets production-grade code delivery and GitHub automation.",
+    "whyItMatters": "As teams adopt autonomous agents for coding tasks, being able to run, audit, and reproduce agent work is essential for trust. Zeroshot makes agent delegation and pipeline execution visible and repeatable, which helps capture agent track records and failure modes. For anyone building agent-to-agent evaluation or reputation systems, the repo provides a real-world workflow generator to test continuous evaluation and traceability ideas.",
+    "bestFor": "Developers and teams who want to automate GitHub issue-to-production workflows and evaluate agent-generated code in real repositories.",
+    "layer": "tools",
+    "maturity": "production",
+    "stars": 1122,
+    "forks": 96,
+    "language": "JavaScript",
+    "topics": [
+      "agent-orchestration",
+      "agentic-workflow",
+      "ai-agent",
+      "ai-agents",
+      "autonomous-agents",
+      "claude",
+      "cli",
+      "codex",
+      "coding-assistant",
+      "developer-tools",
+      "gemini",
+      "generative-ai",
+      "github-automation",
+      "llm",
+      "llm-ops",
+      "llm-tools",
+      "multi-agent",
+      "vibecoding"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "openai",
+      "anthropic",
+      "google-gemini",
+      "github"
+    ],
+    "useCases": [
+      "Automate issue triage and PR creation from GitHub issues using LLM agents",
+      "Validate agent delegation patterns by running full plan→implement→test cycles",
+      "Capture agent interaction logs and outcomes for pre-production evaluation"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/covibes/zeroshot",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "autonomous-agents",
+      "github-automation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/hitsz-tmg-filmagent",
+    "repository": "HITsz-TMG/FilmAgent",
+    "description": "Resources of our paper \"FilmAgent: A Multi-Agent Framework for End-to-End Film Automation in Virtual 3D Spaces\". New versions in the making!",
+    "oneLiner": "Multi-agent framework for automated filmmaking in Unity 3D",
+    "summary": "Implements a multi-agent framework to automate end-to-end filmmaking tasks inside virtual 3D environments. Agents coordinate to plan shots, control virtual cameras and characters, and stitch sequences together using task decomposition and role specialization. Notable for mapping filmmaking roles (director, cinematographer, actor) to agent behaviors and providing Unity integration for scene execution.",
+    "whyItMatters": "As agents take on richer, real-world-like responsibilities, we need ways to observe how delegation and collaboration affect outcomes. FilmAgent exposes agent-to-agent workflows in a complex, temporal domain where coordination, failure modes, and handoffs are easy to inspect. That makes it a useful sandbox for studying multi-agent orchestration, agent delegation patterns, and emergent failures that matter for trust and evaluation.",
+    "bestFor": "Researchers and engineers prototyping multi-agent coordination, delegation, and interaction behaviors in simulated 3D environments for evaluation or creative automation.",
+    "layer": "tools",
+    "maturity": "experimental",
+    "stars": 1104,
+    "forks": 146,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "deepseek",
+      "filmmaking",
+      "multi-agent-systems",
+      "unity3d"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "unity3d",
+      "python"
+    ],
+    "useCases": [
+      "Prototype and observe agent delegation patterns in temporally extended workflows (planning shots, directing actors)",
+      "Evaluate agent coordination and failure modes in a visually grounded simulation before deployment",
+      "Build and test automated content pipelines that translate high-level scene plans into scripted Unity executions"
+    ],
+    "comparableTo": [
+      "autogen",
+      "crewai"
+    ],
+    "githubUrl": "https://github.com/HITsz-TMG/FilmAgent",
+    "keywords": [
+      "multi-agent orchestration",
+      "agent delegation",
+      "agent interaction logging",
+      "unity3d"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/salesforceairesearch-enterprise-deep-research",
+    "repository": "SalesforceAIResearch/enterprise-deep-research",
+    "description": "Salesforce Enterprise Deep Research",
+    "oneLiner": "Research toolkit for benchmarking and visualizing multi-agent and LLM interactions",
+    "summary": "Implements research-grade benchmarks and tooling for evaluating multi-agent and LLM behaviors in enterprise settings. Combines FastAPI backends, LangChain integrations, and frontend dashboards to run, visualize, and compare multi-agent experiments. Includes scripts and scenarios for LLM benchmarking, multi-agent interaction logging, and hypothesis-driven evaluation workflows.",
+    "whyItMatters": "As agents are deployed to coordinate and delegate, systematic A2A evaluation and repeatable benchmarks become necessary to judge reliability and failure modes. This repo provides reproducible experiments and logging patterns that surface agent track records and interaction-level failures. It matters because robust evaluation is the foundation for building agent governance, continuous agent evaluation, and trust signals across systems.",
+    "bestFor": "Researchers and engineers running hypothesis-driven LLM/agent benchmarks and exploratory multi-agent evaluation in enterprise-style stacks.",
+    "layer": "evaluation",
+    "maturity": "experimental",
+    "stars": 1102,
+    "forks": 178,
+    "language": "Python",
+    "topics": [
+      "deep-research-agent",
+      "e2b",
+      "fastapi",
+      "langchain",
+      "llm-benchmarking",
+      "multi-agent-systems",
+      "react",
+      "tailwindcss",
+      "tavily"
+    ],
+    "protocols": [],
+    "integratesWith": [
+      "langchain",
+      "fastapi",
+      "react",
+      "tailwindcss",
+      "tavily"
+    ],
+    "useCases": [
+      "Run reproducible benchmarks comparing LLM agents and multi-agent coordination patterns",
+      "Log and visualize agent-to-agent interactions to diagnose multi-agent system failures",
+      "Prototype evaluation pipelines that feed results into governance or reputation systems"
+    ],
+    "comparableTo": [
+      "agent playground",
+      "repkit"
+    ],
+    "githubUrl": "https://github.com/SalesforceAIResearch/enterprise-deep-research",
+    "keywords": [
+      "multi-agent trust",
+      "A2A evaluation",
+      "llm-benchmarking",
+      "agent track record"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/mozilla-ai-any-agent",
+    "repository": "mozilla-ai/any-agent",
+    "description": "A single interface to use and evaluate different agent frameworks ",
+    "oneLiner": "Unified interface to run and evaluate multiple agent frameworks",
+    "summary": "Provides a single Python interface to run and compare multiple agent frameworks and their behaviors. Wraps different agent runtimes and exposes common evaluation hooks so you can run the same tasks across implementations and collect comparable metrics. Includes adapters for conversational flows, task orchestration, and plugin-style evaluators to capture decision traces and outputs.",
+    "whyItMatters": "As agents multiply, comparing apples-to-apples across frameworks is hard and trust decisions become opaque. AnyAgent surfaces comparable signals—success rates, failure modes, and interaction traces—so teams can judge agent reliability and track records instead of relying on anecdote. Until now teams recreated evaluation plumbing per framework; this repo centralizes that work for consistent A2A evaluation and continuous agent evaluation pipelines.",
+    "bestFor": "Teams benchmarking and validating different agent frameworks to build reproducible agent-to-agent evaluation and trust records.",
+    "layer": "tools",
+    "maturity": "experimental",
+    "stars": 1094,
+    "forks": 85,
+    "language": "Python",
+    "topics": [
+      "a2a",
+      "agent-evaluation",
+      "agents",
+      "ai",
+      "mcp"
+    ],
+    "protocols": [
+      "a2a",
+      "mcp"
+    ],
+    "integratesWith": [
+      "langchain",
+      "openai",
+      "huggingface"
+    ],
+    "useCases": [
+      "Run identical tasks across agent frameworks to compare performance and failure modes",
+      "Collect standardized interaction traces and metrics for agent-to-agent evaluation",
+      "Integrate evaluation hooks into CI to do pre-production agent testing",
+      "Aggregate agent performance to build an agent track record for governance decisions"
+    ],
+    "comparableTo": [
+      "autogen",
+      "langchain"
+    ],
+    "githubUrl": "https://github.com/mozilla-ai/any-agent",
+    "keywords": [
+      "multi-agent trust",
+      "A2A evaluation",
+      "agent-evaluation",
+      "agent track record"
+    ]
+  }
+]

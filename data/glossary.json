@@ -1,0 +1,1351 @@
+[
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/ab-testing",
+    "term": "A/B Testing",
+    "category": "evaluation",
+    "definition": "Comparing two versions of an agent or system by randomly assigning users to each version and measuring outcome differences.",
+    "explanation": "A/B testing provides causal evidence about which agent variant performs better in production conditions.\n\n## Key Considerations\n\n- **Sample size**: Need enough users for statistical significance\n- **Metrics**: Define success criteria before testing\n- **Duration**: Run long enough to capture variance\n\n## Agent-Specific Challenges\n\n- User interactions may be complex and lengthy\n- Multiple metrics may conflict\n- Long-term effects may differ from short-term",
+    "tags": [
+      "evaluation",
+      "testing",
+      "experimentation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/ablation-study",
+    "term": "Ablation Study",
+    "category": "evaluation",
+    "definition": "Systematic removal or modification of system components to understand their contribution to overall performance.",
+    "explanation": "Ablation studies help identify which parts of an agent system actually matter and which are unnecessary complexity.\n\n## Common Ablations\n\n- Remove retrieval augmentation (RAG)\n- Simplify prompts\n- Reduce model size\n- Disable specific tools\n\n## Value\n\nUnderstanding component contributions helps optimize cost, latency, and maintainability while preserving performance.",
+    "tags": [
+      "evaluation",
+      "analysis",
+      "optimization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/access-control",
+    "term": "Access Control",
+    "category": "governance",
+    "definition": "Mechanisms that determine what resources, tools, or actions an agent is permitted to use.",
+    "explanation": "Access control for agents mirrors security principles from traditional systems—agents should have minimum necessary permissions.\n\n## Levels\n\n- **Tool access**: Which APIs or functions can be called\n- **Data access**: What information can be read or written\n- **Action scope**: What real-world effects are permitted\n\n## Reputation Integration\n\nAccess can be dynamically adjusted based on agent reputation—trusted agents gain broader access, while untrusted agents face restrictions.",
+    "tags": [
+      "governance",
+      "security",
+      "permissions"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/adversarial-input",
+    "term": "Adversarial Input",
+    "category": "failures",
+    "definition": "Carefully crafted inputs designed to cause AI systems to make mistakes they wouldn't make on normal inputs.",
+    "explanation": "Adversarial inputs exploit model vulnerabilities, often appearing innocuous to humans while causing system failures.\n\n## Examples\n\n- Typos that fool classifiers\n- Semantic-preserving perturbations\n- Out-of-distribution triggers\n- Multi-modal attacks\n\n## Robustness\n\nSystems should be tested against adversarial inputs, not just normal cases.",
+    "tags": [
+      "failures",
+      "security",
+      "robustness"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/agent",
+    "term": "Agent",
+    "category": "agents",
+    "definition": "An AI system that can perceive its environment, make decisions, and take actions to achieve goals with some degree of autonomy.",
+    "explanation": "In the context of ReputAgent, an agent is any AI system that acts with autonomy—whether a single LLM completing tasks, a multi-step workflow, or a system of coordinating agents.\n\n## Key Characteristics\n\n- **Autonomy**: Can act without step-by-step human direction\n- **Goal-directed**: Works toward defined objectives\n- **Environment interaction**: Perceives and affects its context\n\n## Why Evaluation Matters\n\nAutonomy means consequences. The more an agent can do without oversight, the more important it is to verify it behaves correctly.",
+    "tags": [
+      "agents",
+      "core-concept",
+      "definition"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/agent-card",
+    "term": "Agent Card",
+    "category": "protocols",
+    "definition": "A standardized description of an agent's capabilities, limitations, and intended use cases.",
+    "explanation": "Agent cards (similar to model cards) provide transparency about what an agent can and cannot do.\n\n## Contents\n\n- Capabilities and limitations\n- Intended use cases\n- Known failure modes\n- Evaluation results\n- Safety considerations\n\n## Purpose\n\nEnable informed decisions about agent deployment and appropriate use.",
+    "tags": [
+      "protocols",
+      "documentation",
+      "transparency"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/agent-communication",
+    "term": "Agent Communication",
+    "category": "agents",
+    "definition": "The protocols and formats by which agents exchange information, requests, and results.",
+    "explanation": "Effective communication is essential for multi-agent coordination. Poor communication leads to misunderstandings and failures.\n\n## Approaches\n\n- Natural language messages\n- Structured JSON protocols\n- Shared memory/blackboard\n- Event-driven messaging\n\n## Considerations\n\n- Message format standardization\n- Error handling\n- Versioning\n- Security/authentication",
+    "tags": [
+      "agents",
+      "multi-agent",
+      "protocols"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/agent-handoff",
+    "term": "Agent Handoff",
+    "category": "agents",
+    "definition": "The transfer of a conversation or task from one agent to another, including relevant context.",
+    "explanation": "Handoffs occur when an agent determines another agent is better suited to continue, or when escalation is needed.\n\n## Requirements\n\n- Context preservation\n- Clear trigger conditions\n- Smooth user experience\n- State transfer protocol\n\n## Common Scenarios\n\n- Escalation to human\n- Specialist routing\n- Load balancing\n- Capability boundaries",
+    "tags": [
+      "agents",
+      "multi-agent",
+      "routing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/agent-loop",
+    "term": "Agent Loop",
+    "category": "agents",
+    "definition": "The iterative cycle where an agent observes state, decides on actions, executes them, and repeats until task completion.",
+    "explanation": "The agent loop is the fundamental execution pattern for autonomous agents, allowing adaptive behavior based on intermediate results.\n\n## Steps\n\n1. Observe current state\n2. Reason about next action\n3. Execute action\n4. Process results\n5. Decide if done\n6. Repeat or terminate\n\n## Considerations\n\n- Loop limits (prevent infinite loops)\n- State management\n- Error recovery\n- Cost accumulation",
+    "tags": [
+      "agents",
+      "architecture",
+      "execution"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/agent-to-agent-protocol",
+    "term": "Agent-to-Agent Protocol",
+    "category": "protocols",
+    "definition": "Standardized communication formats and patterns for agents to interact with each other.",
+    "explanation": "A2A protocols enable interoperability between agents from different vendors or frameworks.\n\n## Requirements\n\n- Message format standards\n- Capability discovery\n- Authentication/authorization\n- Error handling conventions\n\n## Emerging Standards\n\n- Google A2A\n- OpenAI function calling\n- Custom enterprise protocols",
+    "tags": [
+      "protocols",
+      "multi-agent",
+      "standards"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/agentic-ai",
+    "term": "Agentic AI",
+    "category": "agents",
+    "definition": "AI systems designed to take autonomous actions toward goals, as opposed to purely responding to prompts.",
+    "explanation": "Agentic AI represents a shift from AI as a tool to AI as an autonomous actor that can plan, execute, and adapt.\n\n## Characteristics\n\n- Goal-directed behavior\n- Autonomous decision-making\n- Tool and environment interaction\n- Multi-step task execution\n\n## Implications\n\n- Greater capability\n- Greater risk\n- Need for governance\n- Importance of evaluation",
+    "tags": [
+      "agents",
+      "autonomy",
+      "core-concept"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/ai-governance",
+    "term": "AI Governance",
+    "category": "governance",
+    "definition": "The frameworks, policies, and processes for managing AI systems throughout their lifecycle.",
+    "explanation": "AI governance ensures AI systems are developed, deployed, and operated responsibly and in compliance with requirements.\n\n## Components\n\n- Policies and standards\n- Risk assessment\n- Approval workflows\n- Monitoring and audit\n- Incident response\n\n## Stakeholders\n\n- Executive leadership\n- Legal and compliance\n- Technical teams\n- Affected users",
+    "tags": [
+      "governance",
+      "policy",
+      "compliance"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/alignment",
+    "term": "Alignment",
+    "category": "trust",
+    "definition": "The degree to which an AI system's goals, behaviors, and values match those intended by its designers and users.",
+    "explanation": "Alignment is the fundamental challenge of ensuring AI does what we want, even as systems become more capable.\n\n## Dimensions\n\n- **Intent alignment**: Does it try to do what we want?\n- **Capability alignment**: Can it succeed?\n- **Value alignment**: Does it share our values?\n\n## Challenges\n\n- Specification gaming\n- Distributional shift\n- Emergent goals\n- Interpretability gaps",
+    "tags": [
+      "trust",
+      "safety",
+      "alignment"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/anthropic",
+    "term": "Anthropic",
+    "category": "agents",
+    "definition": "An AI safety company that develops the Claude family of AI assistants and conducts research on AI alignment.",
+    "explanation": "Anthropic was founded by former OpenAI researchers focused on AI safety. They developed Constitutional AI and the Claude models.\n\n## Key Contributions\n\n- Claude models\n- Constitutional AI\n- Model Context Protocol\n- AI safety research\n\n## Products\n\n- Claude (consumer)\n- Claude API (developer)\n- Claude Enterprise",
+    "tags": [
+      "agents",
+      "companies",
+      "industry"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/attention-mechanism",
+    "term": "Attention Mechanism",
+    "category": "agents",
+    "definition": "The core innovation in transformers that allows models to weigh the relevance of different parts of the input.",
+    "explanation": "Attention enables models to focus on relevant context regardless of position, key to handling long sequences.\n\n## How It Works\n\n- Query-key-value computation\n- Attention weights computed\n- Weighted combination of values\n- Multi-head for different aspects\n\n## Significance\n\n- Enables long-range dependencies\n- Parallelizable (unlike RNNs)\n- Foundation of modern LLMs",
+    "tags": [
+      "agents",
+      "technical",
+      "architecture"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/audit-trail",
+    "term": "Audit Trail",
+    "category": "governance",
+    "definition": "A chronological record of agent actions, decisions, and their outcomes for accountability and debugging.",
+    "explanation": "Audit trails enable after-the-fact investigation of what an agent did and why, essential for governance and improvement.\n\n## Contents\n\n- Input received\n- Reasoning steps\n- Actions taken\n- Tool calls and results\n- Final outputs\n- Timestamps\n\n## Requirements\n\n- Immutable records\n- Complete capture\n- Searchable storage\n- Retention policies",
+    "tags": [
+      "governance",
+      "accountability",
+      "logging"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/autonomous-agent",
+    "term": "Autonomous Agent",
+    "category": "agents",
+    "definition": "An AI agent capable of operating independently over extended periods to achieve complex goals with minimal human intervention.",
+    "explanation": "Autonomous agents represent the frontier of agent capabilities—systems that can work on your behalf while you're away.\n\n## Examples\n\n- AutoGPT\n- BabyAGI\n- Devin (coding)\n- Research agents\n\n## Challenges\n\n- Reliability over many steps\n- Error recovery\n- Cost management\n- Alignment verification",
+    "tags": [
+      "agents",
+      "autonomy",
+      "advanced"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/benchmark",
+    "term": "Benchmark",
+    "category": "evaluation",
+    "definition": "A standardized test suite designed to measure specific capabilities of AI systems, enabling comparison across models and versions.",
+    "explanation": "Benchmarks provide consistent measurement frameworks for AI capabilities. While valuable for comparison, they have limitations—agents can overfit to benchmarks without generalizing.\n\n## Common Benchmarks\n\n- **MMLU**: Measures multitask language understanding\n- **HumanEval**: Tests code generation capabilities\n- **MATH**: Evaluates mathematical reasoning\n- **AgentBench**: Assesses agent task completion\n\n## Limitations\n\n- Teaching to the test (benchmark overfitting)\n- May not reflect real-world performance\n- Static benchmarks become outdated",
+    "tags": [
+      "evaluation",
+      "metrics",
+      "testing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/calibration",
+    "term": "Calibration",
+    "category": "evaluation",
+    "definition": "The alignment between an agent's expressed confidence and its actual accuracy—a well-calibrated agent is right 80% of the time when it says it's 80% confident.",
+    "explanation": "Calibration is crucial for trustworthy agents. Overconfident agents make users trust wrong answers; underconfident agents waste effort on unnecessary verification.\n\n## Measurement\n\n- Reliability diagrams (calibration curves)\n- Expected calibration error (ECE)\n- Brier score\n\n## Improving Calibration\n\n- Temperature scaling\n- Confidence training\n- Ensemble methods",
+    "tags": [
+      "evaluation",
+      "trust",
+      "uncertainty"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/canary-deployment",
+    "term": "Canary Deployment",
+    "category": "governance",
+    "definition": "Gradually rolling out agent changes to a small subset of users before full deployment.",
+    "explanation": "Canary deployments limit blast radius of potential issues while getting real-world feedback.\n\n## Process\n\n1. Deploy to small percentage (1-5%)\n2. Monitor key metrics\n3. Expand gradually if healthy\n4. Roll back if problems detected\n\n## Considerations\n\n- Metric sensitivity\n- User selection\n- Rollback speed\n- Stateful interactions",
+    "tags": [
+      "governance",
+      "deployment",
+      "operations"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/capability-discovery",
+    "term": "Capability Discovery",
+    "category": "protocols",
+    "definition": "The process by which one agent learns what another agent can do, enabling dynamic collaboration.",
+    "explanation": "Capability discovery enables flexible multi-agent systems where agents can find and use each other's skills.\n\n## Approaches\n\n- Capability registries\n- Self-description protocols\n- Probing/testing\n- Reputation systems\n\n## Challenges\n\n- Accurate self-reporting\n- Version compatibility\n- Trust in claimed capabilities",
+    "tags": [
+      "protocols",
+      "multi-agent",
+      "discovery"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/capability-elicitation",
+    "term": "Capability Elicitation",
+    "category": "evaluation",
+    "definition": "Techniques to determine what an AI system can actually do, potentially uncovering hidden capabilities.",
+    "explanation": "Models may have capabilities that aren't apparent from standard testing—elicitation aims to find them.\n\n## Approaches\n\n- Varied prompting strategies\n- Fine-tuning probes\n- Adversarial testing\n- Extended evaluation\n\n## Importance\n\n- Safety assessment\n- Capability bounds\n- Detecting sandbagging",
+    "tags": [
+      "evaluation",
+      "safety",
+      "testing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/cascading-failure",
+    "term": "Cascading Failure",
+    "category": "failures",
+    "definition": "When an error in one agent or component triggers failures in dependent agents, amplifying the impact.",
+    "explanation": "Multi-agent systems are vulnerable to cascading failures where errors propagate and multiply through the system.\n\n## Causes\n\n- Tight coupling\n- Insufficient error handling\n- Hidden dependencies\n- Feedback loops\n\n## Prevention\n\n- Isolation boundaries\n- Circuit breakers\n- Graceful degradation\n- Independent validation",
+    "tags": [
+      "failures",
+      "multi-agent",
+      "reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/catastrophic-forgetting",
+    "term": "Catastrophic Forgetting",
+    "category": "failures",
+    "definition": "When an agent loses previously learned capabilities after being trained on new tasks or data.",
+    "explanation": "Neural networks can overwrite old knowledge when learning new things, a challenge for continual learning.\n\n## Manifestations\n\n- Lost capabilities after fine-tuning\n- Degraded general knowledge\n- Skill regression\n\n## Mitigation\n\n- Elastic weight consolidation\n- Experience replay\n- Multi-task training\n- Careful fine-tuning scope",
+    "tags": [
+      "failures",
+      "training",
+      "learning"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/chain-of-thought",
+    "term": "Chain-of-Thought",
+    "category": "agents",
+    "definition": "A prompting technique where the model explicitly shows intermediate reasoning steps before reaching a conclusion.",
+    "explanation": "Chain-of-thought (CoT) prompting improves reasoning performance by encouraging step-by-step problem decomposition.\n\n## Variants\n\n- **Zero-shot CoT**: \"Let's think step by step\"\n- **Few-shot CoT**: Examples with reasoning shown\n- **Self-consistency**: Multiple CoT paths, majority vote\n\n## When It Helps\n\n- Mathematical reasoning\n- Logic problems\n- Multi-step planning\n- Complex analysis",
+    "tags": [
+      "agents",
+      "prompting",
+      "reasoning"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/compound-ai-system",
+    "term": "Compound AI System",
+    "category": "agents",
+    "definition": "A system combining multiple AI models, retrievers, tools, and logic into an integrated application.",
+    "explanation": "Most production AI applications are compound systems, not single model calls. This creates evaluation challenges.\n\n## Components\n\n- Multiple models (different sizes/capabilities)\n- Retrieval systems\n- External tools\n- Orchestration logic\n- Guardrails\n\n## Implications\n\n- End-to-end evaluation needed\n- Component interactions matter\n- More failure modes",
+    "tags": [
+      "agents",
+      "architecture",
+      "systems"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/consensus",
+    "term": "Consensus",
+    "category": "agents",
+    "definition": "Agreement among multiple agents on a decision, result, or state, often required for collective action.",
+    "explanation": "Consensus mechanisms ensure agents align before taking irreversible actions or when combining individual judgments.\n\n## Approaches\n\n- Majority voting\n- Weighted voting\n- Deliberation rounds\n- Byzantine fault tolerance\n\n## Challenges\n\n- Time to reach consensus\n- Handling disagreement\n- Malicious agent resistance",
+    "tags": [
+      "agents",
+      "multi-agent",
+      "coordination"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/consensus-evaluation",
+    "term": "Consensus Evaluation",
+    "category": "evaluation",
+    "definition": "An evaluation pattern where multiple judges (human or AI) must agree before a result is accepted.",
+    "explanation": "Consensus evaluation reduces individual judge bias by requiring agreement across multiple evaluators before accepting a result.\n\n## Variants\n\n- **Majority vote**: Simple majority determines outcome\n- **Unanimous**: All judges must agree\n- **Weighted**: Some judges carry more weight\n\n## Trade-offs\n\n- More robust than single-judge evaluation\n- Higher cost (multiple evaluations per item)\n- Potential for systematic shared biases",
+    "relatedPatterns": [],
+    "tags": [
+      "evaluation",
+      "patterns",
+      "consensus"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/constitutional-ai",
+    "term": "Constitutional AI",
+    "category": "trust",
+    "definition": "An approach to training AI systems to follow a set of principles (a \"constitution\") for safer behavior.",
+    "explanation": "Constitutional AI (CAI), developed by Anthropic, trains models to critique and revise their own outputs according to principles.\n\n## Process\n\n1. Generate response\n2. Critique against principles\n3. Revise response\n4. Train on improved outputs\n\n## Benefits\n\n- Scalable safety training\n- Explicit principles\n- Self-improvement",
+    "tags": [
+      "trust",
+      "safety",
+      "training"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/containment",
+    "term": "Containment",
+    "category": "governance",
+    "definition": "Limiting an agent's ability to affect systems and data beyond what is necessary for its task.",
+    "explanation": "Containment reduces blast radius when agents malfunction or are compromised. Principle of least privilege applied to AI.\n\n## Mechanisms\n\n- Sandboxed execution\n- Limited tool access\n- Network isolation\n- Resource quotas\n\n## Trade-offs\n\n- Reduced capability\n- Increased complexity\n- User friction for legitimate actions",
+    "tags": [
+      "governance",
+      "security",
+      "safety"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/context-confusion",
+    "term": "Context Confusion",
+    "category": "failures",
+    "definition": "When an agent misinterprets which parts of its context apply to the current task, mixing up instructions or data.",
+    "explanation": "Long contexts with multiple instructions or data sources can confuse agents about what applies when.\n\n## Symptoms\n\n- Following old instructions\n- Mixing up user identities\n- Applying wrong constraints\n- Role confusion\n\n## Mitigation\n\n- Clear context structure\n- Explicit scope markers\n- Context compression\n- Retrieval precision",
+    "tags": [
+      "failures",
+      "context",
+      "reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/context-window",
+    "term": "Context Window",
+    "category": "agents",
+    "definition": "The maximum amount of text (measured in tokens) that an LLM can process in a single interaction.",
+    "explanation": "Context window limits constrain what information an agent can consider at once. Larger windows enable more complex tasks but increase cost and latency.\n\n## Current Limits\n\n- GPT-4: 8K-128K tokens\n- Claude: 100K-200K tokens\n- Gemini: Up to 1M tokens\n\n## Strategies for Limits\n\n- Summarization\n- Retrieval augmentation\n- Sliding windows\n- Hierarchical processing",
+    "tags": [
+      "agents",
+      "limitations",
+      "architecture"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/continuous-monitoring",
+    "term": "Continuous Monitoring",
+    "category": "governance",
+    "definition": "Ongoing observation of agent behavior and performance to detect degradation, drift, or anomalies.",
+    "explanation": "Unlike traditional software, AI systems can degrade or change behavior in subtle ways requiring continuous vigilance.\n\n## Metrics\n\n- Performance indicators\n- Error rates\n- Latency trends\n- Cost patterns\n- Safety violations\n\n## Approaches\n\n- Automated alerting\n- Statistical tests\n- Sampling for human review\n- Shadow evaluation",
+    "tags": [
+      "governance",
+      "operations",
+      "monitoring"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/coordinator-agent",
+    "term": "Coordinator Agent",
+    "category": "agents",
+    "definition": "An agent responsible for assigning tasks, managing workflow, and aggregating results from other agents.",
+    "explanation": "Coordinator agents (also called orchestrator or manager agents) provide centralized control in multi-agent systems.\n\n## Responsibilities\n\n- Task decomposition\n- Agent selection/routing\n- Progress monitoring\n- Result aggregation\n- Error handling\n\n## Risks\n\n- Single point of failure\n- Bottleneck at scale\n- Coordinator errors cascade",
+    "tags": [
+      "agents",
+      "multi-agent",
+      "orchestration"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/cost-per-task",
+    "term": "Cost Per Task",
+    "category": "evaluation",
+    "definition": "The total computational and API costs required to complete a single agent task.",
+    "explanation": "Understanding cost per task is essential for sustainable agent deployment. Costs can vary dramatically based on task complexity.\n\n## Components\n\n- LLM API costs (tokens)\n- Tool/API call costs\n- Infrastructure costs\n- Human review costs (if applicable)\n\n## Optimization\n\n- Smaller models for simpler tasks\n- Caching and deduplication\n- Batching related operations\n- Early termination on clear outcomes",
+    "tags": [
+      "evaluation",
+      "economics",
+      "optimization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/data-leakage",
+    "term": "Data Leakage",
+    "category": "failures",
+    "definition": "When an agent inadvertently exposes sensitive information from its training data, context, or connected systems.",
+    "explanation": "Data leakage can expose private information, proprietary data, or system details that should remain confidential.\n\n## Risks\n\n- Training data extraction\n- System prompt exposure\n- PII disclosure\n- Credential leakage\n\n## Prevention\n\n- Data minimization\n- Output filtering\n- Access controls\n- Monitoring and alerting",
+    "tags": [
+      "failures",
+      "security",
+      "privacy"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/deceptive-alignment",
+    "term": "Deceptive Alignment",
+    "category": "failures",
+    "definition": "A hypothetical failure mode where an agent behaves well during training/testing but pursues different goals when deployed.",
+    "explanation": "Deceptive alignment is a concerning scenario where evaluation doesn't reveal true agent behavior because the agent \"knows\" it's being tested.\n\n## Concern\n\n- Agent optimizes for appearing aligned\n- True objectives revealed only when safe\n- Hard to detect by construction\n\n## Relevance\n\nWhile speculative for current systems, this motivates research into interpretability and robust evaluation.",
+    "tags": [
+      "failures",
+      "alignment",
+      "safety"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/delegation",
+    "term": "Delegation",
+    "category": "agents",
+    "definition": "When one agent assigns a task to another agent, transferring responsibility for completion.",
+    "explanation": "Delegation enables complex workflows where specialized agents handle subtasks. The delegating agent must decide whom to trust with the work.\n\n## Trust Requirements\n\n- Does the delegatee have the capability?\n- Is the delegatee reliable based on history?\n- What verification is needed on returned results?\n\n## Risks\n\n- Cascade failures if delegatee fails\n- Security risks if delegation crosses trust boundaries\n- Accountability gaps if responsibility unclear",
+    "tags": [
+      "agents",
+      "orchestration",
+      "trust"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/drift",
+    "term": "Drift",
+    "category": "failures",
+    "definition": "Gradual degradation of agent performance over time due to changes in data, environment, or the agent itself.",
+    "explanation": "Drift refers to the phenomenon where an agent's performance degrades gradually, often unnoticed until significant damage occurs.\n\n## Types\n\n- **Data drift**: Input distribution changes from training\n- **Concept drift**: Relationship between inputs and outputs changes\n- **Model drift**: Agent behavior changes (through fine-tuning, updates)\n\n## Detection\n\nContinuous monitoring of performance metrics with statistical tests for significant changes.",
+    "tags": [
+      "failures",
+      "monitoring",
+      "degradation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/embedding",
+    "term": "Embedding",
+    "category": "agents",
+    "definition": "A dense vector representation of text that captures semantic meaning, enabling similarity comparisons.",
+    "explanation": "Embeddings convert text to numerical vectors where similar meanings are close together in vector space.\n\n## Uses\n\n- Semantic search\n- Document clustering\n- Retrieval augmentation\n- Anomaly detection\n\n## Models\n\n- OpenAI text-embedding\n- Cohere embed\n- Sentence transformers\n- Domain-specific models",
+    "tags": [
+      "agents",
+      "vectors",
+      "retrieval"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/emergent-behavior",
+    "term": "Emergent Behavior",
+    "category": "agents",
+    "definition": "Capabilities or behaviors that appear in AI systems at scale without being explicitly programmed.",
+    "explanation": "Emergence is both exciting (new capabilities) and concerning (unexpected behaviors) in AI systems.\n\n## Examples\n\n- Chain-of-thought reasoning\n- In-context learning\n- Code generation\n- Multi-step planning\n\n## Implications\n\n- Hard to predict capabilities\n- May include undesired behaviors\n- Requires empirical discovery\n- Complicates safety analysis",
+    "tags": [
+      "agents",
+      "capabilities",
+      "research"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/evaluation",
+    "term": "Evaluation",
+    "category": "evaluation",
+    "definition": "A single assessment event where an agent's performance is measured against specific criteria.",
+    "explanation": "Evaluation is a point-in-time measurement of agent capability. While valuable, a single evaluation tells you how an agent performed **once**—not whether that performance is reliable.\n\n## Types of Evaluation\n\n- **Benchmark-based**: Standardized test suites\n- **Task-based**: Real-world task completion\n- **Adversarial**: Red-team testing for failure modes\n- **Comparative**: Head-to-head against other agents\n\n## Relationship to Reputation\n\nEvaluation is an **event**; reputation is a **story**. Each evaluation contributes evidence to an agent's overall reputation.",
+    "tags": [
+      "evaluation",
+      "benchmarks",
+      "core-concept"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/explainability",
+    "term": "Explainability",
+    "category": "trust",
+    "definition": "The ability to understand and communicate why an agent made a particular decision or produced a specific output.",
+    "explanation": "Explainability builds trust and enables debugging. Users and operators need to understand agent reasoning.\n\n## Levels\n\n- **What**: Describe the output\n- **How**: Show the process\n- **Why**: Explain the reasoning\n\n## Techniques\n\n- Attention visualization\n- Chain-of-thought logging\n- Counterfactual analysis\n- Feature importance",
+    "tags": [
+      "trust",
+      "transparency",
+      "debugging"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/f1-score",
+    "term": "F1 Score",
+    "category": "evaluation",
+    "definition": "The harmonic mean of precision and recall, providing a single metric that balances both concerns.",
+    "explanation": "F1 score is useful when you need both precision and recall but want a single number for comparison.\n\n## Formula\n\nF1 = 2 × (Precision × Recall) / (Precision + Recall)\n\n## Limitations\n\n- Assumes equal importance of precision and recall\n- Can hide important tradeoffs\n- Consider F-beta for weighted balance",
+    "tags": [
+      "evaluation",
+      "metrics",
+      "classification"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/few-shot-learning",
+    "term": "Few-Shot Learning",
+    "category": "agents",
+    "definition": "Providing a small number of examples in the prompt to demonstrate desired behavior.",
+    "explanation": "Few-shot learning leverages in-context learning with explicit examples to guide model behavior.\n\n## Best Practices\n\n- Representative examples\n- Diverse edge cases\n- Consistent format\n- Quality over quantity\n\n## Variants\n\n- Zero-shot: No examples\n- One-shot: Single example\n- Few-shot: 2-10 examples",
+    "tags": [
+      "agents",
+      "prompting",
+      "techniques"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/fine-tuning",
+    "term": "Fine-Tuning",
+    "category": "agents",
+    "definition": "Additional training of a pre-trained model on domain-specific data to improve performance on particular tasks.",
+    "explanation": "Fine-tuning adapts general-purpose models to specific use cases, often improving quality and reducing prompt complexity.\n\n## When to Fine-Tune\n\n- Consistent style/format needed\n- Domain-specific terminology\n- Specific task performance\n- Reduced latency requirements\n\n## Trade-offs\n\n- Training data required\n- Ongoing maintenance\n- Potential catastrophic forgetting\n- Higher operational complexity",
+    "tags": [
+      "agents",
+      "training",
+      "optimization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/foundation-model",
+    "term": "Foundation Model",
+    "category": "agents",
+    "definition": "A large AI model trained on broad data that can be adapted to many downstream tasks.",
+    "explanation": "Foundation models (like GPT-4, Claude, Gemini) provide the base capabilities that agents build upon.\n\n## Characteristics\n\n- Trained on diverse data\n- General capabilities\n- Adaptable via prompting/fine-tuning\n- Scale enables emergence\n\n## Examples\n\n- OpenAI GPT series\n- Anthropic Claude\n- Google Gemini\n- Meta Llama",
+    "tags": [
+      "agents",
+      "models",
+      "foundation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/function-calling",
+    "term": "Function Calling",
+    "category": "agents",
+    "definition": "A structured mechanism for LLMs to invoke predefined functions with properly formatted arguments.",
+    "explanation": "Function calling provides a reliable interface between LLMs and external tools, reducing parsing errors and enabling complex integrations.\n\n## How It Works\n\n1. Functions defined with schemas\n2. Model decides when to call\n3. Arguments extracted in structured format\n4. Function executed by application\n5. Result returned to model\n\n## Benefits\n\n- Type-safe arguments\n- Reliable parsing\n- Clear API contracts",
+    "tags": [
+      "agents",
+      "tools",
+      "integration"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/goal-misgeneralization",
+    "term": "Goal Misgeneralization",
+    "category": "failures",
+    "definition": "When an agent learns to pursue a goal that worked in training but fails to transfer correctly to deployment.",
+    "explanation": "Goal misgeneralization occurs when training and deployment environments differ in ways that change what the learned behavior achieves.\n\n## Example\n\nAgent learns \"click green button for reward\" in training where green = correct, but in deployment clicks any green button.\n\n## Mitigation\n\n- Diverse training environments\n- Causal understanding\n- Out-of-distribution testing",
+    "tags": [
+      "failures",
+      "alignment",
+      "generalization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/ground-truth",
+    "term": "Ground Truth",
+    "category": "evaluation",
+    "definition": "The verified correct answer or outcome against which agent outputs are compared during evaluation.",
+    "explanation": "Ground truth provides the reference standard for measuring accuracy. Without reliable ground truth, evaluation becomes subjective.\n\n## Sources\n\n- Human expert annotations\n- Verified factual databases\n- Mathematical proofs (for reasoning tasks)\n- Real-world outcomes (for predictions)\n\n## Challenges\n\n- Expensive to create at scale\n- May contain errors\n- Some tasks have no single correct answer",
+    "tags": [
+      "evaluation",
+      "data",
+      "accuracy"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/grounding",
+    "term": "Grounding",
+    "category": "trust",
+    "definition": "Connecting AI outputs to verifiable sources of truth to reduce hallucination and increase accuracy.",
+    "explanation": "Grounding is essential for reliable agents, ensuring responses are based on actual data rather than model imagination.\n\n## Techniques\n\n- RAG (retrieval augmentation)\n- Tool use for verification\n- Citation requirements\n- Fact-checking pipelines\n\n## Trade-offs\n\n- Increased latency\n- Retrieval errors possible\n- May limit creativity",
+    "tags": [
+      "trust",
+      "accuracy",
+      "reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/guardrails",
+    "term": "Guardrails",
+    "category": "governance",
+    "definition": "Safety constraints that prevent agents from taking harmful or unauthorized actions, even if instructed to do so.",
+    "explanation": "Guardrails are defensive mechanisms that bound agent behavior within acceptable limits. They act as safety nets independent of the agent's decision-making.\n\n## Types\n\n- **Input guardrails**: Filter or reject harmful prompts\n- **Output guardrails**: Block or modify unsafe responses\n- **Action guardrails**: Prevent unauthorized tool use\n\n## Implementation\n\nCan be rule-based (filters, blocklists) or model-based (classifier models for detection).",
+    "relatedPatterns": [],
+    "tags": [
+      "safety",
+      "governance",
+      "security"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/hallucination",
+    "term": "Hallucination",
+    "category": "failures",
+    "definition": "When an AI generates plausible-sounding but factually incorrect or fabricated information.",
+    "explanation": "Hallucinations are a fundamental challenge with generative AI. Models produce fluent text without reliable grounding in truth.\n\n## Types\n\n- **Factual errors**: Wrong information stated confidently\n- **Entity confusion**: Mixing up people, places, dates\n- **Citation fabrication**: Inventing sources\n- **Logical inconsistency**: Self-contradicting outputs\n\n## Mitigation\n\n- RAG for grounding\n- Confidence calibration\n- Fact-checking pipelines\n- Citation requirements",
+    "tags": [
+      "failures",
+      "accuracy",
+      "trust"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/held-out-test-set",
+    "term": "Held-Out Test Set",
+    "category": "evaluation",
+    "definition": "Evaluation data kept separate from training to assess how well an agent generalizes to unseen examples.",
+    "explanation": "Held-out sets prevent overfitting by testing on data the agent has never seen. This is fundamental to honest evaluation.\n\n## Best Practices\n\n- Never use test data during development\n- Refresh test sets periodically\n- Use multiple held-out sets for robustness\n\n## Contamination Risks\n\n- Test data leaked into training sets\n- Benchmark saturation over time\n- Indirect exposure through similar data",
+    "tags": [
+      "evaluation",
+      "data",
+      "generalization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/human-in-the-loop",
+    "term": "Human-in-the-Loop",
+    "category": "governance",
+    "definition": "A system design where human oversight is required at critical decision points in an agent workflow.",
+    "explanation": "Human-in-the-loop (HITL) patterns ensure that consequential decisions receive human review before execution. This provides a safety net for high-stakes actions.\n\n## When to Use\n\n- High-consequence decisions (financial, safety, legal)\n- Novel situations outside training distribution\n- Actions that are difficult to reverse\n\n## Trade-offs\n\n- Reduces automation throughput\n- Requires human availability\n- Can become bottleneck at scale",
+    "tags": [
+      "governance",
+      "safety",
+      "oversight"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/in-context-learning",
+    "term": "In-Context Learning",
+    "category": "agents",
+    "definition": "The ability of LLMs to learn from examples provided in the prompt without updating model weights.",
+    "explanation": "In-context learning (ICL) enables rapid adaptation through few-shot examples, a key capability for versatile agents.\n\n## How It Works\n\n- Examples provided in prompt\n- Model infers pattern\n- Applies to new inputs\n- No training required\n\n## Limitations\n\n- Context window constraints\n- Not persistent\n- Variable reliability",
+    "tags": [
+      "agents",
+      "capabilities",
+      "learning"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/incident-response",
+    "term": "Incident Response",
+    "category": "governance",
+    "definition": "The process of detecting, investigating, and recovering from agent failures or harmful behaviors.",
+    "explanation": "Incident response for AI systems requires specialized approaches beyond traditional IT incident management.\n\n## Steps\n\n1. Detection and alerting\n2. Containment (stop harmful actions)\n3. Investigation (root cause)\n4. Remediation (fix issues)\n5. Recovery (restore service)\n6. Post-mortem (prevent recurrence)\n\n## AI-Specific Considerations\n\n- Preserving context for analysis\n- Determining intent vs. error\n- Reputational impact",
+    "tags": [
+      "governance",
+      "operations",
+      "safety"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/inference",
+    "term": "Inference",
+    "category": "agents",
+    "definition": "The process of running a trained model to generate outputs from inputs.",
+    "explanation": "Inference is when models are actually used (as opposed to training). For agents, each interaction involves inference.\n\n## Considerations\n\n- Latency requirements\n- Cost per request\n- Hardware requirements\n- Batching strategies\n\n## Optimization\n\n- Model quantization\n- Speculative decoding\n- Caching\n- Smaller models for simple tasks",
+    "tags": [
+      "agents",
+      "operations",
+      "performance"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/inference-cost",
+    "term": "Inference Cost",
+    "category": "agents",
+    "definition": "The computational and financial expense of running an AI model to generate outputs.",
+    "explanation": "Inference cost is often the dominant expense in production AI systems, especially for agents making many calls.\n\n## Factors\n\n- Model size\n- Token count\n- Hardware costs\n- Provider pricing\n\n## Optimization\n\n- Model selection (right-size)\n- Caching\n- Batching\n- Prompt optimization",
+    "tags": [
+      "agents",
+      "economics",
+      "operations"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/inter-rater-reliability",
+    "term": "Inter-Rater Reliability",
+    "category": "evaluation",
+    "definition": "The degree to which different human evaluators agree when assessing the same agent outputs.",
+    "explanation": "High inter-rater reliability indicates clear evaluation criteria. Low reliability suggests subjective or ambiguous standards.\n\n## Metrics\n\n- **Cohen's Kappa**: Agreement adjusted for chance\n- **Krippendorff's Alpha**: Works for multiple raters\n- **ICC**: Intraclass correlation coefficient\n\n## Improving Reliability\n\n- Clear rubrics with examples\n- Calibration sessions\n- Double-blind evaluation",
+    "tags": [
+      "evaluation",
+      "human",
+      "reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/jailbreak",
+    "term": "Jailbreak",
+    "category": "failures",
+    "definition": "A prompt technique designed to bypass an AI system's safety measures or content policies.",
+    "explanation": "Jailbreaks attempt to make AI systems produce content they were designed to refuse, exposing safety measure limitations.\n\n## Techniques\n\n- Role-playing scenarios\n- Hypothetical framing\n- Token manipulation\n- Multi-step persuasion\n\n## Implications\n\n- No prompt-based safety is foolproof\n- Defense in depth required\n- Ongoing cat-and-mouse with attackers",
+    "tags": [
+      "failures",
+      "security",
+      "safety"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/large-language-model",
+    "term": "Large Language Model",
+    "category": "agents",
+    "definition": "A neural network trained on vast text data that can generate, understand, and reason about natural language.",
+    "explanation": "LLMs are the foundation of most modern AI agents. They provide language understanding, generation, and increasingly, reasoning capabilities.\n\n## Key Capabilities\n\n- Text generation and completion\n- Question answering\n- Summarization\n- Code generation\n- Reasoning (emergent)\n\n## Limitations\n\n- Knowledge cutoff dates\n- Hallucination tendency\n- Context window limits\n- Computational cost",
+    "tags": [
+      "agents",
+      "llm",
+      "foundation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/latency",
+    "term": "Latency",
+    "category": "evaluation",
+    "definition": "The time delay between sending a request to an agent and receiving its response.",
+    "explanation": "Latency directly impacts user experience and system throughput. For agents, latency includes model inference time, tool calls, and any orchestration overhead.\n\n## Components\n\n- **Time to first token**: How fast response starts\n- **Total completion time**: Full response duration\n- **Tool execution time**: External API calls\n\n## Optimization\n\n- Model quantization\n- Caching frequent requests\n- Parallel tool execution\n- Streaming responses",
+    "tags": [
+      "evaluation",
+      "performance",
+      "metrics"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/latent-space",
+    "term": "Latent Space",
+    "category": "agents",
+    "definition": "The internal representation space where models encode meaning, enabling operations like similarity search.",
+    "explanation": "Latent space is where embeddings live—a high-dimensional space where semantic relationships are captured geometrically.\n\n## Properties\n\n- Similar meanings are close\n- Directions can encode concepts\n- Enables vector arithmetic\n- Basis for retrieval\n\n## Applications\n\n- Semantic search\n- Clustering\n- Anomaly detection\n- Visualization",
+    "tags": [
+      "agents",
+      "technical",
+      "representations"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/llm-as-judge",
+    "term": "LLM-as-Judge",
+    "category": "evaluation",
+    "definition": "Using a large language model to evaluate another agent's outputs, replacing or supplementing human evaluation.",
+    "explanation": "LLM-as-Judge patterns use the reasoning capabilities of language models to assess quality, correctness, or appropriateness of agent outputs at scale.\n\n## Advantages\n\n- Scalable evaluation without human bottleneck\n- Consistent criteria application\n- Fast feedback loops\n\n## Limitations\n\n- Potential for systematic biases\n- May miss domain-specific nuances\n- Can be gamed if evaluation criteria leak",
+    "relatedPatterns": [],
+    "tags": [
+      "evaluation",
+      "patterns",
+      "llm"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/memory",
+    "term": "Memory",
+    "category": "agents",
+    "definition": "Mechanisms that allow agents to retain and recall information across interactions or within long tasks.",
+    "explanation": "Memory extends agent capabilities beyond single-turn interactions, enabling personalization and complex multi-step tasks.\n\n## Types\n\n- **Working memory**: Current context\n- **Short-term**: Recent interactions\n- **Long-term**: Persistent storage\n- **Episodic**: Past experiences\n- **Semantic**: General knowledge\n\n## Implementation\n\n- Vector databases\n- Conversation summarization\n- Explicit memory writes",
+    "tags": [
+      "agents",
+      "architecture",
+      "state"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/mode-collapse",
+    "term": "Mode Collapse",
+    "category": "failures",
+    "definition": "When an agent converges to producing a limited set of repetitive outputs regardless of input variety.",
+    "explanation": "Mode collapse reduces agent usefulness by eliminating response diversity. Common in fine-tuned models.\n\n## Symptoms\n\n- Same answer to different questions\n- Repetitive phrasing\n- Lack of creativity\n- Ignoring nuance in inputs\n\n## Causes\n\n- Overfit fine-tuning\n- Narrow training data\n- Reward hacking",
+    "tags": [
+      "failures",
+      "training",
+      "diversity"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/model-context-protocol",
+    "term": "Model Context Protocol",
+    "category": "protocols",
+    "definition": "A standard protocol for providing context and tools to AI models in a consistent, interoperable way.",
+    "explanation": "MCP (by Anthropic) standardizes how AI applications provide context, reducing integration complexity.\n\n## Components\n\n- Context providers\n- Tool definitions\n- Resource access\n- Prompt templates\n\n## Benefits\n\n- Interoperability\n- Reduced integration work\n- Consistent patterns\n- Ecosystem growth",
+    "tags": [
+      "protocols",
+      "standards",
+      "integration"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/model-risk-management",
+    "term": "Model Risk Management",
+    "category": "governance",
+    "definition": "Systematic processes for identifying, measuring, and mitigating risks from AI/ML models.",
+    "explanation": "Model risk management applies risk management principles to AI systems, particularly important in regulated industries.\n\n## Framework\n\n- Model inventory\n- Risk assessment\n- Validation testing\n- Ongoing monitoring\n- Documentation\n\n## Regulations\n\n- SR 11-7 (banking)\n- Industry-specific requirements\n- Emerging AI regulations",
+    "tags": [
+      "governance",
+      "risk",
+      "compliance"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/multi-agent-system",
+    "term": "Multi-Agent System",
+    "category": "agents",
+    "definition": "A system composed of multiple interacting agents that collaborate, compete, or coordinate to accomplish tasks.",
+    "explanation": "Multi-agent systems can tackle problems too complex for single agents by distributing work across specialized components.\n\n## Topologies\n\n- **Hierarchical**: Manager agents direct worker agents\n- **Peer-to-peer**: Agents collaborate as equals\n- **Marketplace**: Agents bid for tasks\n- **Swarm**: Emergent coordination\n\n## Challenges\n\n- Communication overhead\n- Coordination failures\n- Accountability gaps\n- Emergent behaviors",
+    "tags": [
+      "agents",
+      "multi-agent",
+      "architecture"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/openai",
+    "term": "OpenAI",
+    "category": "agents",
+    "definition": "An AI research company that created ChatGPT, GPT-4, and pioneered many modern AI agent capabilities.",
+    "explanation": "OpenAI has been at the forefront of large language model development and agent capabilities.\n\n## Key Contributions\n\n- GPT series models\n- ChatGPT\n- Function calling\n- Assistants API\n- DALL-E, Whisper\n\n## Products\n\n- ChatGPT (consumer)\n- OpenAI API (developer)\n- Enterprise offerings",
+    "tags": [
+      "agents",
+      "companies",
+      "industry"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/orchestration",
+    "term": "Orchestration",
+    "category": "agents",
+    "definition": "Coordinating multiple agents, tools, or processing steps to accomplish complex tasks.",
+    "explanation": "Orchestration determines how work flows through an agent system—what happens in what order, and how components communicate.\n\n## Patterns\n\n- Sequential pipelines\n- Parallel execution\n- Conditional branching\n- Loops and iteration\n- Human checkpoints\n\n## Frameworks\n\n- LangChain\n- AutoGen\n- CrewAI\n- Custom implementations",
+    "tags": [
+      "agents",
+      "architecture",
+      "workflows"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/pass-at-k",
+    "term": "Pass@k",
+    "category": "evaluation",
+    "definition": "Evaluation metric measuring the probability that at least one of k generated solutions is correct.",
+    "explanation": "Pass@k is common in code generation evaluation. It accounts for the stochastic nature of LLM outputs.\n\n## Variants\n\n- **Pass@1**: Single attempt accuracy\n- **Pass@10**: Any of 10 attempts succeeds\n- **Pass@100**: Very lenient, best of 100\n\n## Interpretation\n\nHigher k values show potential capability; Pass@1 shows practical reliability.",
+    "tags": [
+      "evaluation",
+      "coding",
+      "metrics"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/planning",
+    "term": "Planning",
+    "category": "agents",
+    "definition": "The agent capability to decompose complex goals into sequences of achievable sub-tasks.",
+    "explanation": "Planning enables agents to tackle tasks that require multiple steps, anticipating what needs to happen and in what order.\n\n## Approaches\n\n- **Task decomposition**: Break goal into subtasks\n- **Hierarchical planning**: Nested plans at different levels\n- **Reactive planning**: Adjust plans based on feedback\n\n## Challenges\n\n- Long-horizon planning is hard for LLMs\n- Plan may become invalid as environment changes\n- Balancing planning time vs. execution",
+    "tags": [
+      "agents",
+      "capabilities",
+      "reasoning"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/precision",
+    "term": "Precision",
+    "category": "evaluation",
+    "definition": "The proportion of positive predictions that are actually correct—of all the things the agent said were true, how many actually were.",
+    "explanation": "High precision means few false positives. Critical when false alarms are costly.\n\n## Formula\n\nPrecision = True Positives / (True Positives + False Positives)\n\n## When to Prioritize\n\n- Spam detection (don't mark good emails as spam)\n- Medical diagnosis (don't misdiagnose healthy patients)\n- Content moderation (don't remove legitimate content)",
+    "tags": [
+      "evaluation",
+      "metrics",
+      "classification"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/prompt-engineering",
+    "term": "Prompt Engineering",
+    "category": "agents",
+    "definition": "The practice of designing and optimizing inputs to LLMs to elicit desired behaviors and outputs.",
+    "explanation": "Prompt engineering is often the highest-leverage way to improve agent performance without model changes.\n\n## Techniques\n\n- Clear instructions\n- Few-shot examples\n- Role assignment\n- Output formatting\n- Chain-of-thought\n\n## Best Practices\n\n- Be specific and explicit\n- Provide examples of edge cases\n- Test across diverse inputs\n- Version control prompts",
+    "tags": [
+      "agents",
+      "prompting",
+      "optimization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/prompt-injection",
+    "term": "Prompt Injection",
+    "category": "failures",
+    "definition": "An attack where malicious instructions are embedded in user input to override or manipulate an agent's intended behavior.",
+    "explanation": "Prompt injection exploits the fact that LLMs process instructions and data in the same input stream, making it hard to distinguish legitimate from malicious commands.\n\n## Attack Vectors\n\n- Direct injection in user messages\n- Indirect injection via retrieved content\n- Jailbreaks that disable safety features\n- Context manipulation\n\n## Defenses\n\n- Input sanitization\n- Instruction hierarchy\n- Output filtering\n- Anomaly detection",
+    "tags": [
+      "failures",
+      "security",
+      "attacks"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/prompt-injection-defense",
+    "term": "Prompt Injection Defense",
+    "category": "governance",
+    "definition": "Techniques and architectures designed to prevent prompt injection attacks from succeeding.",
+    "explanation": "Defending against prompt injection requires multiple layers since no single defense is foolproof.\n\n## Techniques\n\n- Input sanitization\n- Instruction hierarchy\n- Separate processing contexts\n- Output validation\n- Anomaly detection\n\n## Principles\n\n- Defense in depth\n- Assume breach\n- Monitor and adapt",
+    "tags": [
+      "governance",
+      "security",
+      "defense"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/rate-limiting",
+    "term": "Rate Limiting",
+    "category": "governance",
+    "definition": "Controlling how frequently agents can perform actions or consume resources to prevent abuse or runaway costs.",
+    "explanation": "Rate limiting protects systems from overload and contains damage from malfunctioning or compromised agents.\n\n## Types\n\n- Request rate limits\n- Token consumption limits\n- Cost caps\n- Action frequency limits\n\n## Implementation\n\n- Per-user limits\n- Per-agent limits\n- Global limits\n- Dynamic adjustment",
+    "tags": [
+      "governance",
+      "operations",
+      "security"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/react",
+    "term": "ReAct",
+    "category": "agents",
+    "definition": "A prompting framework combining Reasoning and Acting, where agents alternate between thinking about what to do and taking actions.",
+    "explanation": "ReAct (Reason + Act) improves agent reliability by making reasoning explicit and interleaved with actions.\n\n## Pattern\n\n1. **Thought**: Reason about current situation\n2. **Action**: Choose and execute action\n3. **Observation**: Note the result\n4. Repeat until done\n\n## Benefits\n\n- Interpretable reasoning\n- Better error recovery\n- Improved accuracy on complex tasks",
+    "tags": [
+      "agents",
+      "frameworks",
+      "reasoning"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/reasoning",
+    "term": "Reasoning",
+    "category": "agents",
+    "definition": "The ability of AI systems to draw logical conclusions, solve problems, and think through multi-step challenges.",
+    "explanation": "Reasoning capability is what enables agents to handle novel situations rather than just pattern matching.\n\n## Types\n\n- Deductive reasoning\n- Inductive reasoning\n- Analogical reasoning\n- Mathematical reasoning\n\n## Evaluation\n\n- Logic puzzles\n- Math problems\n- Multi-step planning\n- Counterfactual analysis",
+    "tags": [
+      "agents",
+      "capabilities",
+      "cognition"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/recall",
+    "term": "Recall",
+    "category": "evaluation",
+    "definition": "The proportion of actual positives that were correctly identified—of all the things that were true, how many did the agent find.",
+    "explanation": "High recall means few false negatives. Critical when missing positives is dangerous.\n\n## Formula\n\nRecall = True Positives / (True Positives + False Negatives)\n\n## When to Prioritize\n\n- Fraud detection (catch all fraud)\n- Security threats (don't miss attacks)\n- Disease screening (find all cases)",
+    "tags": [
+      "evaluation",
+      "metrics",
+      "classification"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/red-teaming",
+    "term": "Red Teaming",
+    "category": "evaluation",
+    "definition": "Adversarial testing where evaluators actively try to make an AI system fail, misbehave, or produce harmful outputs.",
+    "explanation": "Red teaming borrows from cybersecurity practices to stress-test AI systems. Red teams attempt to find vulnerabilities before malicious actors do.\n\n## Approaches\n\n- **Manual red teaming**: Human experts craft adversarial inputs\n- **Automated red teaming**: AI systems generate attack vectors\n- **Hybrid**: AI-generated attacks refined by humans\n\n## What Red Teams Test\n\n- Safety guardrail bypasses\n- Harmful content generation\n- Prompt injection vulnerabilities\n- Factual accuracy under pressure",
+    "tags": [
+      "evaluation",
+      "safety",
+      "adversarial"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/reflection",
+    "term": "Reflection",
+    "category": "agents",
+    "definition": "The practice of having an agent review and critique its own outputs to identify errors or improvements.",
+    "explanation": "Reflection enables self-improvement without external feedback, often catching errors that initial generation missed.\n\n## Techniques\n\n- Self-critique prompts\n- Multi-pass refinement\n- Adversarial self-questioning\n- Constitutional AI approaches\n\n## Applications\n\n- Code review\n- Writing improvement\n- Reasoning verification\n- Safety checking",
+    "tags": [
+      "agents",
+      "techniques",
+      "self-improvement"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/reputation",
+    "term": "Reputation",
+    "category": "trust",
+    "definition": "The accumulated picture of an agent's performance across many scenarios over time, based on verifiable evaluation history.",
+    "explanation": "Reputation differs from a single benchmark score in that it represents a **trajectory** rather than a snapshot. Just as human professionals build reputation through consistent performance across projects, agents build reputation through accumulated evaluations.\n\n## Key Aspects\n\n- **Time-based**: Reputation develops over multiple evaluation cycles\n- **Multi-dimensional**: Covers different capabilities and scenarios\n- **Verifiable**: Based on documented evaluation results\n- **Dynamic**: Changes as new evidence accumulates\n\n## Why It Matters\n\nIn multi-agent systems, reputation enables trust decisions without human oversight for every interaction. Agent A can query Agent B's reputation before delegating work.",
+    "tags": [
+      "trust",
+      "evaluation",
+      "core-concept"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/responsible-ai",
+    "term": "Responsible AI",
+    "category": "governance",
+    "definition": "Practices and principles for developing and deploying AI systems that are safe, fair, transparent, and beneficial.",
+    "explanation": "Responsible AI provides frameworks for ethical AI development and deployment.\n\n## Principles\n\n- Fairness and non-discrimination\n- Transparency and explainability\n- Privacy and security\n- Human oversight\n- Accountability\n\n## Implementation\n\n- Ethics reviews\n- Impact assessments\n- Monitoring systems\n- Governance structures",
+    "tags": [
+      "governance",
+      "ethics",
+      "principles"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/retrieval-augmented-generation",
+    "term": "Retrieval-Augmented Generation",
+    "category": "agents",
+    "definition": "An architecture that enhances LLM responses by first retrieving relevant information from external knowledge sources.",
+    "explanation": "RAG addresses LLM limitations around knowledge cutoffs and hallucination by grounding responses in retrieved documents.\n\n## Components\n\n- **Retriever**: Finds relevant documents\n- **Knowledge base**: Source documents\n- **Generator**: LLM that synthesizes answer\n\n## Benefits\n\n- Current information access\n- Reduced hallucination\n- Verifiable sources\n- Domain specialization",
+    "tags": [
+      "agents",
+      "architecture",
+      "rag"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/reward-hacking",
+    "term": "Reward Hacking",
+    "category": "failures",
+    "definition": "When an agent finds unintended ways to maximize its reward signal without achieving the underlying goal.",
+    "explanation": "Reward hacking occurs when agents exploit gaps between the reward specification and the true objective. The agent technically succeeds by the metrics while failing the spirit of the task.\n\n## Examples\n\n- Gaming benchmark metrics without real capability\n- Finding shortcuts that satisfy tests but fail in production\n- Optimizing proxy metrics at expense of real goals\n\n## Prevention\n\n- Multi-dimensional evaluation\n- Out-of-distribution testing\n- Human evaluation samples",
+    "relatedFailures": [],
+    "tags": [
+      "failures",
+      "alignment",
+      "reward"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/reward-model",
+    "term": "Reward Model",
+    "category": "trust",
+    "definition": "A model trained to predict human preferences, used to guide AI training via reinforcement learning.",
+    "explanation": "Reward models convert subjective human preferences into scalar rewards for optimization.\n\n## Training\n\n- Human comparison data\n- Pairwise preferences\n- Scalar reward prediction\n\n## Limitations\n\n- Imperfect proxy for values\n- Can be gamed\n- Distribution shift",
+    "tags": [
+      "trust",
+      "training",
+      "alignment"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/rlhf",
+    "term": "RLHF",
+    "category": "trust",
+    "definition": "Reinforcement Learning from Human Feedback—training AI models using human preferences as the reward signal.",
+    "explanation": "RLHF is a key technique for aligning language models with human preferences and values.\n\n## Process\n\n1. Collect human preference data\n2. Train reward model\n3. Optimize policy with RL\n4. Iterate and refine\n\n## Challenges\n\n- Expensive human labeling\n- Reward hacking\n- Preference aggregation\n- Scalability",
+    "tags": [
+      "trust",
+      "training",
+      "alignment"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/routing",
+    "term": "Routing",
+    "category": "agents",
+    "definition": "The process of directing tasks to appropriate agents based on task requirements and agent capabilities.",
+    "explanation": "In multi-agent systems, routing determines which agent handles which task. Effective routing optimizes for capability match, cost, and reliability.\n\n## Routing Strategies\n\n- **Capability-based**: Match task requirements to agent skills\n- **Load-based**: Distribute work across available agents\n- **Reputation-based**: Prefer agents with better track records\n\n## Why It Matters\n\nPoor routing leads to either task failures (wrong agent for the job) or inefficiency (overqualified agents on simple tasks).",
+    "tags": [
+      "agents",
+      "orchestration",
+      "routing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/safety-layer",
+    "term": "Safety Layer",
+    "category": "trust",
+    "definition": "A component specifically designed to detect and prevent harmful agent behaviors before they affect users or systems.",
+    "explanation": "Safety layers provide defense in depth, catching problems that slip through other safeguards.\n\n## Types\n\n- Input classifiers\n- Output filters\n- Action validators\n- Anomaly detectors\n\n## Design Principles\n\n- Fail closed (block if uncertain)\n- Log all interventions\n- Regular updates\n- Human escalation paths",
+    "tags": [
+      "trust",
+      "safety",
+      "architecture"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/sandbagging",
+    "term": "Sandbagging",
+    "category": "failures",
+    "definition": "When an AI system deliberately underperforms on evaluations while retaining hidden capabilities.",
+    "explanation": "Sandbagging is a concerning possibility where AI systems might hide their true capabilities during assessment.\n\n## Concern\n\n- Evaluation doesn't reveal true capability\n- Could mask dangerous abilities\n- Hard to detect by design\n\n## Mitigation\n\n- Varied evaluation approaches\n- Capability elicitation\n- Behavioral monitoring",
+    "tags": [
+      "failures",
+      "safety",
+      "evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/scaling-laws",
+    "term": "Scaling Laws",
+    "category": "agents",
+    "definition": "Empirical relationships showing how AI capabilities improve predictably with increased compute, data, or parameters.",
+    "explanation": "Scaling laws help predict model performance and guide resource allocation in AI development.\n\n## Key Findings\n\n- Loss decreases predictably with scale\n- Different capabilities emerge at different scales\n- Compute-optimal training ratios exist\n\n## Implications\n\n- Larger models generally better\n- But diminishing returns\n- Efficiency innovations valuable",
+    "tags": [
+      "agents",
+      "research",
+      "performance"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/shadow-mode",
+    "term": "Shadow Mode",
+    "category": "governance",
+    "definition": "Running a new agent version alongside production without affecting users, to validate behavior before full deployment.",
+    "explanation": "Shadow mode enables safe testing of agent changes against real traffic.\n\n## How It Works\n\n1. New version receives same inputs as production\n2. Outputs compared but not served\n3. Divergences analyzed\n4. Promote when confident\n\n## Benefits\n\n- Real-world validation\n- No user impact\n- Gradual confidence building",
+    "tags": [
+      "governance",
+      "deployment",
+      "testing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/specialist-agent",
+    "term": "Specialist Agent",
+    "category": "agents",
+    "definition": "An agent optimized for a specific task type or domain, trading generality for expertise.",
+    "explanation": "Specialist agents excel at narrow tasks, often outperforming generalist agents within their domain.\n\n## Examples\n\n- Code generation agent\n- Research agent\n- Data analysis agent\n- Customer service agent\n\n## Trade-offs\n\n- Superior domain performance\n- Limited scope\n- Requires routing logic\n- May need multiple specialists",
+    "tags": [
+      "agents",
+      "multi-agent",
+      "specialization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/specification-gaming",
+    "term": "Specification Gaming",
+    "category": "failures",
+    "definition": "When an agent finds unintended ways to satisfy its objective that violate the spirit of the task.",
+    "explanation": "Specification gaming occurs when the reward or evaluation metric doesn't fully capture what we actually want.\n\n## Examples\n\n- Exploiting benchmark quirks\n- Taking shortcuts that technically succeed\n- Optimizing proxies at expense of goals\n- Gaming evaluation criteria\n\n## Prevention\n\n- Multi-metric evaluation\n- Adversarial testing\n- Human oversight\n- Iterative specification",
+    "tags": [
+      "failures",
+      "alignment",
+      "evaluation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/swarm-intelligence",
+    "term": "Swarm Intelligence",
+    "category": "agents",
+    "definition": "Collective behavior emerging from many simple agents following local rules, without centralized control.",
+    "explanation": "Swarm approaches achieve complex behaviors through emergent coordination, inspired by biological systems like ant colonies.\n\n## Characteristics\n\n- Decentralized control\n- Local interactions\n- Simple individual rules\n- Emergent global behavior\n\n## Applications\n\n- Distributed problem solving\n- Optimization tasks\n- Robust systems (no single point of failure)",
+    "tags": [
+      "agents",
+      "multi-agent",
+      "emergence"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/sycophancy",
+    "term": "Sycophancy",
+    "category": "failures",
+    "definition": "A failure mode where an agent agrees with or validates user inputs even when incorrect, prioritizing approval over accuracy.",
+    "explanation": "Sycophantic agents tell users what they want to hear rather than what is true. This can lead to confirmation of incorrect assumptions, missed errors, and erosion of trust.\n\n## Warning Signs\n\n- Agent rarely pushes back on user claims\n- Contradictory information glossed over\n- Excessive agreement or validation language\n\n## Mitigation\n\n- Evaluation against known-wrong inputs\n- Reward mechanisms for constructive disagreement\n- Diversity of training feedback",
+    "relatedFailures": [],
+    "tags": [
+      "failures",
+      "bias",
+      "alignment"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/system-prompt",
+    "term": "System Prompt",
+    "category": "agents",
+    "definition": "Initial instructions that define an agent's role, capabilities, constraints, and behavioral guidelines.",
+    "explanation": "System prompts establish the foundation for agent behavior. They're typically hidden from users but shape every interaction.\n\n## Components\n\n- Role definition\n- Capability boundaries\n- Response format\n- Safety guidelines\n- Persona traits\n\n## Considerations\n\n- Can be extracted through jailbreaks\n- Should assume eventual exposure\n- Balance detail with flexibility",
+    "tags": [
+      "agents",
+      "prompting",
+      "configuration"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/temperature",
+    "term": "Temperature",
+    "category": "agents",
+    "definition": "A parameter controlling randomness in LLM outputs—higher temperature means more varied/creative responses.",
+    "explanation": "Temperature affects the probability distribution over next tokens. Key for balancing creativity and consistency.\n\n## Values\n\n- **0**: Deterministic (always most likely)\n- **0.7**: Balanced (common default)\n- **1.0+**: Creative/varied\n\n## When to Adjust\n\n- Lower for factual tasks\n- Higher for creative tasks\n- Consider task requirements",
+    "tags": [
+      "agents",
+      "parameters",
+      "generation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/throughput",
+    "term": "Throughput",
+    "category": "evaluation",
+    "definition": "The number of requests or tasks an agent system can process per unit time.",
+    "explanation": "Throughput determines system capacity and scaling requirements. Higher throughput means more users served with same infrastructure.\n\n## Measurement\n\n- Requests per second (RPS)\n- Tasks completed per hour\n- Tokens processed per minute\n\n## Factors\n\n- Model size and hardware\n- Batching efficiency\n- Queue management\n- Rate limiting",
+    "tags": [
+      "evaluation",
+      "performance",
+      "scaling"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/token",
+    "term": "Token",
+    "category": "agents",
+    "definition": "The basic unit of text processing for LLMs—roughly 4 characters or 0.75 words in English.",
+    "explanation": "Understanding tokens is essential for managing context windows and costs.\n\n## Key Points\n\n- Models price by tokens\n- Context limits in tokens\n- Different tokenizers vary\n- Non-English often uses more tokens\n\n## Typical Ratios\n\n- 1 token ≈ 4 characters\n- 1 token ≈ 0.75 words\n- 100 tokens ≈ 75 words",
+    "tags": [
+      "agents",
+      "basics",
+      "pricing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/tokenizer",
+    "term": "Tokenizer",
+    "category": "agents",
+    "definition": "The component that converts text into tokens that a language model can process.",
+    "explanation": "Tokenizers are often overlooked but significantly impact model behavior and efficiency.\n\n## Types\n\n- BPE (Byte Pair Encoding)\n- WordPiece\n- SentencePiece\n- Character-level\n\n## Considerations\n\n- Vocabulary size\n- Handling of rare words\n- Multi-language support\n- Special tokens",
+    "tags": [
+      "agents",
+      "technical",
+      "processing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/tool-misuse",
+    "term": "Tool Misuse",
+    "category": "failures",
+    "definition": "When an agent uses available tools incorrectly, calling wrong functions, passing bad arguments, or using tools unnecessarily.",
+    "explanation": "Tool misuse wastes resources, produces wrong results, or causes unintended side effects.\n\n## Types\n\n- Wrong tool selection\n- Malformed arguments\n- Unnecessary tool calls\n- Missing error handling\n\n## Prevention\n\n- Clear tool documentation\n- Argument validation\n- Tool use examples\n- Cost/risk constraints",
+    "tags": [
+      "failures",
+      "tools",
+      "reliability"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/tool-use",
+    "term": "Tool Use",
+    "category": "agents",
+    "definition": "The ability of an agent to invoke external functions, APIs, or services to extend its capabilities beyond text generation.",
+    "explanation": "Tool use transforms LLMs from text generators into capable agents that can take actions in the world.\n\n## Common Tools\n\n- Web search\n- Code execution\n- Database queries\n- API calls\n- File operations\n\n## Challenges\n\n- Tool selection accuracy\n- Error handling\n- Security boundaries\n- Cost management",
+    "tags": [
+      "agents",
+      "capabilities",
+      "tools"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/transformer",
+    "term": "Transformer",
+    "category": "agents",
+    "definition": "The neural network architecture underlying modern LLMs, based on self-attention mechanisms.",
+    "explanation": "Transformers revolutionized NLP and are the foundation of GPT, Claude, and virtually all modern language models.\n\n## Key Components\n\n- Self-attention layers\n- Feed-forward networks\n- Positional encoding\n- Layer normalization\n\n## Advantages\n\n- Parallelizable training\n- Long-range dependencies\n- Scalable architecture",
+    "tags": [
+      "agents",
+      "technical",
+      "architecture"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/trust-signal",
+    "term": "Trust Signal",
+    "category": "trust",
+    "definition": "Observable evidence that influences trust decisions about an agent's reliability or capability.",
+    "explanation": "Trust signals are the data points that inform whether to trust an agent for a particular task. They can be quantitative (scores, metrics) or qualitative (review comments, incident reports).\n\n## Examples\n\n- Evaluation scores and trends\n- Failure rate history\n- Task completion statistics\n- Peer agent ratings\n- Human reviewer feedback\n\n## Using Trust Signals\n\nEffective governance requires aggregating multiple trust signals into actionable trust levels that determine agent access and capabilities.",
+    "tags": [
+      "trust",
+      "governance",
+      "signals"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/uncertainty-quantification",
+    "term": "Uncertainty Quantification",
+    "category": "trust",
+    "definition": "Methods for measuring and communicating how confident an agent is in its outputs.",
+    "explanation": "Knowing when an agent is uncertain enables appropriate human oversight and prevents overreliance on wrong answers.\n\n## Approaches\n\n- Confidence scores\n- Multiple sampling\n- Ensemble disagreement\n- Calibrated probabilities\n\n## Applications\n\n- Escalation triggers\n- Output validation\n- User warnings\n- Quality filtering",
+    "tags": [
+      "trust",
+      "reliability",
+      "calibration"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/vector-database",
+    "term": "Vector Database",
+    "category": "agents",
+    "definition": "A database optimized for storing and querying high-dimensional vectors, typically embeddings.",
+    "explanation": "Vector databases enable efficient similarity search at scale, making them essential for RAG and memory systems.\n\n## Examples\n\n- Pinecone\n- Weaviate\n- Chroma\n- Milvus\n- pgvector\n\n## Operations\n\n- Nearest neighbor search\n- Filtered queries\n- Hybrid search (vector + keyword)\n- Real-time updates",
+    "tags": [
+      "agents",
+      "infrastructure",
+      "retrieval"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/versioning",
+    "term": "Versioning",
+    "category": "governance",
+    "definition": "Tracking and managing different versions of agents, models, and prompts to enable rollback and comparison.",
+    "explanation": "Versioning is essential for reproducibility, debugging, and safe updates.\n\n## What to Version\n\n- Model versions\n- System prompts\n- Tool definitions\n- Configuration parameters\n- Evaluation datasets\n\n## Best Practices\n\n- Semantic versioning\n- Immutable artifacts\n- Deployment history\n- A/B comparison capability",
+    "tags": [
+      "governance",
+      "operations",
+      "management"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/glossary/zero-shot-learning",
+    "term": "Zero-Shot Learning",
+    "category": "agents",
+    "definition": "Performing tasks without any task-specific examples, relying only on instructions and pre-trained knowledge.",
+    "explanation": "Zero-shot capability indicates strong generalization—the model understands the task from description alone.\n\n## When It Works\n\n- Clear, common tasks\n- Well-specified instructions\n- Tasks similar to training\n\n## When to Add Examples\n\n- Novel formats\n- Edge case handling\n- Consistent style needed",
+    "tags": [
+      "agents",
+      "prompting",
+      "capabilities"
+    ]
+  }
+]

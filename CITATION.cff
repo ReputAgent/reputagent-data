@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "ReputAgent Data: AI Agent Failure Modes, Evaluation Patterns, Use Cases, Glossary, Ecosystem Tools, Protocols, and Research Index"
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "ReputAgent"
+    website: "https://reputagent.com"
+repository-code: "https://github.com/ReputAgent/reputagent-data"
+url: "https://reputagent.com"
+date-released: "2026-02-06"
+version: "1.0.0"
+keywords:
+  - ai-agents
+  - agent-evaluation
+  - failure-modes
+  - evaluation-patterns
+  - multi-agent-systems
+  - agent-glossary
+  - agent-trust
+  - agent-reputation
+  - use-cases
+  - agent-protocols
+  - ecosystem
+license: CC-BY-4.0

@@ -1,0 +1,621 @@
+[
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/ag-ui",
+    "name": "AG-UI Protocol",
+    "shortDescription": "The standard for streaming AI agent interactions to user interfaces.",
+    "description": "AG-UI (Agent-User Interaction) is an event-based protocol that connects AI agent backends to frontend applications. Developed by CopilotKit with support from Microsoft, Google, AWS, and Oracle, AG-UI enables real-time streaming, state synchronization, and human-in-the-loop patterns.",
+    "layer": "ui",
+    "layerDescription": "Agent → User",
+    "maturity": "beta",
+    "version": "1.0",
+    "specUrl": "https://docs.ag-ui.com/",
+    "githubUrl": "https://github.com/ag-ui-protocol/ag-ui",
+    "documentationUrl": "https://docs.ag-ui.com/",
+    "leadingCompanies": [
+      "CopilotKit",
+      "Microsoft",
+      "Google",
+      "AWS",
+      "Oracle",
+      "LangChain"
+    ],
+    "governance": "CopilotKit + Partners",
+    "capabilities": [
+      "Real-time token streaming",
+      "Bidirectional state synchronization",
+      "Human-in-the-loop interrupts",
+      "Frontend tool execution",
+      "Custom event types",
+      "Multiple transports (SSE, WebSocket)"
+    ],
+    "useCases": [
+      "AI-powered chat interfaces",
+      "Collaborative document editing",
+      "Approval workflow UIs",
+      "Real-time agent dashboards",
+      "Interactive coding assistants"
+    ],
+    "architectureType": "event-driven",
+    "transportProtocols": [
+      "SSE",
+      "WebSocket",
+      "HTTP Webhooks"
+    ],
+    "messageFormat": "JSON Events",
+    "authMechanisms": [
+      "Bearer Tokens",
+      "Session Cookies",
+      "API Keys"
+    ],
+    "supportsDiscovery": false,
+    "supportsNegotiation": false,
+    "supportsStreaming": true,
+    "supportsBidirectional": true,
+    "supportsMultiAgent": false,
+    "strengths": [
+      "Purpose-built for frontend integration",
+      "Human-in-the-loop patterns built-in",
+      "Framework-agnostic design",
+      "Growing adoption (Oracle, Microsoft)",
+      "600K+ weekly downloads"
+    ],
+    "weaknesses": [
+      "Frontend-specific scope",
+      "No agent discovery",
+      "Smaller community than MCP/A2A"
+    ],
+    "sdkLanguages": [
+      "TypeScript",
+      "Python",
+      "React",
+      "Vue",
+      "Kotlin",
+      "Go"
+    ],
+    "tags": [
+      "frontend",
+      "ui",
+      "streaming",
+      "human-in-the-loop"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/ans",
+    "name": "Agent Name Service (ANS)",
+    "shortDescription": "DNS-based discovery system for AI agents with PKI trust.",
+    "description": "ANS is an IETF Internet-Draft proposing a DNS-based registry mechanism for agent discovery. It leverages Public Key Infrastructure (PKI) for verifiable agent identity, enabling secure discovery without centralized registries.",
+    "layer": "discovery",
+    "layerDescription": "Finding Agents",
+    "maturity": "experimental",
+    "version": "draft-00",
+    "specUrl": "https://datatracker.ietf.org/doc/html/draft-narajala-ans-00",
+    "documentationUrl": "https://datatracker.ietf.org/doc/draft-narajala-ans-00/",
+    "leadingCompanies": [
+      "IETF Contributors"
+    ],
+    "governance": "IETF (Internet-Draft)",
+    "capabilities": [
+      "DNS-based discovery",
+      "PKI identity verification",
+      "Protocol-agnostic",
+      "Decentralized registry",
+      "Capability-based search"
+    ],
+    "useCases": [
+      "Finding agents by capability",
+      "Verifying agent identity",
+      "Cross-platform discovery"
+    ],
+    "architectureType": "distributed",
+    "transportProtocols": [
+      "DNS"
+    ],
+    "messageFormat": "DNS Records",
+    "authMechanisms": [
+      "PKI Certificates",
+      "X.509"
+    ],
+    "supportsDiscovery": true,
+    "supportsNegotiation": false,
+    "supportsStreaming": false,
+    "supportsBidirectional": false,
+    "supportsMultiAgent": false,
+    "strengths": [
+      "Leverages existing DNS infrastructure",
+      "Cryptographic identity via PKI",
+      "Scalable and decentralized",
+      "Protocol-agnostic"
+    ],
+    "weaknesses": [
+      "Early draft stage",
+      "Requires PKI infrastructure",
+      "DNS propagation delays"
+    ],
+    "sdkLanguages": [],
+    "tags": [
+      "discovery",
+      "dns",
+      "ietf",
+      "pki"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/anp",
+    "name": "Agent Network Protocol (ANP)",
+    "shortDescription": "Decentralized protocol for trustless agent discovery and collaboration.",
+    "description": "ANP is designed to be the \"HTTP of the Agentic Web\"—a decentralized protocol enabling agents to discover and collaborate without centralized authorities. Built on W3C Decentralized Identifiers (DIDs), ANP provides cryptographic identity and privacy-preserving interactions.",
+    "layer": "a2a",
+    "layerDescription": "Agent → Agent (Decentralized)",
+    "maturity": "experimental",
+    "version": "0.1",
+    "specUrl": "https://agent-network-protocol.com/specs/white-paper.html",
+    "githubUrl": "https://github.com/agent-network-protocol/AgentNetworkProtocol",
+    "documentationUrl": "https://agent-network-protocol.com/",
+    "leadingCompanies": [
+      "ANP Community",
+      "Academic Research"
+    ],
+    "governance": "Open Source Community",
+    "capabilities": [
+      "Decentralized agent discovery",
+      "DID-based authentication",
+      "End-to-end encryption",
+      "Semantic capability description",
+      "Protocol negotiation",
+      "Verifiable credentials"
+    ],
+    "useCases": [
+      "Decentralized agent marketplaces",
+      "Cross-organizational collaboration",
+      "Privacy-preserving networks",
+      "Federated research systems",
+      "Trustless ecosystems"
+    ],
+    "architectureType": "decentralized",
+    "transportProtocols": [
+      "HTTP/HTTPS",
+      "WebSocket",
+      "DIDComm"
+    ],
+    "messageFormat": "JSON-LD",
+    "authMechanisms": [
+      "Decentralized Identifiers (DIDs)",
+      "Verifiable Credentials"
+    ],
+    "supportsDiscovery": true,
+    "supportsNegotiation": true,
+    "supportsStreaming": true,
+    "supportsBidirectional": true,
+    "supportsMultiAgent": true,
+    "strengths": [
+      "Fully decentralized—no central authority",
+      "Strong privacy through DID-based identity",
+      "Semantic interoperability",
+      "W3C standards compliance",
+      "Future-proof for open ecosystems"
+    ],
+    "weaknesses": [
+      "Early stage (experimental)",
+      "Smaller ecosystem",
+      "Complex implementation",
+      "Requires DID infrastructure"
+    ],
+    "sdkLanguages": [
+      "Python",
+      "TypeScript"
+    ],
+    "tags": [
+      "decentralized",
+      "did",
+      "semantic-web",
+      "privacy"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/agent-protocol",
+    "name": "Agent Protocol",
+    "shortDescription": "A standardized REST API specification for exposing AI agents as services.",
+    "description": "Agent Protocol is an OpenAPI specification that defines a common HTTP interface for interacting with AI agents. Originally developed by the AI Engineer Foundation and used by AutoGPT, it enables any agent to be accessed through a consistent REST API regardless of implementation.",
+    "layer": "api",
+    "layerDescription": "Exposing Agents",
+    "maturity": "stable",
+    "version": "1.0",
+    "specUrl": "https://agentprotocol.ai/",
+    "githubUrl": "https://github.com/AI-Engineer-Foundation/agent-protocol",
+    "documentationUrl": "https://agentprotocol.ai/",
+    "leadingCompanies": [
+      "AI Engineer Foundation",
+      "AutoGPT",
+      "W3C Community Group"
+    ],
+    "governance": "AI Engineer Foundation + W3C",
+    "capabilities": [
+      "REST API specification",
+      "Task creation and management",
+      "Step-by-step execution",
+      "Artifact handling",
+      "Framework agnostic"
+    ],
+    "useCases": [
+      "Deploying agents as web services",
+      "AutoGPT integrations",
+      "Simple agent APIs",
+      "Agent benchmarking"
+    ],
+    "architectureType": "client-server",
+    "transportProtocols": [
+      "HTTP/HTTPS"
+    ],
+    "messageFormat": "JSON (OpenAPI)",
+    "authMechanisms": [
+      "API Keys",
+      "Bearer Tokens"
+    ],
+    "supportsDiscovery": false,
+    "supportsNegotiation": false,
+    "supportsStreaming": false,
+    "supportsBidirectional": false,
+    "supportsMultiAgent": false,
+    "strengths": [
+      "Simple REST API design",
+      "No SDK required",
+      "OpenAPI specification",
+      "Wide AutoGPT ecosystem",
+      "W3C standardization efforts"
+    ],
+    "weaknesses": [
+      "Limited to single-agent scenarios",
+      "No streaming support",
+      "Less rich than A2A",
+      "Considering migration to A2A"
+    ],
+    "sdkLanguages": [
+      "Python",
+      "TypeScript",
+      "Any (REST)"
+    ],
+    "tags": [
+      "rest",
+      "openapi",
+      "autogpt",
+      "w3c"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/a2a",
+    "name": "Agent-to-Agent Protocol (A2A)",
+    "shortDescription": "The standard for AI agents to communicate, collaborate, and delegate tasks.",
+    "description": "A2A enables seamless peer-to-peer communication between AI agents regardless of vendor or framework. Launched by Google in April 2025 and now governed by the Linux Foundation, A2A is backed by 150+ organizations including Microsoft, IBM, Salesforce, and SAP.",
+    "layer": "a2a",
+    "layerDescription": "Agent → Agent",
+    "maturity": "beta",
+    "version": "0.3",
+    "specUrl": "https://a2a-protocol.org/latest/specification/",
+    "githubUrl": "https://github.com/a2aproject/A2A",
+    "documentationUrl": "https://a2a-protocol.org/latest/",
+    "leadingCompanies": [
+      "Google",
+      "Microsoft",
+      "IBM",
+      "AWS",
+      "Salesforce",
+      "SAP",
+      "ServiceNow",
+      "Atlassian"
+    ],
+    "governance": "Linux Foundation",
+    "capabilities": [
+      "Agent capability discovery",
+      "Task delegation and management",
+      "Multimodal content exchange",
+      "Real-time streaming",
+      "Asynchronous notifications",
+      "Signed Agent Cards (v0.3)"
+    ],
+    "useCases": [
+      "Cross-vendor agent collaboration",
+      "Enterprise workflow automation",
+      "Multi-agent customer service",
+      "Agent marketplace integration"
+    ],
+    "architectureType": "peer-to-peer",
+    "transportProtocols": [
+      "HTTP/HTTPS",
+      "gRPC",
+      "SSE",
+      "WebSocket"
+    ],
+    "messageFormat": "JSON-RPC 2.0",
+    "authMechanisms": [
+      "OAuth 2.0",
+      "API Keys",
+      "Signed Agent Cards",
+      "mTLS"
+    ],
+    "supportsDiscovery": true,
+    "supportsNegotiation": true,
+    "supportsStreaming": true,
+    "supportsBidirectional": true,
+    "supportsMultiAgent": true,
+    "strengths": [
+      "Massive industry backing (150+ organizations)",
+      "Task-centric design with lifecycle management",
+      "Multimodal content support",
+      "gRPC for high-performance scenarios",
+      "Linux Foundation governance"
+    ],
+    "weaknesses": [
+      "Still evolving (beta)",
+      "Requires Agent Card infrastructure",
+      "More complex than REST APIs"
+    ],
+    "sdkLanguages": [
+      "Python",
+      "TypeScript",
+      "Java",
+      "Go"
+    ],
+    "tags": [
+      "multi-agent",
+      "collaboration",
+      "linux-foundation",
+      "enterprise"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/mcp",
+    "name": "Model Context Protocol (MCP)",
+    "shortDescription": "The universal standard for connecting AI agents to external tools and data.",
+    "description": "MCP is the foundational protocol for agent-to-tool communication. Often called the \"USB-C of AI,\" it provides a standardized interface for AI systems to discover and invoke external capabilities. Donated to the Linux Foundation in December 2025, MCP is now governed by the Agentic AI Foundation with support from all major AI companies.",
+    "layer": "tool",
+    "layerDescription": "Agent → Tool",
+    "maturity": "stable",
+    "version": "2025-11-25",
+    "specUrl": "https://modelcontextprotocol.io/specification/2025-11-25",
+    "githubUrl": "https://github.com/modelcontextprotocol",
+    "documentationUrl": "https://modelcontextprotocol.io/",
+    "leadingCompanies": [
+      "Anthropic",
+      "OpenAI",
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Bloomberg",
+      "Cloudflare"
+    ],
+    "governance": "Linux Foundation (Agentic AI Foundation)",
+    "capabilities": [
+      "Tool discovery and invocation",
+      "Resource access (files, databases, APIs)",
+      "Prompt template sharing",
+      "Capability negotiation",
+      "Real-time subscriptions",
+      "Progress notifications"
+    ],
+    "useCases": [
+      "Connecting AI assistants to enterprise systems",
+      "Building plugin ecosystems",
+      "Database querying",
+      "File system access",
+      "API gateway for AI agents"
+    ],
+    "architectureType": "client-server",
+    "transportProtocols": [
+      "stdio",
+      "HTTP/SSE",
+      "WebSocket"
+    ],
+    "messageFormat": "JSON-RPC 2.0",
+    "authMechanisms": [
+      "OAuth 2.0",
+      "API Keys",
+      "Custom tokens"
+    ],
+    "supportsDiscovery": true,
+    "supportsNegotiation": true,
+    "supportsStreaming": true,
+    "supportsBidirectional": true,
+    "supportsMultiAgent": false,
+    "strengths": [
+      "Universal adoption (all major AI platforms)",
+      "Linux Foundation governance ensures neutrality",
+      "Mature specification with extensive docs",
+      "Strong SDK support (6+ languages)",
+      "97M+ monthly downloads"
+    ],
+    "weaknesses": [
+      "Not designed for agent-to-agent communication",
+      "Security model still evolving",
+      "Requires server deployment per integration"
+    ],
+    "sdkLanguages": [
+      "TypeScript",
+      "Python",
+      "Rust",
+      "Go",
+      "Java",
+      "C#"
+    ],
+    "tags": [
+      "tool-calling",
+      "integration",
+      "linux-foundation",
+      "standard"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/nanda",
+    "name": "NANDA",
+    "shortDescription": "Framework for decentralized AI agent coordination and lifecycle management.",
+    "description": "NANDA (Networked Agents and Decentralized AI) is an emerging framework from MIT that provides architectural principles for managing the lifecycle, discovery, and coordination of autonomous AI agents across decentralized environments.",
+    "layer": "discovery",
+    "layerDescription": "Coordinating Agents",
+    "maturity": "experimental",
+    "version": "0.1",
+    "documentationUrl": "https://www.cloudgeometry.com/blog/building-ai-agent-infrastructure-mcp-a2a-nanda-new-web-stack",
+    "leadingCompanies": [
+      "MIT",
+      "Academic Research"
+    ],
+    "governance": "Academic Research",
+    "capabilities": [
+      "Agent lifecycle management",
+      "Decentralized coordination",
+      "Self-organizing networks",
+      "Scalable discovery patterns"
+    ],
+    "useCases": [
+      "Large-scale agent ecosystems",
+      "Decentralized AI infrastructure",
+      "Agent marketplace coordination",
+      "Federated agent networks"
+    ],
+    "architectureType": "framework",
+    "transportProtocols": [],
+    "messageFormat": "N/A (Framework)",
+    "authMechanisms": [],
+    "supportsDiscovery": true,
+    "supportsNegotiation": false,
+    "supportsStreaming": false,
+    "supportsBidirectional": false,
+    "supportsMultiAgent": true,
+    "strengths": [
+      "Holistic view of agent ecosystems",
+      "Academic rigor",
+      "Addresses coordination gaps"
+    ],
+    "weaknesses": [
+      "Early research stage",
+      "No production implementations",
+      "Framework, not protocol"
+    ],
+    "sdkLanguages": [],
+    "tags": [
+      "framework",
+      "coordination",
+      "decentralized",
+      "academic"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/open-agent-spec",
+    "name": "Open Agent Specification (Agent Spec)",
+    "shortDescription": "Declarative language for portable agent definitions with built-in evaluation.",
+    "description": "Open Agent Specification is a declarative format for defining AI agents and workflows that work across different frameworks. Developed with Oracle involvement, it includes a standardized evaluation harness for assessing agent behavior.",
+    "layer": "schema",
+    "layerDescription": "Defining & Evaluating Agents",
+    "maturity": "beta",
+    "version": "1.0",
+    "specUrl": "https://arxiv.org/abs/2510.04173",
+    "documentationUrl": "https://blogs.oracle.com/ai-and-datascience/introducing-open-agent-specification",
+    "leadingCompanies": [
+      "Oracle",
+      "CopilotKit"
+    ],
+    "governance": "Open Source",
+    "capabilities": [
+      "Declarative agent definitions",
+      "Cross-framework portability",
+      "Built-in evaluation harness",
+      "Benchmark standardization",
+      "AG-UI integration"
+    ],
+    "useCases": [
+      "Portable agent definitions",
+      "Agent evaluation",
+      "Enterprise agent deployment",
+      "Framework migration"
+    ],
+    "architectureType": "specification",
+    "transportProtocols": [],
+    "messageFormat": "YAML/JSON",
+    "authMechanisms": [],
+    "supportsDiscovery": false,
+    "supportsNegotiation": false,
+    "supportsStreaming": false,
+    "supportsBidirectional": false,
+    "supportsMultiAgent": true,
+    "strengths": [
+      "True cross-framework portability",
+      "Built-in evaluation",
+      "Oracle enterprise backing",
+      "AG-UI integration"
+    ],
+    "weaknesses": [
+      "New specification",
+      "Limited framework support",
+      "Oracle-centric initially"
+    ],
+    "sdkLanguages": [
+      "Python",
+      "TypeScript"
+    ],
+    "tags": [
+      "specification",
+      "evaluation",
+      "portable",
+      "enterprise"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/ecosystem/oasf",
+    "name": "Open Agentic Schema Framework (OASF)",
+    "shortDescription": "Standardized schemas for defining AI agent capabilities and metadata.",
+    "description": "OASF provides a taxonomy-based schema system for defining agent capabilities, interactions, and metadata. Developed by AGNTCY (with Cisco involvement), it enables consistent agent descriptions across platforms.",
+    "layer": "schema",
+    "layerDescription": "Describing Agents",
+    "maturity": "beta",
+    "version": "1.0",
+    "specUrl": "https://schema.oasf.agntcy.org/",
+    "githubUrl": "https://github.com/agntcy/oasf",
+    "documentationUrl": "https://docs.agntcy.org/oasf/",
+    "leadingCompanies": [
+      "AGNTCY",
+      "Cisco (Outshift)"
+    ],
+    "governance": "AGNTCY Open Source",
+    "capabilities": [
+      "Agent capability schemas",
+      "Metadata standardization",
+      "Taxonomy-based descriptions",
+      "Validation rules",
+      "Discovery enablement"
+    ],
+    "useCases": [
+      "Agent registration systems",
+      "Capability discovery",
+      "Multi-platform agent descriptions",
+      "Enterprise agent catalogs"
+    ],
+    "architectureType": "schema",
+    "transportProtocols": [],
+    "messageFormat": "JSON Schema",
+    "authMechanisms": [],
+    "supportsDiscovery": true,
+    "supportsNegotiation": false,
+    "supportsStreaming": false,
+    "supportsBidirectional": false,
+    "supportsMultiAgent": false,
+    "strengths": [
+      "Rigorous schema design",
+      "Enterprise-focused",
+      "40-60% integration cost reduction",
+      "Cisco backing"
+    ],
+    "weaknesses": [
+      "Schema-only (needs protocols)",
+      "Early adoption",
+      "Requires ecosystem buy-in"
+    ],
+    "sdkLanguages": [
+      "Python",
+      "TypeScript"
+    ],
+    "tags": [
+      "schema",
+      "metadata",
+      "enterprise",
+      "discovery"
+    ]
+  }
+]

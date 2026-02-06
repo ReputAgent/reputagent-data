@@ -1,0 +1,1091 @@
+[
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/coding-assistants",
+    "title": "Coding Assistants",
+    "domain": "coding-assistants",
+    "description": "AI agents that help developers write, debug, refactor, and understand code across programming languages and frameworks.",
+    "agentTypes": [
+      "code-generation",
+      "task-oriented",
+      "context-aware"
+    ],
+    "evaluationChallenges": "Evaluating code quality beyond syntactic correctness. Measuring real productivity gains. Ensuring security of generated code. Handling diverse programming languages and frameworks.",
+    "tags": [
+      "coding",
+      "development",
+      "productivity"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/customer-service",
+    "title": "Customer Service Agents",
+    "domain": "customer-service",
+    "description": "AI agents handling customer inquiries, complaints, and support requests across multiple channels.",
+    "agentTypes": [
+      "conversational",
+      "task-oriented",
+      "retrieval-augmented"
+    ],
+    "evaluationChallenges": "Balancing efficiency metrics with customer satisfaction. Handling emotional or irate customers appropriately. Maintaining consistency across thousands of edge cases. Knowing when to escalate vs. when to persist.",
+    "tags": [
+      "customer-service",
+      "support",
+      "conversational"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-agriculture",
+    "title": "Multi-Agent Agriculture Operations",
+    "domain": "agriculture",
+    "description": "Agent teams that optimize farming operations including crop monitoring, yield prediction, pest detection, irrigation management, and harvest planning.",
+    "agentTypes": [
+      "Crop Monitoring Agent",
+      "Weather Analysis Agent",
+      "Pest Detection Agent",
+      "Irrigation Agent",
+      "Yield Prediction Agent",
+      "Harvest Planning Agent",
+      "Equipment Agent",
+      "Market Agent"
+    ],
+    "evaluationChallenges": "Agricultural outcomes depend heavily on weather. Yield attribution is complex with many variables. Long growing seasons delay feedback. Regional variation limits model transfer.",
+    "tags": [
+      "agriculture",
+      "farming",
+      "precision-ag",
+      "crop",
+      "yield"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-clinical-diagnosis",
+    "title": "Multi-Agent Clinical Diagnosis",
+    "domain": "healthcare",
+    "description": "Agent teams that simulate multi-disciplinary medical consultations, with specialist agents collaborating on complex diagnostic and treatment decisions.",
+    "agentTypes": [
+      "Intake Agent",
+      "Specialist Doctor Agents",
+      "Diagnostic Agent",
+      "Treatment Planning Agent",
+      "Supervisor Agent",
+      "Patient Communication Agent"
+    ],
+    "evaluationChallenges": "Medical accuracy requires expert validation. Rare diseases have limited ground truth data. Treatment outcomes take time to measure. Ethical considerations around AI autonomy in healthcare are still evolving.",
+    "tags": [
+      "healthcare",
+      "diagnosis",
+      "clinical-decision-support",
+      "mdt",
+      "medical"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-competitive-intelligence",
+    "title": "Multi-Agent Competitive Intelligence",
+    "domain": "strategy",
+    "description": "Agent teams that monitor competitors, analyze market dynamics, and provide strategic insights for business decision-making.",
+    "agentTypes": [
+      "Monitoring Agent",
+      "News Analysis Agent",
+      "Product Intelligence Agent",
+      "Pricing Agent",
+      "Social Listening Agent",
+      "Patent Watch Agent",
+      "Talent Tracking Agent",
+      "Strategy Synthesis Agent"
+    ],
+    "evaluationChallenges": "Intelligence value is measured by strategic decisions influenced. Prediction accuracy is hard to validate. Information overload can obscure insights. Competitive response outcomes take time to materialize.",
+    "tags": [
+      "competitive-intelligence",
+      "strategy",
+      "market-analysis",
+      "monitoring",
+      "insights"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-compliance-audit",
+    "title": "Multi-Agent Compliance & Audit",
+    "domain": "legal",
+    "description": "Agent teams that automate compliance checking, document review, and audit processes across regulated industries.",
+    "agentTypes": [
+      "Document Ingestion Agent",
+      "Compliance Check Agent",
+      "Risk Assessment Agent",
+      "Evidence Gathering Agent",
+      "Report Generation Agent",
+      "Human Review Coordinator"
+    ],
+    "evaluationChallenges": "Compliance is binary (compliant/not) but risk is nuanced. False positives create alert fatigue. False negatives have serious consequences. Regulatory interpretation often requires human judgment.",
+    "tags": [
+      "compliance",
+      "audit",
+      "legal",
+      "regulatory",
+      "risk-management"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-construction-management",
+    "title": "Multi-Agent Construction Management",
+    "domain": "construction",
+    "description": "Agent teams that optimize construction project management including scheduling, resource allocation, safety monitoring, and progress tracking.",
+    "agentTypes": [
+      "Scheduling Agent",
+      "Resource Agent",
+      "Safety Agent",
+      "Progress Tracking Agent",
+      "Document Agent",
+      "Quality Agent",
+      "Cost Agent",
+      "Communication Agent"
+    ],
+    "evaluationChallenges": "Construction projects are unique, limiting pattern learning. Weather and site conditions create variability. Stakeholder coordination is complex. Long project timelines delay feedback.",
+    "tags": [
+      "construction",
+      "project-management",
+      "scheduling",
+      "safety",
+      "infrastructure"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-content-creation",
+    "title": "Multi-Agent Content Creation",
+    "domain": "content-creation",
+    "description": "Agent teams that collaborate on content production with specialized roles for research, writing, editing, and optimization.",
+    "agentTypes": [
+      "Research Agent",
+      "Outline Agent",
+      "Writer Agent",
+      "Editor Agent",
+      "SEO Agent",
+      "Fact-Check Agent",
+      "Image Selection Agent"
+    ],
+    "evaluationChallenges": "Content quality is subjective. SEO optimization may conflict with readability. Fact-checking has limits on verifiable claims. Long-term content performance takes time to measure.",
+    "tags": [
+      "content-creation",
+      "writing",
+      "editing",
+      "seo",
+      "publishing"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-contract-review",
+    "title": "Multi-Agent Contract Review",
+    "domain": "legal",
+    "description": "Agent teams that automate contract analysis, clause extraction, risk identification, and compliance verification for legal operations.",
+    "agentTypes": [
+      "Document Ingestion Agent",
+      "Clause Extraction Agent",
+      "Risk Analysis Agent",
+      "Compliance Check Agent",
+      "Redline Suggestion Agent",
+      "Summary Generation Agent",
+      "Comparison Agent"
+    ],
+    "evaluationChallenges": "Legal accuracy requires expert validation. Risk assessment is inherently subjective. Compliance requirements vary by jurisdiction. Long-term outcomes (avoided litigation) are hard to attribute.",
+    "tags": [
+      "legal",
+      "contracts",
+      "compliance",
+      "risk-analysis",
+      "due-diligence"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-crisis-management",
+    "title": "Multi-Agent Crisis Management",
+    "domain": "operations",
+    "description": "Agent teams that coordinate organizational response to crises including incident detection, stakeholder communication, resource coordination, and recovery management.",
+    "agentTypes": [
+      "Detection Agent",
+      "Assessment Agent",
+      "Communication Agent",
+      "Coordination Agent",
+      "Resource Agent",
+      "Monitoring Agent",
+      "Recovery Agent",
+      "Documentation Agent"
+    ],
+    "evaluationChallenges": "Crisis response effectiveness is measured by outcomes, which vary by crisis type. Response speed must be balanced with accuracy. Each crisis is unique, limiting pattern learning. Post-crisis reviews are often biased.",
+    "tags": [
+      "crisis-management",
+      "incident-response",
+      "communications",
+      "recovery",
+      "operations"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-customer-success",
+    "title": "Multi-Agent Customer Success",
+    "domain": "sales",
+    "description": "Agent teams that manage post-sale customer relationships including onboarding, health scoring, churn prediction, expansion identification, and proactive engagement.",
+    "agentTypes": [
+      "Onboarding Agent",
+      "Health Score Agent",
+      "Churn Prediction Agent",
+      "Expansion Agent",
+      "Engagement Agent",
+      "Support Escalation Agent",
+      "Renewal Agent",
+      "Advocacy Agent"
+    ],
+    "evaluationChallenges": "Churn prediction accuracy is only validated when customers actually churn or renew. Expansion attribution is complex with multiple touchpoints. Customer health scoring requires continuous calibration. Long subscription periods delay feedback.",
+    "tags": [
+      "customer-success",
+      "retention",
+      "churn",
+      "expansion",
+      "saas"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-customer-support",
+    "title": "Multi-Agent Customer Support",
+    "domain": "customer-service",
+    "description": "Orchestrated agent teams that handle customer inquiries from initial triage through specialist escalation to resolution, mimicking the structure of human support organizations.",
+    "agentTypes": [
+      "Triage Agent",
+      "Knowledge Base Agent",
+      "Specialist Agents (Billing, Technical, Account)",
+      "Escalation Agent",
+      "Quality Assurance Agent",
+      "Supervisor Agent"
+    ],
+    "evaluationChallenges": "Measuring true resolution requires tracking customer outcomes beyond the conversation. Multi-turn conversations make it difficult to attribute success to specific agents. Handoff quality is hard to quantify.",
+    "tags": [
+      "customer-service",
+      "multi-agent",
+      "support",
+      "triage",
+      "escalation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-data-analysis",
+    "title": "Multi-Agent Data Analysis",
+    "domain": "data-analysis",
+    "description": "Agent teams that collaborate on data pipelines from extraction through analysis to insight generation and visualization.",
+    "agentTypes": [
+      "Data Extraction Agent",
+      "Data Cleaning Agent",
+      "Analysis Agent",
+      "Statistics Agent",
+      "Visualization Agent",
+      "Insight Generation Agent",
+      "Report Writer Agent"
+    ],
+    "evaluationChallenges": "Data quality issues may not be apparent until later stages. Statistical significance doesn't imply practical significance. Insights require domain context to validate. Report effectiveness depends on audience needs.",
+    "tags": [
+      "data-analysis",
+      "analytics",
+      "business-intelligence",
+      "statistics",
+      "reporting"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-ecommerce-operations",
+    "title": "Multi-Agent E-Commerce Operations",
+    "domain": "ecommerce",
+    "description": "Agent teams that optimize online retail operations including product recommendations, dynamic pricing, inventory management, fraud detection, and customer experience personalization.",
+    "agentTypes": [
+      "Recommendation Agent",
+      "Pricing Agent",
+      "Inventory Agent",
+      "Fraud Detection Agent",
+      "Search Agent",
+      "Personalization Agent",
+      "Customer Service Agent",
+      "Review Analysis Agent"
+    ],
+    "evaluationChallenges": "E-commerce metrics (conversion, revenue, margin) interact in complex ways. Short-term optimization may hurt long-term customer value. A/B testing requires careful statistical analysis. Fraud detection involves trade-offs between security and friction.",
+    "tags": [
+      "ecommerce",
+      "retail",
+      "recommendations",
+      "pricing",
+      "personalization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-ediscovery",
+    "title": "Multi-Agent eDiscovery",
+    "domain": "legal",
+    "description": "Agent teams that automate legal discovery processes including document collection, review, privilege identification, production, and case analysis.",
+    "agentTypes": [
+      "Collection Agent",
+      "Processing Agent",
+      "Review Agent",
+      "Privilege Detection Agent",
+      "Relevance Scoring Agent",
+      "Timeline Agent",
+      "Key Document Agent",
+      "Production Agent"
+    ],
+    "evaluationChallenges": "Discovery accuracy is only fully validated through litigation outcome. Recall and precision trade-offs are case-specific. Privilege determinations require legal judgment. Opposing counsel may challenge methodology.",
+    "tags": [
+      "ediscovery",
+      "legal",
+      "litigation",
+      "document-review",
+      "tar"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-education-tutoring",
+    "title": "Multi-Agent Education & Tutoring",
+    "domain": "education",
+    "description": "Agent teams that provide personalized learning experiences through adaptive instruction, assessment, and learning path optimization.",
+    "agentTypes": [
+      "Assessment Agent",
+      "Curriculum Agent",
+      "Tutor Agent",
+      "Practice Agent",
+      "Feedback Agent",
+      "Progress Tracking Agent",
+      "Parent/Teacher Liaison Agent"
+    ],
+    "evaluationChallenges": "Learning outcomes take time to measure. Standardized tests may not capture all learning. Student engagement is hard to quantify. Long-term retention vs. short-term performance.",
+    "tags": [
+      "education",
+      "tutoring",
+      "personalized-learning",
+      "adaptive",
+      "assessment"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-energy-grid",
+    "title": "Multi-Agent Energy Grid Optimization",
+    "domain": "energy",
+    "description": "Agent teams that optimize electrical grid operations including demand forecasting, renewable integration, load balancing, and grid stability management.",
+    "agentTypes": [
+      "Demand Forecasting Agent",
+      "Supply Optimization Agent",
+      "Renewable Integration Agent",
+      "Load Balancing Agent",
+      "Storage Management Agent",
+      "Grid Stability Agent",
+      "Pricing Agent",
+      "Maintenance Agent"
+    ],
+    "evaluationChallenges": "Grid operations must maintain reliability above all else. Cost optimization must not compromise safety. Renewable forecasting is inherently uncertain. Grid events are rare but consequential.",
+    "tags": [
+      "energy",
+      "grid",
+      "renewable",
+      "utilities",
+      "optimization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-event-management",
+    "title": "Multi-Agent Event Management",
+    "domain": "hospitality",
+    "description": "Agent teams that coordinate event planning and execution including venue management, vendor coordination, attendee experience, and logistics.",
+    "agentTypes": [
+      "Planning Agent",
+      "Venue Agent",
+      "Vendor Agent",
+      "Registration Agent",
+      "Attendee Agent",
+      "Logistics Agent",
+      "Communication Agent",
+      "Analytics Agent"
+    ],
+    "evaluationChallenges": "Event success has many subjective dimensions. Each event is unique, limiting pattern learning. Real-time issues require human judgment. Post-event metrics lag behind planning cycles.",
+    "tags": [
+      "events",
+      "hospitality",
+      "planning",
+      "conferences",
+      "venues"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-financial-trading",
+    "title": "Multi-Agent Financial Trading",
+    "domain": "finance",
+    "description": "Trading firms simulated through agent teams with specialized analysts, risk managers, and traders that collaborate to make investment decisions.",
+    "agentTypes": [
+      "Fundamental Analyst Agent",
+      "Technical Analyst Agent",
+      "Sentiment Analyst Agent",
+      "Bull Researcher Agent",
+      "Bear Researcher Agent",
+      "Risk Management Agent",
+      "Trader Agent",
+      "Compliance Agent"
+    ],
+    "evaluationChallenges": "Trading performance is noisy—luck vs. skill is hard to distinguish. Risk-adjusted returns matter more than raw returns. Compliance evaluation requires domain expertise. Model performance may not persist in changing market conditions.",
+    "tags": [
+      "finance",
+      "trading",
+      "risk-management",
+      "compliance",
+      "portfolio"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-fleet-management",
+    "title": "Multi-Agent Fleet Management",
+    "domain": "logistics",
+    "description": "Agent teams that optimize commercial fleet operations including route planning, driver management, vehicle maintenance, and delivery optimization.",
+    "agentTypes": [
+      "Route Optimization Agent",
+      "Dispatch Agent",
+      "Driver Management Agent",
+      "Maintenance Agent",
+      "Fuel Optimization Agent",
+      "Compliance Agent",
+      "Customer Communication Agent",
+      "Analytics Agent"
+    ],
+    "evaluationChallenges": "Fleet optimization involves many interrelated variables. Driver behavior affects efficiency significantly. Maintenance predictions are probabilistic. Customer satisfaction depends on factors beyond fleet control.",
+    "tags": [
+      "fleet",
+      "logistics",
+      "transportation",
+      "routing",
+      "delivery"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-fraud-investigation",
+    "title": "Multi-Agent Fraud Investigation",
+    "domain": "finance",
+    "description": "Agent teams that conduct comprehensive fraud investigations including evidence gathering, pattern analysis, case building, and regulatory reporting.",
+    "agentTypes": [
+      "Case Intake Agent",
+      "Evidence Collection Agent",
+      "Pattern Analysis Agent",
+      "Network Analysis Agent",
+      "Timeline Reconstruction Agent",
+      "Witness/Statement Agent",
+      "Report Generation Agent",
+      "Regulatory Filing Agent"
+    ],
+    "evaluationChallenges": "Investigation quality is measured by case outcomes (recovery, prosecution). False leads waste investigator time. Evidence quality matters more than quantity. Regulatory acceptance of AI-gathered evidence varies.",
+    "tags": [
+      "fraud",
+      "investigation",
+      "aml",
+      "compliance",
+      "forensics"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-gaming-ai",
+    "title": "Multi-Agent Gaming AI",
+    "domain": "gaming",
+    "description": "Agent teams that power game experiences including NPC behavior, game testing, content generation, player matching, and anti-cheat systems.",
+    "agentTypes": [
+      "NPC Behavior Agent",
+      "Quest Generation Agent",
+      "Game Testing Agent",
+      "Balance Analysis Agent",
+      "Player Matching Agent",
+      "Anti-Cheat Agent",
+      "Content Moderation Agent",
+      "Difficulty Adjustment Agent"
+    ],
+    "evaluationChallenges": "Fun is subjective and hard to measure. NPC believability requires human judgment. Anti-cheat effectiveness must not be disclosed publicly. Balance changes affect player investment.",
+    "tags": [
+      "gaming",
+      "npc",
+      "testing",
+      "matchmaking",
+      "anti-cheat"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-government-services",
+    "title": "Multi-Agent Government Services",
+    "domain": "government",
+    "description": "Agent teams that improve public sector service delivery including citizen services, permit processing, benefits administration, and policy analysis.",
+    "agentTypes": [
+      "Citizen Service Agent",
+      "Permit Processing Agent",
+      "Benefits Agent",
+      "Policy Analysis Agent",
+      "Compliance Agent",
+      "Document Agent",
+      "Translation Agent",
+      "Analytics Agent"
+    ],
+    "evaluationChallenges": "Government services must be equitable and accessible. Compliance requirements are strict. Change management in government is slow. Success metrics must balance efficiency with service quality.",
+    "tags": [
+      "government",
+      "public-sector",
+      "permits",
+      "benefits",
+      "citizen-services"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-hr-recruitment",
+    "title": "Multi-Agent HR Recruitment",
+    "domain": "automation",
+    "description": "Agent teams that automate the recruitment pipeline from job posting through candidate screening, interview coordination, and onboarding.",
+    "agentTypes": [
+      "Job Description Agent",
+      "Resume Screening Agent",
+      "Candidate Matching Agent",
+      "Interview Scheduling Agent",
+      "Assessment Agent",
+      "Background Check Agent",
+      "Onboarding Agent"
+    ],
+    "evaluationChallenges": "Hiring quality is only measurable through long-term employee performance. Bias detection requires ongoing auditing. Candidate experience metrics may conflict with efficiency metrics.",
+    "tags": [
+      "hr",
+      "recruitment",
+      "hiring",
+      "talent-acquisition",
+      "onboarding"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-insurance-claims",
+    "title": "Multi-Agent Insurance Claims Processing",
+    "domain": "finance",
+    "description": "Agent teams that automate insurance claims from first notice of loss through investigation, adjudication, and payment.",
+    "agentTypes": [
+      "Intake Agent",
+      "Document Processing Agent",
+      "Fraud Detection Agent",
+      "Coverage Verification Agent",
+      "Damage Assessment Agent",
+      "Settlement Calculation Agent",
+      "Customer Communication Agent"
+    ],
+    "evaluationChallenges": "Claims accuracy requires long-term tracking of outcomes. Fraud detection has false positive/negative trade-offs. Customer satisfaction may conflict with cost control. Regulatory compliance requires ongoing monitoring.",
+    "tags": [
+      "insurance",
+      "claims",
+      "fraud-detection",
+      "settlement",
+      "underwriting"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-it-operations",
+    "title": "Multi-Agent IT Operations",
+    "domain": "devops",
+    "description": "Agent teams that automate IT service management, incident response, and infrastructure operations.",
+    "agentTypes": [
+      "Monitoring Agent",
+      "Alert Triage Agent",
+      "Diagnostic Agent",
+      "Remediation Agent",
+      "Communication Agent",
+      "Documentation Agent",
+      "Escalation Agent"
+    ],
+    "evaluationChallenges": "Incident resolution time is measurable but incident prevention is hard to quantify. False positive rates affect team trust. Automated remediation success requires careful tracking. Long-term system stability is the ultimate metric.",
+    "tags": [
+      "devops",
+      "it-operations",
+      "incident-response",
+      "automation",
+      "monitoring"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-knowledge-management",
+    "title": "Multi-Agent Knowledge Management",
+    "domain": "enterprise",
+    "description": "Agent teams that capture, organize, and distribute organizational knowledge including expert finding, documentation management, and institutional memory preservation.",
+    "agentTypes": [
+      "Knowledge Capture Agent",
+      "Taxonomy Agent",
+      "Expert Finding Agent",
+      "Documentation Agent",
+      "Search Agent",
+      "Curation Agent",
+      "Training Agent",
+      "Analytics Agent"
+    ],
+    "evaluationChallenges": "Knowledge quality is subjective. Usage doesn't always indicate value. Expert identification accuracy is hard to measure. Long-term knowledge preservation benefits are hard to quantify.",
+    "tags": [
+      "knowledge-management",
+      "enterprise",
+      "documentation",
+      "expertise",
+      "search"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-ma-due-diligence",
+    "title": "Multi-Agent M&A Due Diligence",
+    "domain": "finance",
+    "description": "Agent teams that conduct comprehensive due diligence for mergers and acquisitions including financial analysis, legal review, operational assessment, and risk identification.",
+    "agentTypes": [
+      "Financial Analysis Agent",
+      "Legal Review Agent",
+      "Operational Assessment Agent",
+      "Market Analysis Agent",
+      "HR/Culture Agent",
+      "Technology Assessment Agent",
+      "Risk Identification Agent",
+      "Integration Planning Agent"
+    ],
+    "evaluationChallenges": "Due diligence quality is validated post-acquisition. Missed issues have significant financial impact. Deal timelines create pressure for speed over thoroughness. Each deal is unique, limiting pattern learning.",
+    "tags": [
+      "ma",
+      "due-diligence",
+      "mergers",
+      "acquisitions",
+      "investment"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-manufacturing",
+    "title": "Multi-Agent Manufacturing Operations",
+    "domain": "automation",
+    "description": "Agent teams that optimize manufacturing operations through predictive maintenance, quality control, production scheduling, and resource optimization.",
+    "agentTypes": [
+      "Equipment Monitoring Agent",
+      "Predictive Maintenance Agent",
+      "Quality Control Agent",
+      "Production Scheduling Agent",
+      "Resource Optimization Agent",
+      "Safety Compliance Agent",
+      "Reporting Agent"
+    ],
+    "evaluationChallenges": "Predictive maintenance success is measured by failures that don't happen. Quality improvements require statistical process control. Production optimization has many interdependent variables.",
+    "tags": [
+      "manufacturing",
+      "predictive-maintenance",
+      "quality-control",
+      "iot",
+      "production"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-marketing-automation",
+    "title": "Multi-Agent Marketing Automation",
+    "domain": "marketing",
+    "description": "Agent teams that automate marketing operations including campaign optimization, content personalization, audience targeting, and marketing analytics.",
+    "agentTypes": [
+      "Campaign Manager Agent",
+      "Audience Segmentation Agent",
+      "Content Generation Agent",
+      "Channel Optimization Agent",
+      "Budget Allocation Agent",
+      "Performance Analytics Agent",
+      "A/B Testing Agent",
+      "Attribution Agent"
+    ],
+    "evaluationChallenges": "Marketing attribution is inherently noisy and contentious. Long sales cycles make feedback loops slow. Brand impact is hard to measure quantitatively. Privacy regulations limit available data for personalization.",
+    "tags": [
+      "marketing",
+      "advertising",
+      "personalization",
+      "campaign",
+      "automation"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-nonprofit-operations",
+    "title": "Multi-Agent Nonprofit Operations",
+    "domain": "nonprofit",
+    "description": "Agent teams that support nonprofit operations including donor management, grant writing, volunteer coordination, impact measurement, and fundraising.",
+    "agentTypes": [
+      "Donor Management Agent",
+      "Grant Writing Agent",
+      "Volunteer Agent",
+      "Impact Measurement Agent",
+      "Fundraising Agent",
+      "Program Agent",
+      "Communications Agent",
+      "Compliance Agent"
+    ],
+    "evaluationChallenges": "Nonprofit impact is often long-term and hard to attribute. Donor motivations are complex. Grant success depends on many factors beyond proposal quality. Resource constraints limit sophisticated measurement.",
+    "tags": [
+      "nonprofit",
+      "philanthropy",
+      "grants",
+      "volunteers",
+      "impact"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-patent-analysis",
+    "title": "Multi-Agent Patent & IP Analysis",
+    "domain": "legal",
+    "description": "Agent teams that support intellectual property work including prior art search, patent drafting, portfolio analysis, and competitive IP intelligence.",
+    "agentTypes": [
+      "Prior Art Search Agent",
+      "Patent Analysis Agent",
+      "Claim Drafting Agent",
+      "Portfolio Agent",
+      "Competitive IP Agent",
+      "Freedom to Operate Agent",
+      "Valuation Agent",
+      "Prosecution Agent"
+    ],
+    "evaluationChallenges": "Patent quality is validated through prosecution and litigation. Prior art completeness is hard to verify. Claim scope requires legal judgment. IP value is often revealed years later.",
+    "tags": [
+      "patent",
+      "ip",
+      "legal",
+      "prior-art",
+      "portfolio"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-personal-assistant",
+    "title": "Multi-Agent Personal Assistant",
+    "domain": "personal",
+    "description": "Agent teams that help individuals manage their personal and professional lives including scheduling, task management, information retrieval, and life organization.",
+    "agentTypes": [
+      "Scheduling Agent",
+      "Task Manager Agent",
+      "Email Agent",
+      "Research Agent",
+      "Reminder Agent",
+      "Health & Wellness Agent",
+      "Finance Agent",
+      "Travel Agent"
+    ],
+    "evaluationChallenges": "Personal productivity is subjective and hard to measure. User preferences vary widely. Privacy constraints limit available training data. Long-term life improvements take time to observe.",
+    "tags": [
+      "personal",
+      "assistant",
+      "productivity",
+      "scheduling",
+      "organization"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-proposal-response",
+    "title": "Multi-Agent Proposal & RFP Response",
+    "domain": "sales",
+    "description": "Agent teams that streamline proposal and RFP response including requirement analysis, content assembly, pricing, and compliance verification.",
+    "agentTypes": [
+      "Requirement Analysis Agent",
+      "Content Library Agent",
+      "Writing Agent",
+      "Pricing Agent",
+      "Compliance Agent",
+      "Graphics Agent",
+      "Review Agent",
+      "Submission Agent"
+    ],
+    "evaluationChallenges": "Win rate is the ultimate metric but varies by opportunity. Proposal quality is subjective. Competitor responses are unknown. Long sales cycles delay feedback.",
+    "tags": [
+      "proposal",
+      "rfp",
+      "sales",
+      "bid",
+      "response"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-qa-testing",
+    "title": "Multi-Agent QA & Testing",
+    "domain": "coding",
+    "description": "Agent teams that automate software quality assurance including test generation, execution, bug triage, regression detection, and test maintenance.",
+    "agentTypes": [
+      "Test Generation Agent",
+      "Test Execution Agent",
+      "Bug Detection Agent",
+      "Regression Analysis Agent",
+      "Test Maintenance Agent",
+      "Coverage Analysis Agent",
+      "Performance Testing Agent",
+      "Bug Triage Agent"
+    ],
+    "evaluationChallenges": "Test quality is more important than quantity but harder to measure. Bug detection rates depend on the bugs actually present. Generated tests may have the same blind spots as the code they test. Flaky tests create noise in all metrics.",
+    "tags": [
+      "testing",
+      "qa",
+      "automation",
+      "test-generation",
+      "bug-detection"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-real-estate",
+    "title": "Multi-Agent Real Estate Operations",
+    "domain": "real-estate",
+    "description": "Agent teams that automate real estate operations including property valuation, document processing, transaction coordination, and market analysis.",
+    "agentTypes": [
+      "Valuation Agent",
+      "Market Analysis Agent",
+      "Document Processing Agent",
+      "Transaction Coordinator Agent",
+      "Property Matching Agent",
+      "Due Diligence Agent",
+      "Mortgage Agent",
+      "Client Communication Agent"
+    ],
+    "evaluationChallenges": "Property valuation accuracy is only known at sale. Transaction success depends on many external factors. Compliance requirements vary by jurisdiction. Market conditions change rapidly.",
+    "tags": [
+      "real-estate",
+      "property",
+      "valuation",
+      "transaction",
+      "mortgage"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-research-synthesis",
+    "title": "Multi-Agent Research Synthesis",
+    "domain": "research",
+    "description": "Agent teams that conduct comprehensive research by gathering, analyzing, and synthesizing information from multiple sources into coherent insights and reports.",
+    "agentTypes": [
+      "Query Planner Agent",
+      "Search Agent",
+      "Extraction Agent",
+      "Synthesis Agent",
+      "Fact-Check Agent",
+      "Writing Agent",
+      "Editor Agent"
+    ],
+    "evaluationChallenges": "Research quality depends on source quality and coverage. Synthesis may introduce biases not present in sources. Fact-checking has limits—some claims are genuinely contested. Attribution and citation accuracy require careful verification.",
+    "tags": [
+      "research",
+      "synthesis",
+      "agentic-rag",
+      "fact-checking",
+      "analysis"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-sales-pipeline",
+    "title": "Multi-Agent Sales Pipeline",
+    "domain": "sales",
+    "description": "Agent teams that automate the sales process from lead qualification through nurturing to handoff to human sales representatives.",
+    "agentTypes": [
+      "Lead Scoring Agent",
+      "Research Agent",
+      "Outreach Agent",
+      "Qualification Agent",
+      "Nurturing Agent",
+      "Meeting Scheduler Agent",
+      "CRM Update Agent"
+    ],
+    "evaluationChallenges": "Lead quality is only validated through conversion outcomes. Sales cycles can be long, delaying feedback. Attribution is complex in multi-touch journeys. Personalization quality is subjective.",
+    "tags": [
+      "sales",
+      "lead-qualification",
+      "crm",
+      "outreach",
+      "pipeline"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-scientific-research",
+    "title": "Multi-Agent Scientific Research",
+    "domain": "research",
+    "description": "Agent teams that accelerate scientific discovery through hypothesis generation, literature analysis, experiment design, data analysis, and research synthesis.",
+    "agentTypes": [
+      "Literature Review Agent",
+      "Hypothesis Generation Agent",
+      "Experiment Design Agent",
+      "Data Analysis Agent",
+      "Visualization Agent",
+      "Writing Agent",
+      "Peer Review Agent",
+      "Citation Agent"
+    ],
+    "evaluationChallenges": "Scientific discovery is inherently uncertain and long-term. Novel hypotheses may not be validated for years. Literature quality varies widely. Replication crisis makes historical data unreliable.",
+    "tags": [
+      "research",
+      "science",
+      "discovery",
+      "hypothesis",
+      "literature"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-security-operations",
+    "title": "Multi-Agent Security Operations Center",
+    "domain": "cybersecurity",
+    "description": "Agent teams that automate SOC operations including threat detection, incident triage, investigation, and response across enterprise security infrastructure.",
+    "agentTypes": [
+      "Threat Detection Agent",
+      "Alert Triage Agent",
+      "Investigation Agent",
+      "Threat Intelligence Agent",
+      "Incident Response Agent",
+      "Forensics Agent",
+      "Reporting Agent",
+      "Playbook Executor Agent"
+    ],
+    "evaluationChallenges": "Security effectiveness is hard to measure—you can't count attacks that were deterred. False positive rates must be balanced against missed detections. Response speed matters, but accuracy matters more. Adversarial actors actively try to evade detection.",
+    "tags": [
+      "cybersecurity",
+      "soc",
+      "threat-detection",
+      "incident-response",
+      "siem"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-social-media-management",
+    "title": "Multi-Agent Social Media Management",
+    "domain": "marketing",
+    "description": "Agent teams that manage social media presence including content creation, scheduling, engagement, analytics, and reputation monitoring.",
+    "agentTypes": [
+      "Content Creation Agent",
+      "Scheduling Agent",
+      "Engagement Agent",
+      "Analytics Agent",
+      "Listening Agent",
+      "Influencer Agent",
+      "Crisis Detection Agent",
+      "Reporting Agent"
+    ],
+    "evaluationChallenges": "Social metrics don't always correlate with business outcomes. Viral content is unpredictable. Platform algorithm changes affect performance. Attribution from social to business results is complex.",
+    "tags": [
+      "social-media",
+      "marketing",
+      "content",
+      "engagement",
+      "community"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-software-development",
+    "title": "Multi-Agent Software Development",
+    "domain": "coding",
+    "description": "Agent teams that simulate software development workflows with specialized roles like architects, developers, reviewers, and testers collaborating on code generation and maintenance.",
+    "agentTypes": [
+      "Product Manager Agent",
+      "Architect Agent",
+      "Developer Agent",
+      "Code Reviewer Agent",
+      "QA/Test Agent",
+      "DevOps Agent",
+      "Documentation Agent"
+    ],
+    "evaluationChallenges": "Code quality has many dimensions beyond correctness: maintainability, security, performance, style. Evaluating design decisions requires domain expertise. Long-term code health is hard to measure upfront.",
+    "tags": [
+      "coding",
+      "software-development",
+      "metagpt",
+      "code-review",
+      "devops"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-sports-analytics",
+    "title": "Multi-Agent Sports Analytics",
+    "domain": "sports",
+    "description": "Agent teams that provide sports analytics including performance analysis, opponent scouting, injury prediction, draft evaluation, and game strategy.",
+    "agentTypes": [
+      "Performance Analysis Agent",
+      "Video Analysis Agent",
+      "Opponent Scouting Agent",
+      "Injury Prediction Agent",
+      "Draft Evaluation Agent",
+      "Game Strategy Agent",
+      "Player Development Agent",
+      "Fan Engagement Agent"
+    ],
+    "evaluationChallenges": "Sports outcomes involve randomness and opponent quality. Sample sizes are small (limited games/seasons). Player development takes years to validate. Competitive secrecy limits data sharing.",
+    "tags": [
+      "sports",
+      "analytics",
+      "performance",
+      "scouting",
+      "strategy"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-supply-chain",
+    "title": "Multi-Agent Supply Chain Management",
+    "domain": "automation",
+    "description": "Agent teams that optimize supply chain operations from demand forecasting through procurement, logistics, and inventory management across global networks.",
+    "agentTypes": [
+      "Demand Forecasting Agent",
+      "Procurement Agent",
+      "Inventory Management Agent",
+      "Logistics Optimization Agent",
+      "Supplier Relationship Agent",
+      "Risk Assessment Agent",
+      "Compliance Agent"
+    ],
+    "evaluationChallenges": "Supply chain optimization has many variables and long feedback loops. Measuring agent impact requires isolating from external factors. Risk prevention is hard to quantify—you can't measure disasters that didn't happen.",
+    "tags": [
+      "supply-chain",
+      "logistics",
+      "inventory",
+      "procurement",
+      "forecasting"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-translation-localization",
+    "title": "Multi-Agent Translation & Localization",
+    "domain": "content-creation",
+    "description": "Agent teams that manage multi-language content including translation, cultural adaptation, terminology management, and quality assurance.",
+    "agentTypes": [
+      "Translation Agent",
+      "Localization Agent",
+      "Terminology Agent",
+      "Quality Assurance Agent",
+      "Cultural Adaptation Agent",
+      "Consistency Agent",
+      "Review Agent",
+      "Project Management Agent"
+    ],
+    "evaluationChallenges": "Translation quality requires native speaker validation. Cultural appropriateness is subjective. Context affects translation choices. Quality at scale is challenging to maintain.",
+    "tags": [
+      "translation",
+      "localization",
+      "multilingual",
+      "content",
+      "global"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/multi-agent-media-production",
+    "title": "Multi-Agent Video & Podcast Production",
+    "domain": "media",
+    "description": "Agent teams that assist with media production including transcription, editing, content repurposing, distribution, and audience analytics.",
+    "agentTypes": [
+      "Transcription Agent",
+      "Editing Agent",
+      "Clip Generation Agent",
+      "Repurposing Agent",
+      "SEO Agent",
+      "Distribution Agent",
+      "Thumbnail Agent",
+      "Analytics Agent"
+    ],
+    "evaluationChallenges": "Content quality is subjective. Engagement varies by platform and audience. Transcription accuracy affects downstream quality. Creative decisions require human judgment.",
+    "tags": [
+      "media",
+      "video",
+      "podcast",
+      "content",
+      "production"
+    ]
+  },
+  {
+    "reputAgentUrl": "https://reputagent.com/use-cases/research-agents",
+    "title": "Research Agents",
+    "domain": "research-agents",
+    "description": "AI agents that gather, synthesize, and analyze information from multiple sources to answer complex research questions.",
+    "agentTypes": [
+      "retrieval-augmented",
+      "multi-step",
+      "autonomous"
+    ],
+    "evaluationChallenges": "Verifying accuracy of synthesized claims. Measuring comprehensiveness of coverage. Evaluating source quality and reliability. Balancing depth vs. breadth of research.",
+    "tags": [
+      "research",
+      "information-retrieval",
+      "synthesis"
+    ]
+  }
+]
